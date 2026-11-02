@@ -175,3 +175,13 @@ CAMINO A SEGUIR
 - ¿Cuándo exactamente vas a empezar y terminar cada paso?
 
 - ¿Qué apoyo necesitas y de quién?
+
+
+## Para seguir leyendo
+
+- [Directrices para mentores/as del Programa de Campeon(a|e)s de rOpenSci](https://ropensci-org.github.io/champions-mentor-guidelines/)
+- [Mozilla Open Leaders](https://foundation.mozilla.org/en/initiatives/mozilla-open-leaders/)
+- [Enseñar tecnología en comunidad](https://teachtogether.tech/es/index.html)
+- [Formación de Instructores de The Carpentries](https://carpentries.github.io/instructor-training/)
+- [Guía de desarrollo de rOpenSci (*rOpenSci Packages*)](https://devguide.ropensci.org/)
+- [Código de conducta de rOpenSci](https://ropensci.org/code-of-conduct/)
