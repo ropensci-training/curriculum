@@ -28,7 +28,7 @@ escribir artículos o notas técnicas para el blog de rOpenSci y enseñar a otra
 En el programa de campeones de rOpenSci el rol dura un año. Se espera que el compromiso de tiempo total sea de aproximadamente **2-4 horas al mes**
 :::
 
-# Habilidades de mentoría
+## Habilidades de mentoría
 
 Casi todas las personas hemos estado alguna vez de uno u otro lado de una relación de mentoría, aunque no la hayamos llamado así: una directora de tesis, un compañero de trabajo con más experiencia, alguien de una comunidad que nos ayudó a enviar nuestra primera contribución a un proyecto. Antes de hablar de técnicas empecemos por nuestra propia experienca.
 
@@ -45,6 +45,33 @@ Piensa en una experiencia que hayas tenido como mentor/a o cuando recibiste ment
 Si trabajas en grupo, escribe las respuestas en un documento compartido (cada persona junto a su nombre) y luego lean y comenten las respuestas de las demás.
 
 :::
+
+### Algunas respuestas a este ejercicio
+
+Es interesate ver como las respuestas a este ejercicio se repiten entre cohortes, a pesar de ser personas de diferentes paises, disciplinas y carreras. 
+
+Entre las cosas que **funcionaron**, las personas mencionaron:
+
+- Una mentora que *invertía* en la relación y era genuina.
+- Generosidad para compartir conocimiento y experiencia.
+- Conocerse mejor, tanto en lo personal como en lo técnico.
+- Sentirse respaldada: "mi mentora me hizo sentir segura cuando otra persona criticó mi trabajo".
+- Confianza para expresar ideas.
+- Ser tratada como colega y no "solo como estudiante".
+- Preguntas bien pensadas y apertura a la curiosidad de quien aprende.
+
+Entre las cosas que **no funcionaron**:
+
+- Un mentor que no respondía.
+- Consejos genéricos, que daban la sensación de que no había escuchado.
+- Poca interacción en persona y comunicación limitada.
+- No saber cuándo preguntar para desbloquearse.
+- No enterarse de que la mentora iba a cambiar de trabajo, lo que dejó a la persona aprendiz sin acompañamiento.
+- Las diferencias de zona horaria.
+- Una única visión de lo que significa "tener éxito".
+
+Fíjate en que casi todas las respuestas, positivas y negativas, hablan de las mismas tres cosas: **si la otra persona escuchaba**, **qué tipo de preguntas hacía** y **cómo devolvía su opinión**. Esas son, justamente, las tres habilidades que veremos en este capítulo.
+
 
 ## Escucha activa
 
