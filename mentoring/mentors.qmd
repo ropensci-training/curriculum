@@ -30,10 +30,10 @@ Toda la formación se diseña teniendo en cuenta algunas _learner personas_. Com
 Fausti
 
 : envió sus paquetes al [Proceso de revisión de rOpenSci](https://ropensci.org/software-review/) hace un par de años. El proceso garantizó la calidad de su software y facilitó su publicación en [JOSS](https://joss.theoj.org/) lo que les dio crédito académico. Además, obtener el distintivo rOpenSci como organización internacional ayudó a otros colegas a tomarse sus productos de software más en serio y como productos de investigación válidos.
-Fausti se ofreció voluntaria para revisar paquetes en español, y aconsejó a otros colegas que enviaran sus paquetes a revisión porque su experiencia fue muy buena.
-Fausti se enteró del [programa de Campeon(a|e)s](https://ropensci.org/champions/) y se ofreció como voluntaria para ser mentora porque puede devolver algo a la comunidad. También es una forma de formarse como mentora, que es una buena habilidad para su función académica y para aumentar su red de contactos.
+Fausti se ofreció como voluntaria para revisar paquetes en español, y aconsejó a otros colegas que enviaran sus paquetes a revisión porque su experiencia fue muy buena.
+Fausti se enteró del [programa de Campeon(a|e)s](https://ropensci.org/champions/) y aplicó para ser mentora porque así, puede devolver algo a la comunidad y aumentar su red de contacto. Fausti sabe mucho de desarrollo de paquetes, pero nunca recibió formación específica sobre cómo acompañar a otra persona, entonces el programa también es una oportunidad de formarse como mentora, una buena habilidad para su función académica .
 
-Durante esta formación y orientación, Fausti adquirirá habilidades de mentoreo (escucha activa, preguntas eficaces, dar feedback), recibirá recursos para su papel de mentora, como las Directrices para Mentores y Mentoras, Plantillas de Reuniones y detalles de la logística del programa.
+Durante esta formación y orientación, Fausti adquirirá habilidades concretas de mentoreo (escucha activa, preguntas eficaces, dar *feedback*), una estructura para las reuniones (el modelo GROW) y recursos para organizar su papel de mentora.
 
 ## Objetivos de aprendizaje
 
@@ -49,7 +49,7 @@ Durante esta formación y orientación, Fausti adquirirá habilidades de mentore
 
 Estos materiales de capacitación utilizan:
 
-- un juego de [diapositivas](,
+- un juego de [diapositivas](),
 - un [documento compartido]() con los ejercicios para resolver durante la clase, para tomar notas compartidas y también para compartir recursos.
 - una [encuesta de opinión]()
 
