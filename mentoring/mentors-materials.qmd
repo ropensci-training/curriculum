@@ -383,8 +383,6 @@ Al final de cada cohorte pedimos a mentores y participantes un consejo para el s
 - "Mantén una conexión regular: escribe seguido, y también sobre cosas que no son el programa." En algunas culturas —muy marcadamente en América Latina— hace falta hablar de otras cosas además del tema que nos reúne para construir confianza. Vale la pena explorar si eso aplica a tu relación.
 
 
-
-
 ## Para seguir leyendo
 
 - [Directrices para mentores/as del Programa de Campeon(a|e)s de rOpenSci](https://ropensci-org.github.io/champions-mentor-guidelines/)
