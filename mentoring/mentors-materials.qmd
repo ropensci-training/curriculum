@@ -135,25 +135,82 @@ Estimular el pensamiento y la creatividad
 Aprender mediante el debate
 : la mentoría es de doble vía. Es un intercambio en el que ambas partes aprenden. Al preguntar, discutimos el proyecto: qué quiere hacer, cómo y por qué.
 
+### Tipos de preguntas
 
-Ver el modelo [*GROW (CRECE en Inglés)*](#grow-model) para ver ejemplos.
+| Tipo | Para qué sirve | Ejemplo |
+|:-----|:---------------|:--------|
+| Abierta | Explorar, que la otra persona desarrolle | "¿Qué te gustaría que pudiera hacer tu paquete dentro de un año?" |
+| Para aclarar | Comprobar que entendimos | "Entonces tu idea es ¿ que el paquete tenga la documentación en Inglés y Español o solo en Inglés?" |
+| Para profundizar | Ir más allá de la primera respuesta | "¿Qué pasó cuando lo intentaste de esa forma?" |
+| Para reflexionar | Que la persona evalúe su propio trabajo | "¿Qué aprendiste de lo que ya probaste?" |
+| De opciones | Abrir alternativas | "¿Qué otra cosa podrías hacer? ¿Y qué más?" |
+| Cerrada | Confirmar un dato o cerrar un acuerdo | "¿Nos vemos entonces el 15 a las 10?" |
 
-## Dar retroalimentación (feedback)
+Las preguntas cerradas son útiles, pero una conversación de mentoría no debe estar compuesta solo de preguntas de sí o no.
 
-Es más fácil dar y recibir opiniones cuando ambas partes comparten
-expectativas sobre lo que está y no está dentro del alcance y sobre cómo los comentarios
-deben formularse los comentarios.
+::: {.callout-tip}
+Ver el modelo [*GROW (CRECE en Inglés)*](#grow-model) para ver más ejemplos de preguntas de acuerdo al objetivo que tengamos en la reunión.
+:::
 
-Consejos para dar retroalimentación:
+## Dar retroalimentación (_feedback_)
 
-- Intenta ser útil.
+Todas las personas tenemos la experiencia de haber recibido *feedback* bueno y malo sobre lo que hacemos. Empecemos reflexionando sobre esas experiencias.
 
-- Ve a lo concreto. Céntrate en comportamientos observables.
+::: {.callout-tip}
+### Ejercicio 4. *Feedback* solo positivo, *feedback* solo negativo (10 minutos)
 
-- Habla por ti.
+Responde primero la pregunta 1 y recién después pasa a la 2.
 
-- Equilibra los elogios y los comentarios críticos: es importante decirle a las personas lo que
-  deben seguir haciendo, así como lo que deben cambiar.
+1. ¿Qué sientes cuando alguien te da **solo *feedback* positivo** sobre lo que haces?
+
+2. ¿Qué sientes cuando alguien te da **solo *feedback* negativo**?
+:::
+
+
+Estas son las respuestas más comunes del taller a la primera pregunta, _cuando todo es positivo_:
+
+- "Siento que no estoy en el lugar correcto."
+- "Empiezo a preguntarme si no me quieren confrontar con las cosas que podría mejorar."
+- "Siento que me estoy perdiendo lo mejor de tener una mentora, si no va a compartir lo que sabe."
+- "Siento que no le importa lo que estoy haciendo"
+- "No creo que esté prestando real atención a mi proyecto"
+
+Recibir elogios es agradable, pero si son *todo* lo que recibimos empezamos a sospechar: no puedo estar haciendo todo bien todo el tiempo. ¿Me prestan atención? ¿Creen que no vale la pena dedicarme tiempo para que crezca?
+
+### Cuando todo es negativo
+
+Las respuestas a la segunda pregunta:
+
+- "Me desanimaría."
+- "Pensaría que a mi mentor no le interesa ayudarme a crecer y mejorar."
+- "Me haría dudar de que mi mentora sepa evaluar la calidad de manera constructiva."
+- "Puede ser abrumador: aunque cada crítica sea cierta y bienintencionada, todas juntas son difíciles de procesar, y terminas sin poder aprovechar ninguna."
+
+El efecto es el mismo que en el caso anterior, pero al revés: "no hay nada que pueda hacer bien, no hay nada que rescatar".
+
+**Ninguno de los dos extremos le hace bien a quien aprende, ni a quien acompaña.** Buscamos equilibrio entre lo positivo y lo que hay que mejorar.
+
+Como idea general, una devolución constructiva se puede organizar de la siguiente manera:
+
+1. **Empieza por lo positivo.** La mayoría de las veces hay algo bien hecho que se puede rescatar.
+2. **Sé específico sobre lo que hay que mejorar.** No seas demasiado general, da detalles para poder identificar donde es necesario trabajarÑ "este aspecto es el que hay que revisar".
+3. **Da un paso más: sugiere por dónde empezar.** Cómo podría la persona comenzar a arreglar o mejorar ese aspecto.
+
+Teniendo en cuenta estos tres puntos, estamos dando una retroalimentación con la que se puede trabajar. 
+
+### Principios para un *feedback* accionable
+
+Es más fácil dar y recibir _feedback_ cuando ambas partes comparten
+expectativas sobre lo que está y no está dentro del alcance y sobre cómo 
+deben formularse los comentarios.  
+
+- _Intenta ser útil_: el objetivo es que la otra persona pueda hacer algo con lo que le dices.
+
+- _Ve a lo concreto_: céntrate en comportamientos y productos observables (ejemplo: "la función `leer_datos()` no tiene ejemplos en la documentación")
+
+- _Habla por ti_: "Yo creo", "en mi experiencia", "a mí me costó entender…". Evita las generalizaciones ("todas las personas que…", "la gente de tal lugar…")
+
+- _Equilibra los elogios y los comentarios críticos_: es importante decirle a las personas lo que deben seguir haciendo, así como lo que deben cambiar.
 
 ## Modelo _GROW_ {#grow-model}
 
