@@ -267,11 +267,33 @@ Las personas tienen vidas fuera del programa y sus resposabilidades y compromiso
 Lo importante es **detectar temprano** cuando algo no funciona (una reunión a la que la persona no se presenta, mensajes sin respuesta) y avisar. Si se interviene a tiempo, casi siempre se puede ayudar a que la persona siga en el programa; si se espera demasiado, es probable perderla.
 Hemos adaptado horarios y recursos para ayudar a una mejor participación.
 
+### Formas de relacionarse con la mentoría
+
+Durante los talleres surgió una pregunta interesante: ¿qué hacer con personas aprendices que fueron educadas para "dar la respuesta correcta", impresionar a su mentor y ser muy deferentes? 
+
+Esto se puede manifestar de diversas maneras, pero una que hemos observado es que las personas no acuden a sus mentores en busca de ayuda, sino que intentan demostrar que ya sabían resolver los problemas solas.
+
+Algunas estrategias para trabajar esta situación:
+
+- **Explicitar el rol desde el principio.** La mentoría es un apoyo. No saber algo está bien; el programa es un espacio para aprender para todas las personas participantes.
+- **Normalizar el "no sé"**, también desde las personas mentoras: "esto no lo sé, averigüémoslo juntas" o "esto no lo sé, preguntemos a otros mentores".
+- **Valorar el desacuerdo.** si la persona mentoreada se anima a decir "no estoy de acuerdo" o "no entiendo" es una persona que está aprovechando la mentoría. Hay una independencia que sabotea el proyecto (no pedir ayuda) y otra que lo enriquece (tener la confianza de discutir con quien nos mentorea).
+- **Pedir ayuda a la coordinación** si la persona no responde o no se compromete (esto también va para ambos roles).
+
 ## Modelo _GROW_ {#grow-model}
 
-**Objetivo:** Acuerda un tema y un objetivo o una o dos metas a más largo plazo.
+Para estructurar las reuniones proponemos el **modelo _GROW_** ("crecer", en inglés). 
 
-**Realidad:** autoevaluación, ejemplos concretos.
+::: {.callout-note}
+Este modelo que se usa sobre todo en *coaching*, pero muchos programas de mentoría lo adoptaron. 
+En nuestro caso lo tomamos del programa de mentoría de _Mozilla Open Leaders_.  
+:::
+
+Su nombre viene de las iniciales de sus cuatro etapas:
+
+**Objetivo o Meta (_Goal_):** Acuerda un tema y un objetivo o una o dos metas a más largo plazo. Por ejemplo, si se está desarrollando un paquete nuevo: "este mes vamos a definir el alcance del paquete: qué funciones va a tener, en qué idioma van a estar las funciones y la documentación". Si el paquete va a ir a revisión: "este mes revisamos las pruebas", o la licencia, o la gobernanza del paquete.
+
+**Realidad (_Reality_):** autoevaluación de donde se está en este momento y que nos falta para llegar a los objetivos, usando ejemplos concretos: "Quiero un paquete que haga cinco cálculos." "¿Y dónde estás hoy?" "No tengo ninguna función todavía y tengo que aprender a hacer tres de esos cinco cálculos."
 
 **Opciones:** sugerencias ofrecidas y elecciones realizadas.
 
