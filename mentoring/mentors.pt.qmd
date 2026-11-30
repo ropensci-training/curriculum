@@ -48,6 +48,21 @@ Durante esse treinamento e orientação, Fausti adquirirá habilidades de mentor
 - Quais são as ferramentas úteis quando você orienta alguém em um projeto?
 - Como o programa é organizado?
 
+## Recursos
+
+Esses materiais de treinamento utilizam:
+
+- um conjunto de [slides](),
+- um [documento compartilhado]() com os exercícios a serem resolvidos durante a aula, para fazer anotações compartilhadas e também para compartilhar recursos,
+- uma [pesquisa de opinião]()
+
+Também fornecemos aos mentores e mentoras ferramentas para desempenhar suas funções:
+
+- [Diretrizes para mentores e mentoras do Programa rOpenSci Champions](https://ropensci-org.github.io/champions-mentor-guidelines/)
+- [Modelos de reuniões]()
+- [Formulário de relatório de reunião]()
+- [Cronograma mensal de mentoria]()
+
 ## Fontes
 
 Usamos diferentes fontes para criar este treinamento e o material. Agradecemos a essas organizações e seus autores e autoras por compartilharem seus materiais sob uma licença aberta que podemos reutilizar e remixar.
