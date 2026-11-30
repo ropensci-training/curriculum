@@ -382,10 +382,6 @@ Al final de cada cohorte pedimos a mentores y participantes un consejo para el s
 - "Habla más con las otras personas mentoras." Compartir desafíos y logros con colegas ayuda. El programa organiza reuniones intencionales entre mentores.
 - "Mantén una conexión regular: escribe seguido, y también sobre cosas que no son el programa." En algunas culturas —muy marcadamente en América Latina— hace falta hablar de otras cosas además del tema que nos reúne para construir confianza. Vale la pena explorar si eso aplica a tu relación.
 
-## Caja de herramientas de la persona mentora
-
-Además de entrenamiento específico en las habilidades de mentoría, consideramos que es muy útil ofrecer andamiaje concreto a las personas mentoras. Estas son las herramientas que el Programa de Campeon(a|e)s de rOpenSci pone a disposición para quienes desarrollan este rol:
-
 
 
 
