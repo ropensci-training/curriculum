@@ -75,24 +75,66 @@ Fíjate en que casi todas las respuestas, positivas y negativas, hablan de las m
 
 ## Escucha activa
 
-Consejos para la escucha activa:
+::: {.callout-tip }
+### Ejercicio 2. ¿Cómo sabes que alguien te escucha? (5 minutos)
 
-- Suspende el juicio y escucha.
+Antes de leer esta sección, responde:
 
-- Presta toda tu atención a quien habla (no ensayes lo que 
-  vas a decir/contestar)
+- ¿Qué es la escucha activa?
 
-- Anima a la quien habla con señales verbales y no verbales.
+- Cuando hablas con otra persona, ¿cómo te das cuenta de que realmente te está prestando atención?
+:::
+
+En el taller, las respuestas fueron muy parecidas en todas las cohortes:
+
+- La escucha activa es cuando alguien me da su atención, cuando está interesado en lo que estoy diciendo.
+
+Me doy cuenta por:
+
+- **El lenguaje corporal**.
+- **Responde a lo que dijiste**, a veces repitiendo con sus propias palabras.
+- **Hace preguntas para aclarar**.
+- "si me interrumpe todo el tiempo, siento que no me está escuchando".
+
+Todas son buenas pistas, pero hay que tenes cuidado con el lenguaje corporal porque hay diferencias culturales y personales en la manera de mostrar atención. El lenguaje corporal es una pista entre otras, no una prueba.
+
+Lo que si es intercultural, es lo que hacemos con lo que escuchamos: reformular para comprobar que entendimos y hacer preguntas sobre lo que la otra persona dijo.
+
+### Consejos para la escucha activa:
+
+- _Suspende el juicio y escucha_: aunque por experiencia sospeches lo que va a pasar, primero escucha y entiende *por qué* la persona propone eso, por qué hace esa pregunta o por qué hace las cosas de esa manera.
+
+- _Presta toda tu atención a quien habla_: nada de revisar el correo o el teléfono mientras tanto. 
+
+- _No ensayes lo que vas a decir_: no armes tu respuesta antes de que la otra persona termine. Escucha primero y responde con base en lo que dijo.
+
+- _Anima a la quien habla con señales verbales y no verbales_:  asentir, un "ajá", un "contame más", una pregunta de seguimiento.
+
+- _Reformula y comprueba_: "Si entiendo bien, lo que te preocupa es…, ¿es así?".
 
 ## Preguntas efectivas
 
-Las preguntas nos permiten
+::: {.callout-tip}
+### Ejercicio 3. ¿Para qué preguntamos? (5 minutos)
 
-- Acceder a la información y analizarla.
+Responde antes de seguir leyendo:
 
-- Estimular el pensamiento y la creatividad.
+- ¿Por qué son importantes las preguntas en una mentoría?
+- ¿Qué tipo de preguntas te resultan útiles cuando alguien te acompaña?
+:::
 
-- Aprender mediante el debate.
+Si escuchamos con atención, podemos hacer preguntas que nos ayuden a **acceder a la información y analizarla**. ¿Cómo vamos a saber de qué se trata el proyecto, cuáles son sus objetivos en el programa o qué la está frenando? Preguntando, a partir de sus respuestas y de lo que comparte, y siguiendo con nuevas preguntas hasta tener información que sirva para aconsejar, recomendar o conectar.
+
+Las preguntas eficaces tienen además otros dos propósitos:
+
+
+Estimular el pensamiento y la creatividad
+: muchas veces vamos a conocer la respuesta, la solución o el procedimiento. Podemos darla directamente, o podemos guiar con preguntas para que la persona llegue por sí misma, descubra una manera de hacer las cosas o piense el problema desde otro ángulo.
+
+
+Aprender mediante el debate
+: la mentoría es de doble vía. Es un intercambio en el que ambas partes aprenden. Al preguntar, discutimos el proyecto: qué quiere hacer, cómo y por qué.
+
 
 Ver el modelo [*GROW (CRECE en Inglés)*](#grow-model) para ver ejemplos.
 
