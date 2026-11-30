@@ -216,14 +216,8 @@ Levando em conta esses três pontos, estamos oferecendo um feedback com o qual �
 
 - *Equilibre elogios e comentários críticos*       : é importante dizer às pessoas o que elas devem continuar fazendo, assim como o que devem mudar.
 
-::: 
-   {.callout-tip} 
-    
- 
-
-O 
- *     feedback*    flui nos dois sentidos. Quem orienta também precisa saber o que está sendo útil para a outra pessoa e o que não está. Uma boa prática é **     combinar desde o início**    como vocês vão dar *     feedback*    um ao outro: por exemplo, com que frequência e sobre quais assuntos.
-
+::: {.callout-tip} 
+O *feedback*    flui nos dois sentidos. Quem orienta também precisa saber o que está sendo útil para a outra pessoa e o que não está. Uma boa prática é **combinar desde o início**    como vocês vão dar *feedback* um ao outro: por exemplo, com que frequência e sobre quais assuntos.
 :::
 
 ## Estabelecer expectativas para a mentoria
@@ -232,14 +226,9 @@ A mentoria ocorre, principalmente, nas
  **     reuniões**   . É lá que vamos ouvir, perguntar e dar 
  *     feedback*   .
 
-::: 
-   {.callout-tip} 
-    
- 
-
+::: {.callout-tip} 
 No programa rOpenSci, solicitamos no mínimo 
  **     uma reunião por mês de meia hora**   . Se a pessoa precisar de mais e você puder oferecer, ótimo; se perceber que ela precisa de mais apoio do que você pode oferecer, avise a coordenação do programa para buscar ajuda.
-
 :::
 
 Uma das primeiras coisas a se fazer na primeira reunião é 
@@ -254,24 +243,19 @@ Uma das primeiras coisas a se fazer na primeira reunião é
  *         feedback*       ?
 - O que faremos se uma das duas pessoas não puder cumprir o combinado?
 
-::: 
-   {.callout-note} 
-    
- 
-
+:::{.callout-note} 
 ## Quem dá o primeiro passo?
 
 No programa rOpenSci, **     é o mentor quem inicia o contato**    e propõe o primeiro encontro.
    É muito provável que a estagiária esteja esperando por essa mensagem.
 Nesse primeiro encontro, as duas pessoas combinam como serão os próximos.
-   :::
+:::
 
 ### Algumas situações comuns e como lidar com elas
 
-::: 
-   {.callout-note}
-   Esta lista não exaustiva de situações e como lidar com elas baseia-se nas expectativas e nos acordos do programa rOpenSci.
-   :::
+:::{.callout-note}
+Esta lista não exaustiva de situações e como lidar com elas baseia-se nas expectativas e nos acordos do programa rOpenSci.
+:::
 
 ### Mudanças no projeto
 
@@ -306,17 +290,15 @@ Algumas estratégias para lidar com essa situação:
 Para estruturar as reuniões, propomos o 
  **     modelo *       GROW***    (“crescer”, em inglês).
 
-::: 
- {.callout-note}
-   Esse modelo é usado principalmente no 
- *     coaching*   , mas muitos programas de mentoria o adotaram.
-No nosso caso, o adotamos do programa de mentoria do 
- *     Mozilla Open Leaders*   .  
-   :::
+::: {.callout-note}
+Esse modelo é usado principalmente no *coaching*, 
+mas muitos programas de mentoria o adotaram.
+No nosso caso, o adotamos do programa de mentoria do *Mozilla Open Leaders*.  
+:::
 
 Seu nome vem das iniciais de suas quatro etapas:
 
-**Objetivo ou Meta (*       Goal*     ):**    Defina um tema e um objetivo ou uma ou duas metas de longo prazo. Por exemplo, se estiver desenvolvendo um novo pacote: “este mês vamos definir o escopo do pacote: quais funções ele terá, em que idioma estarão as funções e a documentação”. Se o pacote for passar por revisão: “este mês revisaremos os testes”, ou a licença, ou a governança do pacote.
+**Objetivo ou Meta (*Goal*):**    Defina um tema e um objetivo ou uma ou duas metas de longo prazo. Por exemplo, se estiver desenvolvendo um novo pacote: “este mês vamos definir o escopo do pacote: quais funções ele terá, em que idioma estarão as funções e a documentação”. Se o pacote for passar por revisão: “este mês revisaremos os testes”, ou a licença, ou a governança do pacote.
 
 **Realidade (*       Reality*     ):**    autoavaliação de onde estamos neste momento e do que ainda nos falta para alcançar os objetivos, usando exemplos concretos: “Quero um pacote que faça cinco cálculos.” “E onde você está hoje?” “Ainda não tenho nenhuma função e preciso aprender a fazer três desses cinco cálculos.”
 
@@ -324,15 +306,11 @@ Seu nome vem das iniciais de suas quatro etapas:
 
 **Caminho a seguir (*       Way forward*     ):**    são os próximos passos concretos que a pessoa dará entre esta reunião e a próxima para avançar em direção aos objetivos estabelecidos.
 
-::: 
-   {.callout-tip} 
-    
- 
-
+::: {.callout-tip} 
 #### Resumindo
 
-**o que ela deseja alcançar, onde está hoje em relação a isso, quais opções tem para avançar ou superar um obstáculo e qual é o próximo passo**   .
-   :::
+**o que ela deseja alcançar, onde está hoje em relação a isso, quais opções tem para avançar ou superar um obstáculo e qual é o próximo passo**.
+:::
 
 ### Perguntas para cada etapa
 
@@ -367,11 +345,7 @@ Na fase de definição de metas, é recomendável ajudar a formular objetivos
 
 Pensar em um plano de desenvolvimento de longo prazo com objetivos descritos que vão além do programa é um resultado valioso do processo. Ter um plano desse tipo ajuda a tornar o projeto mais aberto a novas contribuições e a deixar claro para seus usuários o que esperar no futuro.
 
-::: 
-   {.callout-tip icon="false"} 
-    
- 
-
+:::{.callout-tip icon="false"} 
 ## Exercício 5. Identificar o modelo GROW em uma conversa (15 minutos, em grupos de 3 ou 4 pessoas)
 
 Assistam a um vídeo curto (de cerca de dois minutos) em que uma pessoa usa o modelo GROW para orientar outra. No workshop, usamos um vídeo de exemplo cujo link está no documento compartilhado; qualquer demonstração breve de uma conversa GROW serve.
@@ -381,16 +355,12 @@ Assistam a um vídeo curto (de cerca de dois minutos) em que uma pessoa usa o mo
 3. Discutam: o que os surpreendeu? Seria possível fazer algo assim em dois minutos?
 
 Ao terminar, cada grupo compartilha suas respostas com o restante.
-   :::
+:::
 
 Um comentário frequente depois de assistir ao vídeo é que 
  **     parece estranho que quem acompanha apenas faça perguntas, e mesmo assim dê certo**   : no final das contas, a sessão é boa. É claro que, às vezes, apenas fazer perguntas não é suficiente. A ideia não é deixar de dar conselhos, mas sim orientar por meio de perguntas para que a pessoa encontre suas próprias respostas e aconselhar quando for necessário.
 
-::: 
-   {.callout-tip icon="false"} 
-    
- 
-
+:::{.callout-tip icon="false"} 
 ## Exercício 6. Praticar o modelo GROW em duplas (15 minutos)
 
 1. Formem duplas. Uma pessoa será 
@@ -404,7 +374,7 @@ Um comentário frequente depois de assistir ao vídeo é que
  *         feedback*        ao mentor sobre o uso do modelo, seguindo a receita de três passos: algo positivo, algo específico a ser melhorado e uma sugestão de por onde começar.
 
 5. Se houver tempo, troquem os papéis.
-         :::
+:::
 
 Quase todos os grupos dizem que precisariam de mais tempo. Isso é normal. O objetivo é tentar usar o modelo antes de aplicá-lo à pessoa que vocês deverão orientar.
 
