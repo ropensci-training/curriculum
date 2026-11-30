@@ -295,62 +295,98 @@ Su nombre viene de las iniciales de sus cuatro etapas:
 
 **Realidad (_Reality_):** autoevaluación de donde se está en este momento y que nos falta para llegar a los objetivos, usando ejemplos concretos: "Quiero un paquete que haga cinco cálculos." "¿Y dónde estás hoy?" "No tengo ninguna función todavía y tengo que aprender a hacer tres de esos cinco cálculos."
 
-**Opciones:** sugerencias ofrecidas y elecciones realizadas.
+**Opciones (_Options_):** sugerencias ofrecidas y elecciones realizadas. "Que te parece priorizar esos cinco cálculos y planificar una primera version del paquete con los dos que ya conoces?"
 
-**Camino a seguir:** próximos pasos.
+**Camino a seguir (_Way forward_):** son próximos pasos croncretos que la persona va a dar entre esta reunión y la próxima para avanzar hacia los objetivos planteados.
 
-Consejos para el modelo _GROW_:
+::: {.callout-tip}
+#### Resumiendo
 
-- "Pregunta" en lugar de "habla".
+**qué quiere lograr, dónde está hoy respecto de eso, qué opciones tiene para avanzar o quitar un bloqueo, y cuál es el próximo paso**.
+:::
 
-- Ilustra y comprueba la comprensión.
+### Preguntas para cada etapa
 
-- ¡Piensa de forma creativa!
+Aqui tenemos una lista de preguntas de ejemplos que pueden ser útiles para cada etapa del modelo.
 
-- No necesitas ser una persona experta en la situación: estás 
-  facilitando.
+| Etapa | Preguntas posibles |
+|:------|:-------------------|
+| **Objetivos** | ¿Qué quieres conseguir?, ¿Qué ocurrirá cuando lo hayas conseguido?, ¿Cómo sabrás que lo lograste? |
+| **Realidad** | ¿Qué está ocurriendo en este momento?, ¿Qué te impide seguir adelante?, ¿Qué intentaste?, ¿Qué pasó cuando lo intentaste?, ¿Qué aprendiste? |
+| **Opciones** | ¿Qué podrías hacer?, ¿Qué más podrías hacer?, ¿Cuáles son las ventajas y desventajas de cada opción?, ¿Quieres que te haga sugerencias?, ¿Qué opciones te gustan más?, ¿ Cuál es realista? |
+| **Camino a seguir** | ¿Qué vas a hacer? ¿Cuál será el primer paso? ¿Cuándo vas a empezar y terminar cada paso? ¿Qué apoyo necesitas y de quién? |
 
-Ejemplos de preguntas:
+Dos preguntas merecen un comentario aparte:
 
-META u OBJETIVOS
+- **"¿Te gustaría que te hiciera una sugerencia?"** A veces la persona sabe perfectamente qué tiene que hacer y solo necesita ordenarlo en voz alta. Otras veces no tiene una idea clara. Preguntar antes de sugerir respeta que el proyecto es suyo.
 
-- ¿Qué quieres conseguir?
+- **"¿Cuál es realista?"** Una opción puede ser muy buena y aun así imposible (por ejemplo, si requiere viajar todos los días a otra ciudad para usar una herramienta).
 
-- ¿Qué ocurrirá cuando lo hayas conseguido?
+### Objetivos SMART
 
-- Los OBJETIVOS pueden ser _SMART_ (inteligentes en Inglés): Específicos, Mensurables, Alcanzables, Realistas y Temporales.
+En la etapa de meta conviene ayudar a formular objetivos **SMART** (inteligentes en Inglés): *Specific* (específicos), *Measurable* (medibles), *Achievable* (alcanzables), *Realistic* (realistas) y *Time-bound* (con plazo). El plazo es siempre lo más difícil: el programa dura un año, pero las personas participantes tienen dedicación parcial. Hay que ser realistas sobre lo que se puede lograr con el tiempo que efectivamente tienen.
 
-REALIDAD
+| Objetivo muy general | Objetivo SMART |
+|:---------------|:-----------|
+| "Mejorar la documentación del paquete." | "Antes de la próxima reunión, agregar al menos un ejemplo ejecutable a cada una de las 6 funciones exportadas." |
+| "Hacer las pruebas." | "Este mes, escribir pruebas con testthat para las tres funciones de lectura de datos y que pasen en GitHub Actions." |
 
-- ¿Qué está ocurriendo en este momento?
+Pensar en un plan de desarrollo a largo plazo con objetivos descriptos que van más allá del programa es un producto valioso del proceso.  Tener un plan de este tipo ayuda a que el proyecto sea mas amigable a nuevas contribuciones y que sea claro con sus usuarios sobre que esperar en el futuro.
 
-- ¿Qué te impide seguir adelante?
+::: {.callout-tip icon="false"}
+## Ejercicio 5. Identificar el modelo GROW en una conversación (15 minutos, en grupos de 3 o 4 personas)
 
-- ¿Qué has intentado?
+Miren un video corto (de unos dos minutos) en el que una persona usa el modelo GROW para acompañar a otra. En el taller usamos un video de ejemplo enlazado en el documento compartido; cualquier demostración breve de una conversación GROW sirve.
 
-- ¿Qué ha pasado?
+1. Mientras miran, identifiquen cada etapa: **G**, **R**, **O** y **W**. Pueden pausar, anotar y seguir.
+2. Escriban en el documento compartido, para cada etapa, qué preguntas hizo quien acompaña y qué respondió la otra persona.
+3. Discutan: ¿qué les sorprendió? ¿Podrían hacer algo así en dos minutos?
 
-- ¿Qué has aprendido?
+Al terminar, cada grupo comparte sus respuestas con el resto.
+:::
 
-OPCIONES
+Un comentario frecuente después de ver el video es que **resulta extraño que quien acompaña solo haga preguntas, y aun así funcione**: al final, la sesión es buena. Por supuesto, a veces solo preguntar no alcanza. La idea no es renunciar a aconsejar, sino guiar con preguntas para que la persona encuentre sus respuestas, y aconsejar cuando haga falta.
 
-- ¿Qué podrías hacer? ¿Qué otra cosa más podrías hacer?
+::: {.callout-tip icon="false"}
+## Ejercicio 6. Practicar el modelo GROW en parejas (15 minutos)
 
-- ¿Cuáles son las ventajas/desventajas de cada opción?
 
-- ¿Quieres que te haga sugerencias?
+1. Formen grupos de dos Una persona será **mentora** y la otra **mentoreada**.
 
-- ¿Qué opciones te gustan más?
+2. La persona que recibirá la mentoría, usa el problema que escribió en la tercera pregunta del **Ejercicio 1** ("un problema sobre el que te gustaría recibir mentoría ahora mismo"). Si quiere, puede ajustar un poco cómo lo formuló antes de empezar.
 
-CAMINO A SEGUIR
+3. La persona mentora conduce una conversación de unos 8 minutos siguiendo las cuatro etapas GROW y usando la tabla de preguntas de esta sección.
 
-- ¿Qué vas a hacer?
+4. Al final, la persona mentoreada da *feedback* a la persona mentora sobre su uso del modelo, usando la receta de tres pasos: algo positivo, algo específico para mejorar y una sugerencia de por dónde empezar.
 
-- ¿Cuál será el primer paso?
+5. Si hay tiempo, intercambien los roles.
+:::
 
-- ¿Cuándo exactamente vas a empezar y terminar cada paso?
+Casi todos los grupos dicen que hubieran necesitado más tiempo. Es normal. El objetivo es intentar usar el modelo antes de utilizarlo con la persona que deberan mentorear.
 
-- ¿Qué apoyo necesitas y de quién?
+### Consejos para usar el modelo _GROW_:
+
+- "Pregunta" en lugar de "hablar".
+
+- Ilustra y comprueba tu comprensión.
+
+- Aunque seas una persona experta, estás facilitando.
+
+
+### Consejos de mentoras y mentores de cohortes anteriores
+
+Al final de cada cohorte pedimos a mentores y participantes un consejo para el siguiente grupo. Algunos de ellos:
+
+- "Deja que tu campeón/a hable más que tú, y sobre todo dale pequeños empujones en la dirección que necesita."
+- "Aprovecha más el chat asincrónico (por ejemplo, Slack)." Encontrar horarios y tener una conexión lo bastante buena para una videollamada fue un desafío; los mensajes asincrónicos también son una herramienta de mentoría.
+- "Habla más con las otras personas mentoras." Compartir desafíos y logros con colegas ayuda. El programa organiza reuniones intencionales entre mentores.
+- "Mantén una conexión regular: escribe seguido, y también sobre cosas que no son el programa." En algunas culturas —muy marcadamente en América Latina— hace falta hablar de otras cosas además del tema que nos reúne para construir confianza. Vale la pena explorar si eso aplica a tu relación.
+
+## Caja de herramientas de la persona mentora
+
+Además de entrenamiento específico en las habilidades de mentoría, consideramos que es muy útil ofrecer andamiaje concreto a las personas mentoras. Estas son las herramientas que el Programa de Campeon(a|e)s de rOpenSci pone a disposición para quienes desarrollan este rol:
+
+
 
 
 ## Para seguir leyendo
