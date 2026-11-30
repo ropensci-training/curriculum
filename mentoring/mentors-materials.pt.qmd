@@ -2,19 +2,14 @@
 title: Funções e habilidades de mentoria
 ---
 
-::: 
-   {.callout-note} 
+:::{.callout-note} 
     
- 
-
 ## Em revisão
-
-Você está lendo a 
- **     primeira edição em andamento, em espanhol,**    deste livro, baseada no currículo de formação do programa Campones/as da rOpenSci.
+Você está lendo a **primeira edição em andamento, em portuguese,**  deste livro, baseada no currículo de formação do programa Campones/as da rOpenSci.
 Este capítulo deve estar legível, mas está passando por um polimento final.
 
-**Fonte do conteúdo migrado:**    este capítulo provém do repositório [     ropensci-mentors](https://github.com/ropensci-training/ropensci-mentors)   .
-   :::
+**Fonte do conteúdo migrado:**este capítulo provém do repositório [ropensci-mentors](https://github.com/ropensci-training/ropensci-mentors).
+:::
 
 ## Descrição das funções
 
@@ -24,26 +19,20 @@ Os mentores desempenharão um papel vital no Programa
 Além disso, conectarão seus orientandos a pessoas,
    programas e organizações, recomendando recursos,
    leituras, treinamentos e experiências.
-
-    Também fornecerão feedback sobre o projeto do(a) campeão(ã).
+Também fornecerão feedback sobre o projeto do(a) campeão(ã).
 
 Você trabalhará com a pessoa que orientar para desenvolver seu projeto e dará seu apoio na realização de outras atividades, entre as quais: dar uma palestra,
    escrever artigos ou notas técnicas para o blog do rOpenSci e ensinar outras pessoas da comunidade.
 
-::: 
-   {.callout-tip}
-   No programa de campeões do rOpenSci, a função tem duração de um ano. Espera-se que o compromisso total de tempo seja de aproximadamente **     2 a 4 horas por mês**
-   :::
+::: {.callout-tip}
+No programa de campeões do rOpenSci, a função tem duração de um ano. Espera-se que o compromisso total de tempo seja de aproximadamente **2 a 4 horas por mês**
+:::
 
 ## Habilidades de mentoria
 
 Quase todos nós já estivemos, em algum momento, de um lado ou de outro de uma relação de mentoria, mesmo que não tenhamos chamado assim: uma orientadora de tese, um colega de trabalho mais experiente, alguém de uma comunidade que nos ajudou a enviar nossa primeira contribuição para um projeto. Antes de falarmos sobre técnicas, vamos começar pela nossa própria experiência.
 
-::: 
-   {.callout-note} 
-    
- 
-
+::: {.callout-note} 
 ## Exercício 1. Reflexão sobre a mentoria (10 minutos)
 
 Pense em uma experiência que você tenha tido como mentor(a) ou quando recebeu orientação. Responda a estas perguntas por escrito:
@@ -53,7 +42,6 @@ Pense em uma experiência que você tenha tido como mentor(a) ou quando recebeu 
 3. **Pense em um problema sobre o qual você gostaria de receber orientação neste momento.**        Guarde essa resposta: vamos usá-la mais adiante, no Exercício 6.
 
 Se estiverem trabalhando em grupo, escrevam as respostas em um documento compartilhado (cada pessoa ao lado do próprio nome) e, em seguida, leiam e comentem as respostas dos demais.
-
 :::
 
 ### Algumas respostas a este exercício
@@ -89,11 +77,7 @@ Observe que quase todas as respostas, positivas e negativas, mencionam as mesmas
 
 ## Escuta ativa
 
-::: 
-   {.callout-tip } 
-    
- 
-
+:::{.callout-tip} 
 ### Exercício 2. Como você sabe que alguém está ouvindo você? (5 minutos)
 
 Antes de ler esta seção, responda:
@@ -101,7 +85,7 @@ Antes de ler esta seção, responda:
 - O que é a escuta ativa?
 
 - Quando você conversa com outra pessoa, como percebe que ela está realmente prestando atenção em você?
-         :::
+:::
 
 No workshop, as respostas foram muito semelhantes em todos os grupos:
 
@@ -132,26 +116,21 @@ O que sim é intercultural é o que fazemos com o que ouvimos: reformular para c
 
 ## Perguntas eficazes
 
-::: 
-   {.callout-tip} 
-    
- 
-
+:::{.callout-tip} 
 ### Exercício 3. Por que fazemos perguntas? (5 minutos)
 
 Responda antes de continuar lendo:
 
 - Por que as perguntas são importantes em um processo de mentoria?
 - Que tipo de perguntas você considera úteis quando alguém está te acompanhando?
-         :::
+:::
 
-Se ouvirmos com atenção, podemos fazer perguntas que nos ajudem a 
- **     acessar as informações e analisá-las**. Como vamos saber do que se trata o projeto, quais são seus objetivos no programa ou o que está atrapalhando seu andamento? Fazendo perguntas, com base nas respostas e no que a pessoa compartilha, e continuando com novas perguntas até termos informações que sirvam para aconselhar, recomendar ou conectar.
+Se ouvirmos com atenção, podemos fazer perguntas que nos ajudem a **acessar as informações e analisá-las**. Como vamos saber do que se trata o projeto, quais são seus objetivos no programa ou o que está atrapalhando seu andamento? Fazendo perguntas, com base nas respostas e no que a pessoa compartilha, e continuando com novas perguntas até termos informações que sirvam para aconselhar, recomendar ou conectar.
 
 As perguntas eficazes têm, além disso, outros dois objetivos:
 
 Estimular o pensamento e a criatividade
-   : muitas vezes já sabemos a resposta, a solução ou o procedimento. Podemos fornecê-la diretamente ou podemos orientar com perguntas para que a pessoa chegue por conta própria, descubra uma maneira de fazer as coisas ou pense no problema sob outro ângulo.
+: muitas vezes já sabemos a resposta, a solução ou o procedimento. Podemos fornecê-la diretamente ou podemos orientar com perguntas para que a pessoa chegue por conta própria, descubra uma maneira de fazer as coisas ou pense no problema sob outro ângulo.
 
 Aprender por meio do debate
    : a mentoria é uma via de mão dupla. É uma troca na qual ambas as partes aprendem. Ao fazer perguntas, discutimos o projeto: o que a pessoa quer fazer, como e por quê.
@@ -169,37 +148,25 @@ Aprender por meio do debate
 
 As perguntas fechadas são úteis, mas uma conversa de mentoria não deve consistir apenas em perguntas do tipo “sim” ou “não”.
 
-::: 
- {.callout-tip}
-   Veja o modelo 
-   [*GROW (CRECE em inglês)*](#grow-model) 
-     para ver mais exemplos de perguntas de acordo com o objetivo que tenhamos para a reunião.
-   :::
+:::{.callout-tip}
+Veja o modelo [*GROW (CRECE em inglês)*](#grow-model) para ver mais exemplos de perguntas de acordo com o objetivo que tenhamos para a reunião.
+:::
 
-## Dar feedback (*     feedback*   )
+## Dar feedback (*feedback*)
 
-Todos nós já passamos pela experiência de receber 
- *     feedback* tanto positivo quanto negativo, sobre o que fazemos. Vamos começar refletindo sobre essas experiências.
+Todos nós já passamos pela experiência de receber *feedback* tanto positivo quanto negativo, sobre o que fazemos. Vamos começar refletindo sobre essas experiências.
 
-::: 
-   {.callout-tip} 
-    
- 
-
-### Exercício 4. 
- *     Feedback*    apenas positivo, 
- *     feedback*    apenas negativo (10 minutos)
+:::{.callout-tip}
+### Exercício 4. *Feedback*  apenas positivo, *feedback* apenas negativo (10 minutos)
 
 Responda primeiro à pergunta 1 e só depois passe para a 2.
 
-1. O que você sente quando alguém lhe dá 
- **         apenas *           feedback*          positivo**        sobre o que você faz?
+1. O que você sente quando alguém lhe dá  **apenas *feedback*          positivo** sobre o que você faz?
 
-2. O que você sente quando alguém lhe dá **         apenas *           feedback*          negativo**       ?
-         :::
+2. O que você sente quando alguém lhe dá **apenas *feedback*          negativo**?
+:::
 
-Estas são as respostas mais comuns do workshop para a primeira pergunta, 
- *     quando tudo é positivo*   :
+Estas são as respostas mais comuns do workshop para a primeira pergunta, *quando tudo é positivo*:
 
 -  “Sinto que não estou no lugar certo.”
 -  “Começo a me perguntar se não querem me confrontar com as coisas que eu poderia melhorar.”
@@ -208,7 +175,7 @@ Estas são as respostas mais comuns do workshop para a primeira pergunta,
 -  “Não acho que ela esteja prestando atenção de verdade no meu projeto”
 
 Receber elogios é agradável, mas se forem 
- *     tudo*    o que recebemos, começamos a suspeitar: não posso estar fazendo tudo certo o tempo todo. Estão prestando atenção em mim? Acham que não vale a pena dedicar tempo a mim para que eu cresça?
+ *tudo*    o que recebemos, começamos a suspeitar: não posso estar fazendo tudo certo o tempo todo. Estão prestando atenção em mim? Acham que não vale a pena dedicar tempo a mim para que eu cresça?
 
 ### Quando tudo é negativo
 
