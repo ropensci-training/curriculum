@@ -65,7 +65,7 @@ También proporcionamos a los mentores y mentoras herramientas para desempeñar 
 
 Utilizamos diferentes fuentes para construir esta formación y el material. Damos las gracias a estas organizaciones y a sus autores por compartir su material bajo una licencia abierta que podemos reutilizar y remezclar.
 
-- [Mozilla Líderes Abiertos](https://foundation.mozilla.org/en/initiatives/mozilla-open-leaders/)
+- [Mozilla _Open Leaders_](https://foundation.mozilla.org/en/initiatives/mozilla-open-leaders/)
 - [Enseñar tecnología en comunidad](https://teachtogether.tech/en/index.html)
 - [Formación de Instructores de The Carpentries](https://carpentries.github.io/instructor-training/)
 

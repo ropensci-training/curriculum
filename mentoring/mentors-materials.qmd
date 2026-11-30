@@ -206,11 +206,66 @@ deben formularse los comentarios.
 
 - _Intenta ser útil_: el objetivo es que la otra persona pueda hacer algo con lo que le dices.
 
-- _Ve a lo concreto_: céntrate en comportamientos y productos observables (ejemplo: "la función `leer_datos()` no tiene ejemplos en la documentación")
+- _Ve a lo concreto_: céntrate en comportamientos y productos observables (ejemplo: "la función `leer_datos()` no tiene ejemplos en la documentación").
 
 - _Habla por ti_: "Yo creo", "en mi experiencia", "a mí me costó entender…". Evita las generalizaciones ("todas las personas que…", "la gente de tal lugar…")
 
 - _Equilibra los elogios y los comentarios críticos_: es importante decirle a las personas lo que deben seguir haciendo, así como lo que deben cambiar.
+
+::: {.callout-tip}
+
+El *feedback* va en las dos direcciones. Quien mentorea también necesita saber qué le está sirviendo a la otra persona y qué no. Una buena práctica es **acordar al principio** cómo se van a dar *feedback* mutuamente: por ejemplo: con qué frecuencia, sobre qué cosas.
+
+:::
+
+## Establecer expectativas de la mentoría
+
+La mentoría ocurre, sobre todo, en las **reuniones**. Es ahí donde vamos a escuchar, preguntar y dar *feedback*.
+
+::: {.callout-tip}
+
+En el programa de rOpenSci pedimos un mínimo de **una reunión al mes de media hora**. Si la persona necesita más y tú puedes darlo, perfecto; si ves que necesita más apoyo del que puedes ofrecer, avisa a la coordinación del programa para buscar ayuda.
+
+:::
+
+Una de las primeras cosas que hay que hacer en la primera reunión es **establecer expectativas**: 
+ponerse de acuerdo sobre qué quiere lograr cada persona en el programa. 
+Algunas preguntas que ayudan:
+
+- ¿Cuáles son nuestros objetivos en el programa? 
+- ¿Cómo nos vamos a comunicar? ¿Reuniones sincrónicas, mensajes en Slack, ambas?
+- ¿Con qué frecuencia y en qué horario, considerando nuestras zonas horarias?
+- ¿Cómo prefieres recibir *feedback*?
+- ¿Qué hacemos si alguna de las dos personas no puede cumplir con lo acordado?
+
+::: {.callout-note}
+## ¿Quién da el primer paso?
+
+En el programa de rOpenSci, **la persona mentora es quien inicia el contacto** y propone la primera reunión. 
+Lo más probable es que la aprendiz esté esperando ese mensaje. 
+En esa primera reunión se acuerda, entre las dos personas, cómo serán las siguientes.
+:::
+
+### Algunas situaciones comunes y como manejarlas
+
+::: {.callout-note}
+Esta lista no exaustiva de situaciones y como manejarlas se basan en las expectavivas y acuerdos del programa de rOpenSci. 
+:::
+
+
+### Cambios en el proyecto
+
+A veces el proyecto con el que alguien entró al programa deja de ser viable: cambia de trabajo, pierde acceso a los datos, cambia el calendario o las prioridades de la institución o equipo con el que trabajaba.
+
+Una vez que agotamos las instancias para intentar cumplir con el proyecto propuesto, **está bien cambiar** por una versión diferente de ese mismo proyecto o una nueva idea.
+
+El trabajo de la persona mentora en ese caso es ayudar a pensar el nuevo proyecto, con un alcance realizable en la duración del proyecto y avisar a la coordinación para recibir apoyo en la reformulación.
+
+### Flexibilidad
+
+Las personas tienen vidas fuera del programa y sus resposabilidades y compromisos pueden tener cambios durante el programa que comprometan su participación plena. 
+Lo importante es **detectar temprano** cuando algo no funciona (una reunión a la que la persona no se presenta, mensajes sin respuesta) y avisar. Si se interviene a tiempo, casi siempre se puede ayudar a que la persona siga en el programa; si se espera demasiado, es probable perderla.
+Hemos adaptado horarios y recursos para ayudar a una mejor participación.
 
 ## Modelo _GROW_ {#grow-model}
 
