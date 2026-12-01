@@ -1,0 +1,404 @@
+---
+title: Funções e habilidades de mentoria
+---
+
+:::{.callout-note} 
+    
+## Em revisão
+Você está lendo a **primeira edição em andamento, em portuguese,**  deste livro, baseada no currículo de formação do programa Campones/as da rOpenSci.
+Este capítulo deve estar legível, mas está passando por um polimento final.
+
+**Fonte do conteúdo migrado:**este capítulo provém do repositório [ropensci-mentors](https://github.com/ropensci-training/ropensci-mentors).
+:::
+
+## Descrição das funções
+
+Os mentores desempenharão um papel vital no Programa selecionando,
+orientando e inspirando as pessoas que irão orientar.
+Além disso, conectarão seus orientandos a pessoas, programas e organizações, recomendando recursos, leituras, treinamentos e experiências.
+Também fornecerão feedback sobre o projeto do(a) campeão(ã).
+
+Você trabalhará com a pessoa que orientar para desenvolver seu projeto e dará seu apoio na realização de outras atividades, entre as quais: dar uma palestra,escrever artigos ou notas técnicas para o blog do rOpenSci e ensinar outras pessoas da comunidade.
+
+::: {.callout-tip}
+No programa de campeões do rOpenSci, a função tem duração de um ano. Espera-se que o compromisso total de tempo seja de aproximadamente **2 a 4 horas por mês**
+:::
+
+## Habilidades de mentoria
+
+Quase todos nós já estivemos, em algum momento, de um lado ou de outro de uma relação de mentoria, mesmo que não tenhamos chamado assim: uma orientadora de tese, um colega de trabalho mais experiente, alguém de uma comunidade que nos ajudou a enviar nossa primeira contribuição para um projeto. Antes de falarmos sobre técnicas, vamos começar pela nossa própria experiência.
+
+::: {.callout-note} 
+## Exercício 1. Reflexão sobre a mentoria (10 minutos)
+
+Pense em uma experiência que você tenha tido como mentor(a) ou quando recebeu orientação. Responda a estas perguntas por escrito:
+
+1. **O que deu certo ou o que foi útil** ? Como era o relacionamento? Em que isso te ajudou? O que de útil seu mentor(a) ou seu(sua) aprendiz disse ou fez? Por que essa experiência funcionou?
+2. **** O que**não funcionou?**        O que você precisava e seu mentor(a) ou pupilo(a) não conseguiu lhe dar, ou não entendeu?
+3. **Pense em um problema sobre o qual você gostaria de receber orientação neste momento.**        Guarde essa resposta: vamos usá-la mais adiante, no Exercício 6.
+
+Se estiverem trabalhando em grupo, escrevam as respostas em um documento compartilhado (cada pessoa ao lado do próprio nome) e, em seguida, leiam e comentem as respostas dos demais.
+:::
+
+### Algumas respostas a este exercício
+
+É interessante observar como as respostas a este exercício se repetem entre as turmas, apesar de serem pessoas de diferentes países, disciplinas e cursos.
+
+Entre as coisas que 
+ **     funcionaram**   , as pessoas mencionaram:
+
+- Uma mentora que 
+ *         se dedicava*        ao relacionamento e era sincera.
+- Generosidade em compartilhar conhecimento e experiência.
+- Conhecer-se melhor, tanto no aspecto pessoal quanto no técnico.
+- Sentir-se apoiada: “minha mentora me fez sentir segura quando outra pessoa criticou meu trabalho”.
+- Confiança para expressar ideias.
+- Ser tratada como colega e não “apenas como aluna”.
+- Perguntas bem pensadas e abertura à curiosidade de quem está aprendendo.
+
+Entre as coisas que 
+ **     não deram certo**   :
+
+- Um mentor que não respondia.
+- Conselhos genéricos, que davam a impressão de que ele não tinha ouvido.
+- Pouca interação presencial e comunicação limitada.
+- Não saber quando perguntar para superar um impasse.
+- Não saber que a mentora iria mudar de emprego, o que deixou o aprendiz sem acompanhamento.
+- As diferenças de fuso horário.
+- Uma visão única do que significa “ter sucesso”.
+
+Observe que quase todas as respostas, positivas e negativas, mencionam as mesmas três coisas: 
+ **     se a outra pessoa ouvia**, 
+ **     que tipo de perguntas ela fazia**    e **     como ela respondia à sua opinião**   . Essas são, justamente, as três habilidades que veremos neste capítulo.
+
+## Escuta ativa
+
+:::{.callout-tip} 
+### Exercício 2. Como você sabe que alguém está ouvindo você? (5 minutos)
+
+Antes de ler esta seção, responda:
+
+- O que é a escuta ativa?
+
+- Quando você conversa com outra pessoa, como percebe que ela está realmente prestando atenção em você?
+:::
+
+No workshop, as respostas foram muito semelhantes em todos os grupos:
+
+- A escuta ativa é quando alguém me dá atenção, quando está interessado no que estou dizendo.
+
+Percebo isso por:
+
+- **A linguagem corporal**       .
+- **Ele responde ao que você disse**       , às vezes repetindo com suas próprias palavras.
+- **Faz perguntas para esclarecer**       .
+-  “Se ele me interrompe o tempo todo, sinto que não está me ouvindo”.
+
+Todas essas são boas pistas, mas é preciso ter cuidado com a linguagem corporal, pois existem diferenças culturais e pessoais na maneira de demonstrar atenção. A linguagem corporal é uma pista entre outras, não uma prova.
+
+O que sim é intercultural é o que fazemos com o que ouvimos: reformular para confirmar que entendemos e fazer perguntas sobre o que a outra pessoa disse.
+
+### Dicas para a escuta ativa:
+
+- *Suspenda o julgamento e ouça*       : mesmo que, por experiência, você suspeite do que vai acontecer, primeiro ouça e entenda *         por que*        a pessoa propõe isso, por que faz essa pergunta ou por que age dessa maneira.
+
+- *Dedique toda a sua atenção a quem está falando*       : nada de checar e-mails ou o celular enquanto isso.
+
+- *Não prepare o que você vai dizer*       : não monte sua resposta antes que a outra pessoa termine. Ouça primeiro e responda com base no que ela disse.
+
+- *Incentive quem está falando com sinais verbais e não verbais*       :  acene com a cabeça, um “ah”, um “conta mais”, uma pergunta complementar.
+
+- *Reformule e confirme*       : “Se entendi bem, o que te preocupa é…, é isso mesmo?”.
+
+## Perguntas eficazes
+
+:::{.callout-tip} 
+### Exercício 3. Por que fazemos perguntas? (5 minutos)
+
+Responda antes de continuar lendo:
+
+- Por que as perguntas são importantes em um processo de mentoria?
+- Que tipo de perguntas você considera úteis quando alguém está te acompanhando?
+:::
+
+Se ouvirmos com atenção, podemos fazer perguntas que nos ajudem a **acessar as informações e analisá-las**. Como vamos saber do que se trata o projeto, quais são seus objetivos no programa ou o que está atrapalhando seu andamento? Fazendo perguntas, com base nas respostas e no que a pessoa compartilha, e continuando com novas perguntas até termos informações que sirvam para aconselhar, recomendar ou conectar.
+
+As perguntas eficazes têm, além disso, outros dois objetivos:
+
+Estimular o pensamento e a criatividade
+: muitas vezes já sabemos a resposta, a solução ou o procedimento. Podemos fornecê-la diretamente ou podemos orientar com perguntas para que a pessoa chegue por conta própria, descubra uma maneira de fazer as coisas ou pense no problema sob outro ângulo.
+
+Aprender por meio do debate
+   : a mentoria é uma via de mão dupla. É uma troca na qual ambas as partes aprendem. Ao fazer perguntas, discutimos o projeto: o que a pessoa quer fazer, como e por quê.
+
+### Tipos de perguntas
+
+| Tipo                                  | Para que serve                                                                                                                                                                                    | Exemplo                                                                                           | 
+| :------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------ |
+| Aberta                                | Explorar, fazer com que a outra pessoa desenvolva                                                                                                                                                 |  “O que você gostaria que seu pacote pudesse fazer daqui a um ano?”                               | 
+| Para esclarecer                       | Verificar se entendemos                                                                                                                                                                           |  “Então, sua ideia é que o pacote tenha a documentação em inglês e espanhol ou apenas em inglês?” | 
+| Para aprofundar                       | Indo além da primeira resposta                                                                                                                                                                    |  “O que aconteceu quando você tentou dessa forma?”                                                | 
+| Para refletir                         | Que a pessoa avalie seu próprio trabalho                                                                                                                                                          |  “O que você aprendeu com o que já tentou?”                                                       | 
+| Sobre opções                          | Apresentar alternativas                                                                                                                                                                           |  “O que mais você poderia fazer? E o que mais?”                                                   | 
+| Fechada                               | Confirmar uma informação ou fechar um acordo                                                                                                                                                      |  “Então, nos vemos no dia 15 às 10?”                                                              | 
+
+As perguntas fechadas são úteis, mas uma conversa de mentoria não deve consistir apenas em perguntas do tipo “sim” ou “não”.
+
+:::{.callout-tip}
+Veja o modelo [*GROW (CRECE em inglês)*](#grow-model) para ver mais exemplos de perguntas de acordo com o objetivo que tenhamos para a reunião.
+:::
+
+## Dar feedback (*feedback*)
+
+Todos nós já passamos pela experiência de receber *feedback* tanto positivo quanto negativo, sobre o que fazemos. Vamos começar refletindo sobre essas experiências.
+
+:::{.callout-tip}
+### Exercício 4. *Feedback*  apenas positivo, *feedback* apenas negativo (10 minutos)
+
+Responda primeiro à pergunta 1 e só depois passe para a 2.
+
+1. O que você sente quando alguém lhe dá  **apenas *feedback*          positivo** sobre o que você faz?
+
+2. O que você sente quando alguém lhe dá **apenas *feedback*          negativo**?
+:::
+
+Estas são as respostas mais comuns do workshop para a primeira pergunta, *quando tudo é positivo*:
+
+-  “Sinto que não estou no lugar certo.”
+-  “Começo a me perguntar se não querem me confrontar com as coisas que eu poderia melhorar.”
+-  “Sinto que estou perdendo o melhor de ter uma mentora, se ela não vai compartilhar o que sabe.”
+-  “Sinto que ela não se importa com o que estou fazendo”
+-  “Não acho que ela esteja prestando atenção de verdade no meu projeto”
+
+Receber elogios é agradável, mas se forem 
+ *tudo*    o que recebemos, começamos a suspeitar: não posso estar fazendo tudo certo o tempo todo. Estão prestando atenção em mim? Acham que não vale a pena dedicar tempo a mim para que eu cresça?
+
+### Quando tudo é negativo
+
+As respostas à segunda pergunta:
+
+- "Isso me desanimaria."
+-  “Eu pensaria que meu mentor não está interessado em me ajudar a crescer e melhorar.”
+-  “Isso me faria duvidar que minha mentora saiba avaliar a qualidade de maneira construtiva.”
+-  “Pode ser opressivo: mesmo que cada crítica seja verdadeira e bem-intencionada, todas juntas são difíceis de assimilar, e você acaba sem conseguir aproveitar nenhuma delas.”
+
+O efeito é o mesmo do caso anterior, mas ao contrário: “não há nada que eu consiga fazer bem, não há nada que valha a pena”.
+
+**Nenhum dos dois extremos faz bem a quem está aprendendo, nem a quem está orientando.**    Buscamos equilíbrio entre o que é positivo e o que precisa ser melhorado.
+
+Como ideia geral, um feedback construtivo pode ser organizado da seguinte maneira:
+
+1. **Comece pelo lado positivo.**        Na maioria das vezes, há algo bem feito que pode ser destacado.
+2. **Seja específico sobre o que precisa ser melhorado.**        Não seja muito genérico; dê detalhes para identificar onde é preciso trabalhar — “esse aspecto é o que precisa ser revisado”.
+3. **Dê um passo além: sugira por onde começar.**       
+         Como a pessoa poderia começar a corrigir ou melhorar esse aspecto.
+
+Levando em conta esses três pontos, estamos oferecendo um feedback com o qual é possível trabalhar.
+
+### Princípios para um 
+ *     feedback*    prático
+
+É mais fácil dar e receber 
+ *     feedback*    quando ambas as partes compartilham
+   expectativas sobre o que está e o que não está dentro do escopo e sobre como
+   os comentários devem ser formulados.
+
+- *Tente ser útil*       : o objetivo é que a outra pessoa possa fazer algo com o que você diz.
+
+- *Seja concreto*       : concentre-se em comportamentos e produtos observáveis (exemplo: “a função 
+ `leer_datos()`        não tem exemplos na documentação”).
+
+- *Fale por você mesmo*       : “Eu acho”, “pela minha experiência”, “foi difícil para mim entender…”. Evite generalizações (“todas as pessoas que…”, “o pessoal de tal lugar…”)
+
+- *Equilibre elogios e comentários críticos*       : é importante dizer às pessoas o que elas devem continuar fazendo, assim como o que devem mudar.
+
+::: {.callout-tip} 
+O *feedback*    flui nos dois sentidos. Quem orienta também precisa saber o que está sendo útil para a outra pessoa e o que não está. Uma boa prática é **combinar desde o início**    como vocês vão dar *feedback* um ao outro: por exemplo, com que frequência e sobre quais assuntos.
+:::
+
+## Estabelecer expectativas para a mentoria
+
+A mentoria ocorre, principalmente, nas 
+ **     reuniões**   . É lá que vamos ouvir, perguntar e dar 
+ *     feedback*   .
+
+::: {.callout-tip} 
+No programa rOpenSci, solicitamos no mínimo 
+ **     uma reunião por mês de meia hora**   . Se a pessoa precisar de mais e você puder oferecer, ótimo; se perceber que ela precisa de mais apoio do que você pode oferecer, avise a coordenação do programa para buscar ajuda.
+:::
+
+Uma das primeiras coisas a se fazer na primeira reunião é 
+ **     definir expectativas**   :
+   chegar a um acordo sobre o que cada pessoa deseja alcançar no programa.
+   Algumas perguntas que ajudam:
+
+- Quais são nossos objetivos no programa?
+- Como vamos nos comunicar? Reuniões síncronas, mensagens no Slack, ambas?
+- Com que frequência e em que horário, levando em conta nossos fusos horários?
+- Como você prefere receber 
+ *         feedback*       ?
+- O que faremos se uma das duas pessoas não puder cumprir o combinado?
+
+:::{.callout-note} 
+## Quem dá o primeiro passo?
+
+No programa rOpenSci, **     é o mentor quem inicia o contato**    e propõe o primeiro encontro.
+   É muito provável que a estagiária esteja esperando por essa mensagem.
+Nesse primeiro encontro, as duas pessoas combinam como serão os próximos.
+:::
+
+### Algumas situações comuns e como lidar com elas
+
+:::{.callout-note}
+Esta lista não exaustiva de situações e como lidar com elas baseia-se nas expectativas e nos acordos do programa rOpenSci.
+:::
+
+### Mudanças no projeto
+
+Às vezes, o projeto com o qual alguém ingressou no programa deixa de ser viável: a pessoa muda de emprego, perde acesso aos dados, ou há mudanças no cronograma ou nas prioridades da instituição ou equipe com a qual trabalhava.
+
+Depois de esgotarmos todas as possibilidades para tentar cumprir o projeto proposto, **     é aceitável substituí-lo**    por uma versão diferente desse mesmo projeto ou por uma nova ideia.
+
+O papel do mentor, nesse caso, é ajudar a conceber o novo projeto, com um escopo viável dentro do prazo do projeto, e avisar a coordenação para receber apoio na reformulação.
+
+### Flexibilidade
+
+As pessoas têm vidas fora do programa, e suas responsabilidades e compromissos podem sofrer mudanças durante o programa que comprometam sua participação plena.
+O importante é **     identificar logo no início**    quando algo não está funcionando (uma reunião à qual a pessoa não comparece, mensagens sem resposta) e avisar. Se houver uma intervenção a tempo, quase sempre é possível ajudar a pessoa a permanecer no programa; se se esperar demais, é provável que ela seja perdida.
+   Adaptamos horários e recursos para ajudar a melhorar a participação.
+
+### Formas de se relacionar com a mentoria
+
+Durante as oficinas, surgiu uma pergunta interessante: o que fazer com os aprendizes que foram educados para “dar a resposta certa”, impressionar seu mentor e ser muito deferentes?
+
+Isso pode se manifestar de diversas maneiras, mas uma que observamos é que essas pessoas não procuram seus mentores em busca de ajuda, mas tentam demonstrar que já sabiam resolver os problemas sozinhas.
+
+Algumas estratégias para lidar com essa situação:
+
+- **Deixar claro o papel desde o início.**        A mentoria é um apoio. Não saber algo é normal; o programa é um espaço de aprendizado para todas as pessoas participantes.
+- **Normalizar o “não sei”**       , inclusive por parte dos mentores: “isso eu não sei, vamos descobrir juntas” ou “isso eu não sei, vamos perguntar a outros mentores”.
+- **Valorizar a discordância.**        Se a pessoa orientada se sentir à vontade para dizer “não concordo” ou “não entendo”, ela está aproveitando a mentoria. Existe uma independência que sabota o projeto (não pedir ajuda) e outra que o enriquece (ter confiança para discutir com quem nos orienta).
+- **Pedir ajuda à coordenação**        se a pessoa não responder ou não se comprometer (isso vale para ambos os papéis).
+
+## Modelo 
+ *     GROW* **{#grow-model}****
+
+Para estruturar as reuniões, propomos o 
+ **     modelo *       GROW***    (“crescer”, em inglês).
+
+::: {.callout-note}
+Esse modelo é usado principalmente no *coaching*, 
+mas muitos programas de mentoria o adotaram.
+No nosso caso, o adotamos do programa de mentoria do *Mozilla Open Leaders*.  
+:::
+
+Seu nome vem das iniciais de suas quatro etapas:
+
+**Objetivo ou Meta (*Goal*):**    Defina um tema e um objetivo ou uma ou duas metas de longo prazo. Por exemplo, se estiver desenvolvendo um novo pacote: “este mês vamos definir o escopo do pacote: quais funções ele terá, em que idioma estarão as funções e a documentação”. Se o pacote for passar por revisão: “este mês revisaremos os testes”, ou a licença, ou a governança do pacote.
+
+**Realidade (*       Reality*     ):**    autoavaliação de onde estamos neste momento e do que ainda nos falta para alcançar os objetivos, usando exemplos concretos: “Quero um pacote que faça cinco cálculos.” “E onde você está hoje?” “Ainda não tenho nenhuma função e preciso aprender a fazer três desses cinco cálculos.”
+
+**Opções (*       Options*     ):**    sugestões oferecidas e escolhas feitas. “Que tal priorizar esses cinco cálculos e planejar uma primeira versão do pacote com os dois que você já conhece?”
+
+**Caminho a seguir (*       Way forward*     ):**    são os próximos passos concretos que a pessoa dará entre esta reunião e a próxima para avançar em direção aos objetivos estabelecidos.
+
+::: {.callout-tip} 
+#### Resumindo
+
+**o que ela deseja alcançar, onde está hoje em relação a isso, quais opções tem para avançar ou superar um obstáculo e qual é o próximo passo**.
+:::
+
+### Perguntas para cada etapa
+
+Aqui temos uma lista de exemplos de perguntas que podem ser úteis para cada etapa do modelo.
+
+| Etapa                                 | Possíveis perguntas                                                                                                                                                                               | 
+| :------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Objetivos**                                      | O que você quer alcançar? O que acontecerá quando você tiver alcançado isso? Como você saberá que conseguiu?                                                                                      | 
+| **Realidade**                                      | O que está acontecendo neste momento?, O que está impedindo você de seguir em frente?, O que você tentou?, O que aconteceu quando você tentou?, O que você aprendeu?                              | 
+| **Opções**                                      | O que você poderia fazer? O que mais você poderia fazer? Quais são as vantagens e desvantagens de cada opção? Você quer que eu dê sugestões? Quais opções você mais gosta? Qual delas é realista? | 
+| **Caminho a seguir**                                      | O que você vai fazer? Qual será o primeiro passo? Quando você vai começar e terminar cada passo? De que apoio você precisa e de quem?                                                             | 
+
+Duas perguntas merecem um comentário à parte:
+
+- **"Você gostaria que eu lhe desse uma sugestão?"**        Às vezes, a pessoa sabe perfeitamente o que precisa fazer e só precisa colocar isso em palavras. Outras vezes, ela não tem uma ideia clara. Perguntar antes de sugerir é uma forma de respeitar o fato de que o projeto é dela.
+
+- ** “O que é viável?”**        Uma opção pode ser muito boa e, mesmo assim, inviável (por exemplo, se exigir viajar todos os dias para outra cidade para usar uma ferramenta).
+
+### Objetivos SMART
+
+Na fase de definição de metas, é recomendável ajudar a formular objetivos 
+ **     SMART**    (inteligentes, em inglês): *     Specific*    (específicos), *     Measurable* 
+    
+     (mensuráveis), *     Achievable*    (alcançáveis), *     Realistic*    (realistas) e *     Time-bound* 
+    
+     (com prazo definido). O prazo é sempre o mais difícil: o programa dura um ano, mas os participantes têm dedicação parcial. É preciso ser realista quanto ao que pode ser alcançado com o tempo que eles efetivamente têm.
+
+| Objetivo muito geral                  | Objetivo SMART                                                                                                                                                                                    | 
+| :------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|  “Melhorar a documentação do pacote.” |  “Antes da próxima reunião, adicionar pelo menos um exemplo executável a cada uma das 6 funções exportadas.”                                                                                      | 
+|  “Realizar os testes.”                |  “Este mês, escrever testes com o testthat para as três funções de leitura de dados e garantir que sejam aprovados no GitHub Actions.”                                                            | 
+
+Pensar em um plano de desenvolvimento de longo prazo com objetivos descritos que vão além do programa é um resultado valioso do processo. Ter um plano desse tipo ajuda a tornar o projeto mais aberto a novas contribuições e a deixar claro para seus usuários o que esperar no futuro.
+
+:::{.callout-tip icon="false"} 
+## Exercício 5. Identificar o modelo GROW em uma conversa (15 minutos, em grupos de 3 ou 4 pessoas)
+
+Assistam a um vídeo curto (de cerca de dois minutos) em que uma pessoa usa o modelo GROW para orientar outra. No workshop, usamos um vídeo de exemplo cujo link está no documento compartilhado; qualquer demonstração breve de uma conversa GROW serve.
+
+1. Enquanto assistem, identifiquem cada etapa: **         G**       , **         R**       , **         O**        e **         W**. Vocês podem pausar, anotar e continuar.
+2. Escrevam no documento compartilhado, para cada etapa, quais perguntas foram feitas por quem está acompanhando e o que a outra pessoa respondeu.
+3. Discutam: o que os surpreendeu? Seria possível fazer algo assim em dois minutos?
+
+Ao terminar, cada grupo compartilha suas respostas com o restante.
+:::
+
+Um comentário frequente depois de assistir ao vídeo é que 
+ **     parece estranho que quem acompanha apenas faça perguntas, e mesmo assim dê certo**   : no final das contas, a sessão é boa. É claro que, às vezes, apenas fazer perguntas não é suficiente. A ideia não é deixar de dar conselhos, mas sim orientar por meio de perguntas para que a pessoa encontre suas próprias respostas e aconselhar quando for necessário.
+
+:::{.callout-tip icon="false"} 
+## Exercício 6. Praticar o modelo GROW em duplas (15 minutos)
+
+1. Formem duplas. Uma pessoa será 
+ **         mentora**        e a outra **         mentorada**       .
+
+2. A pessoa que receberá a orientação usa o problema que escreveu na terceira pergunta do **         Exercício 1**        (“um problema sobre o qual você gostaria de receber orientação neste momento”). Se quiser, pode ajustar um pouco a forma como o formulou antes de começar.
+
+3. A pessoa mentora conduz uma conversa de cerca de 8 minutos, seguindo as quatro etapas do modelo GROW e utilizando a tabela de perguntas desta seção.
+
+4. No final, a pessoa orientada dá 
+ *         feedback*        ao mentor sobre o uso do modelo, seguindo a receita de três passos: algo positivo, algo específico a ser melhorado e uma sugestão de por onde começar.
+
+5. Se houver tempo, troquem os papéis.
+:::
+
+Quase todos os grupos dizem que precisariam de mais tempo. Isso é normal. O objetivo é tentar usar o modelo antes de aplicá-lo à pessoa que vocês deverão orientar.
+
+### Dicas para usar o modelo 
+ *     GROW*   :
+
+-  “Pergunte” em vez de “falar”.
+
+- Ilustre e verifique sua compreensão.
+
+- Mesmo que você seja um especialista, sua função é facilitar.
+
+### Dicas de mentores e mentoras de turmas anteriores
+
+No final de cada turma, pedimos aos mentores e participantes um conselho para o próximo grupo. Alguns deles:
+
+-  “Deixe seu mentorado falar mais do que você e, acima de tudo, dê pequenos empurrões na direção que ele precisa.”
+-  “Aproveite mais o chat assíncrono (por exemplo, o Slack).” Encontrar horários e ter uma conexão boa o suficiente para uma videochamada foi um desafio; as mensagens assíncronas também são uma ferramenta de mentoria.
+-  “Converse mais com os outros mentores.” Compartilhar desafios e conquistas com colegas ajuda. O programa organiza encontros propositais entre mentores.
+-  “Mantenha um contato regular: escreva com frequência, e também sobre assuntos que não sejam relacionados ao programa.” Em algumas culturas — especialmente na América Latina — é preciso conversar sobre outros assuntos além do tema que nos reúne para construir confiança. Vale a pena explorar se isso se aplica ao seu relacionamento.
+
+## Para continuar lendo
+
+- [Diretrizes para mentores do Programa de Campeões do rOpenSci](https://ropensci-org.github.io/champions-mentor-guidelines/)
+- [Mozilla Open Leaders](https://foundation.mozilla.org/en/initiatives/mozilla-open-leaders/)
+- [Ensinar tecnologia em comunidade](https://teachtogether.tech/es/index.html)
+- [Formação de instrutores do The Carpentries](https://carpentries.github.io/instructor-training/)
+- [Guia de desenvolvimento do rOpenSci (*           Pacotes do rOpenSci*         )](https://devguide.ropensci.org/)
+- [Código de conduta do rOpenSci](https://ropensci.org/code-of-conduct/)
+
+
