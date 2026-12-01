@@ -13,16 +13,12 @@ Este capítulo deve estar legível, mas está passando por um polimento final.
 
 ## Descrição das funções
 
-Os mentores desempenharão um papel vital no Programa
-   selecionando,
-   orientando e inspirando as pessoas que irão orientar.
-Além disso, conectarão seus orientandos a pessoas,
-   programas e organizações, recomendando recursos,
-   leituras, treinamentos e experiências.
+Os mentores desempenharão um papel vital no Programa selecionando,
+orientando e inspirando as pessoas que irão orientar.
+Além disso, conectarão seus orientandos a pessoas, programas e organizações, recomendando recursos, leituras, treinamentos e experiências.
 Também fornecerão feedback sobre o projeto do(a) campeão(ã).
 
-Você trabalhará com a pessoa que orientar para desenvolver seu projeto e dará seu apoio na realização de outras atividades, entre as quais: dar uma palestra,
-   escrever artigos ou notas técnicas para o blog do rOpenSci e ensinar outras pessoas da comunidade.
+Você trabalhará com a pessoa que orientar para desenvolver seu projeto e dará seu apoio na realização de outras atividades, entre as quais: dar uma palestra,escrever artigos ou notas técnicas para o blog do rOpenSci e ensinar outras pessoas da comunidade.
 
 ::: {.callout-tip}
 No programa de campeões do rOpenSci, a função tem duração de um ano. Espera-se que o compromisso total de tempo seja de aproximadamente **2 a 4 horas por mês**
@@ -37,7 +33,7 @@ Quase todos nós já estivemos, em algum momento, de um lado ou de outro de uma 
 
 Pense em uma experiência que você tenha tido como mentor(a) ou quando recebeu orientação. Responda a estas perguntas por escrito:
 
-1. **O que deu certo ou o que foi** útil**?**        Como era o relacionamento? Em que isso te ajudou? O que de útil seu mentor(a) ou seu(sua) aprendiz disse ou fez? Por que essa experiência funcionou?
+1. **O que deu certo ou o que foi útil** ? Como era o relacionamento? Em que isso te ajudou? O que de útil seu mentor(a) ou seu(sua) aprendiz disse ou fez? Por que essa experiência funcionou?
 2. **** O que**não funcionou?**        O que você precisava e seu mentor(a) ou pupilo(a) não conseguiu lhe dar, ou não entendeu?
 3. **Pense em um problema sobre o qual você gostaria de receber orientação neste momento.**        Guarde essa resposta: vamos usá-la mais adiante, no Exercício 6.
 
