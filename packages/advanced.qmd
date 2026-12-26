@@ -20,3 +20,16 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 -   Escribir *tests* autónomos y sin efectos secundarios, y usar *mocking* para simular situaciones difíciles de reproducir.
 -   Elegir dónde guardar secretos, datos y resultados repetidos, con herramientas como keyring, `tools::R_user_dir()` y memoise.
 -   Seleccionar y aplicar al menos una mejora en tu propio paquete.
+
+## Requisitos
+
+### Técnicos
+
+- El sistema preparado para desarrollar paquetes, como se explica en el [capítulo de preparación](mechanics-prereqs.qmd).
+- Un paquete propio en el que puedas aplicar mejoras, guardado en un repositorio con Git.
+- Los paquetes `devtools` y `testthat`. Según la mejora que elijas, también `cli`, `rlang`, `withr`, `keyring` o `memoise`.
+
+### No técnicos
+
+- Haber completado las tres sesiones de desarrollo de paquetes o tener experiencia equivalente: escribir funciones, documentarlas, testearlas y chequear el paquete.
+- Un paquete que conozcas para elegir qué te gustaría mejorar.
