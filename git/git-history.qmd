@@ -11,3 +11,12 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 
 *Contenido pendiente de migración:* ver https://github.com/ropensci-training/git-historia para el repo fuente de este capítulo.
 :::
+
+## Objetivos de aprendizaje
+
+-   Explicar por qué los commits pequeños y con mensajes informativos hacen más útil el historial de un proyecto.
+-   Rastrear el origen de una línea de código con `git blame`.
+-   Deshacer un cambio anterior con `git revert`.
+-   Encontrar el commit que introdujo un problema con `git bisect`.
+-   Mejorar los commits de una rama con `git commit --amend` y "Squash and merge".
+-   Reorganizar cambios en commits más claros con `git reset`, `git add --patch` y `git rebase -i`.
