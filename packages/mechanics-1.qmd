@@ -11,7 +11,15 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 
 *Fuente del contenido:* ver https://github.com/ropensci-training/2026-pkg-dev-mechanics para el repo fuente de este capítulo. Hay mas repos pero esta es la version mas actualizada.
 :::
+## Objetivos de aprendizaje
 
+-   Explicar qué es un paquete de R y por qué es útil para compartir código y datos.
+-   Verificar que tu sistema está listo para desarrollar paquetes con devtools y usethis.
+-   Crear un paquete mínimo y publicarlo en un repositorio de GitHub.
+-   Agregar una función al paquete, cargarla y probarla en la consola.
+-   Documentar una función con roxygen2.
+-   Declarar las dependencias del paquete en el archivo `DESCRIPTION`.
+-   Detectar problemas en el paquete con `devtools::check()`.
 ## Paquete mínimo.
 
 ## Mis slides
