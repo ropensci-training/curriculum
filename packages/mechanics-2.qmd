@@ -12,6 +12,14 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 *Fuente del contenido:* ver https://github.com/ropensci-training/2026-pkg-dev-mechanics para el repo fuente de este capítulo. Hay mas repos pero esta es la version mas actualizada.
 :::
 
+## Objetivos de aprendizaje
+
+-   Configurar testthat en un paquete y escribir un primer *test* para una función.
+-   Usar *snapshot tests* para comprobar resultados y mensajes de error.
+-   Escribir *tests* que controlen su entorno, con herramientas como withr, `testthat::test_path()` y archivos de ayuda.
+-   Ejecutar los *tests* y el chequeo del paquete de forma local.
+-   Automatizar `R CMD check` en distintos sistemas operativos con GitHub Actions.
+
 ## Recordatorio del último encuentro
 
 Tenemos un paquete con una función.
