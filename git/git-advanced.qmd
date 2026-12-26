@@ -14,6 +14,14 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 *Contenido pendiente de migración:* ver https://github.com/ropensci-training/mierda-git-mejor para el repo fuente de este capítulo.
 :::
 
+## Objetivos de aprendizaje
+
+-   Configurar Git de forma segura para evitar problemas comunes.
+-   Identificar en qué punto del flujo de Git te encuentras.
+-   Prevenir situaciones problemáticas mediante buenas prácticas.
+-   Resolver los problemas más comunes que enfrentan los desarrolladores.
+-   Recuperarte de situaciones más complejas con confianza.
+
 ## Introducción
 
 Todas las personas que usamos git hemos experimentado momentos de frustración: un _commit_ en la rama equivocada, cambios perdidos, o un error que no sabes cómo deshacer. Y muchas veces la documentación o la ayuda no son lo suficientemente claras para darnos el soporte que necesitamos.
@@ -27,16 +35,6 @@ La diferencia entre un Git que funciona y uno que no está a menudo en:
 1. **Prevención:** Conocer buenas prácticas antes de que ocurran los problemas
 2. **Orientación situacional:** Saber exactamente dónde estás en el flujo de Git
 3. **Recuperación:** Entender que casi siempre hay una forma de arreglar nuestro problema
-
-### Objetivos de aprendizaje
-
-Después de leer este capítulo, podrás:
-
-- Configurar Git de forma segura para evitar problemas comunes
-- Identificar en qué punto del flujo de Git te encuentras
-- Prevenir situaciones problemáticas mediante buenas prácticas
-- Resolver los problemas más comunes que enfrentan los desarrolladores
-- Recuperarte de situaciones más complejas con confianza
 
 ### Prerequisitos
 

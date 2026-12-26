@@ -12,6 +12,13 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 *Fuente del contenido:* ver https://github.com/ropensci-training/2026-pkg-dev-mechanics para el repo fuente de este capítulo. Hay mas repos pero esta es la version mas actualizada.
 :::
 
+## Objetivos de aprendizaje
+
+-   Crear un README a partir de R Markdown para presentar el paquete.
+-   Escribir una viñeta y diferenciarla de un artículo.
+-   Construir de forma local el sitio web del paquete con pkgdown.
+-   Publicar y actualizar automáticamente el sitio web con GitHub Actions y GitHub Pages.
+
 ## Recordatorio
 
 Tenemos un paquete con una función y *tests*.

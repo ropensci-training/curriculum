@@ -12,6 +12,16 @@ This chapter should be readable, but it is undergoing final polishing.
  [ropensci-mentors](https://github.com/ropensci-training/ropensci-mentors) repository.
 :::
 
+## Learning objectives
+
+-   Describe the roles of a mentor.
+-   Practice active listening in mentoring conversations.
+-   Ask effective questions that help the other person think and move forward.
+-   Give specific, actionable feedback that balances what works and what can be improved.
+-   Set shared expectations between mentor and mentee.
+-   Apply the GROW model and other tools to guide someone through a project.
+-   Recognize how a mentoring program like rOpenSci's is organized.
+
 This course is part of the rOpenSci Champion Program's mentor training and orientation. 
 
 Mentors play a vital role in the rOpenSci Champions Program by helping select the first cohort of Champions and advising and inspiring their mentees. Mentors will also __connect__ their mentees to people, programs, and organizations; __recommend__, resources, readings, training, and experiences; and provide __feedback__ on the mentee’s project.
@@ -36,16 +46,6 @@ Fausti learned about the [champions program](https://ropensci.org/champions/) an
 
 
 During this training and orientation, Fausti will gain mentoring skills (active listening, effective questioning, giving feedback), will receive resources for their mentoring role such as the Mentors Guidelines, Meeting Templates and details of the logistics of the champions program.
-
-## Learning goals
-
-- What does a mentor do? 
-- How can I actively listen to my Fellow?
-- How can I ask effective questions?
-- How do I give good feedback?
-- How do I set expectations for myself and the mentee?
-- What are useful tools when guiding someone through a project?
-- How the program is organize?
 
 ## Resources
 
