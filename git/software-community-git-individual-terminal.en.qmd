@@ -12,6 +12,15 @@ This chapter is currently being migrated from the curriculum materials into the 
 *Content pending migration:* see https://github.com/ropensci-training/git-developing-software-together and https://github.com/ropensci-training/git-desarrollo-software for the source repositories for this chapter.
 :::
 
+## Learning objectives
+
+-   Explain why version control, and Git in particular, is useful for working alone and in teams.
+-   Apply the modify-add-commit cycle to record changes in a repository.
+-   Create a repository on GitHub and connect it to a local copy from the terminal.
+-   Synchronize local and remote changes with push and pull.
+-   Identify the main components of a GitHub repository, such as the README, license and contributing guide.
+-   Contribute to someone else's project with a fork and a pull request.
+
 ## Why git?
 
 Do you have something like this in your computer?

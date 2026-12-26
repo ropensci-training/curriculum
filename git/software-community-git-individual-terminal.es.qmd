@@ -12,6 +12,15 @@ Este capítulo se está trasladando ahora mismo de los materiales del plan de fo
 *Contenido pendiente de migración:* consulta [https://github.com/ropensci-training/git-developing-software-together](https://github.com/ropensci-training/git-developing-software-together) y [https://github.com/ropensci-training/git-desarrollo-software](https://github.com/ropensci-training/git-desarrollo-software) para ver los repositorios de código fuente de este capítulo.
 :::
 
+## Objetivos de aprendizaje
+
+-   Explicar por qué el control de versiones, y Git en particular, es útil para trabajar de forma individual y en equipo.
+-   Aplicar el ciclo modificar-add-commit para registrar los cambios en un repositorio.
+-   Crear un repositorio en GitHub y conectarlo con una copia local desde la terminal.
+-   Sincronizar los cambios locales y remotos con push y pull.
+-   Identificar los componentes principales de un repositorio de GitHub, como el README, la licencia y la guía para colaborar.
+-   Contribuir al proyecto de otra persona con un fork y un pull request.
+
 ## ¿Por qué git?
 
 ¿Tienes algo así en tu computadora?
