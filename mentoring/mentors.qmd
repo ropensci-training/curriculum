@@ -11,6 +11,16 @@ Este capítulo debería ser legible, pero está siendo objeto de un pulido final
 **Fuente del contenido migrado:** este capítulo proviene del repositorio [ropensci-mentors](https://github.com/ropensci-training/ropensci-mentors). 
 :::
 
+## Objetivos de aprendizaje
+
+-   Describir las funciones de una persona mentora.
+-   Practicar la escucha activa en las conversaciones de mentoría.
+-   Formular preguntas eficaces que ayuden a la otra persona a pensar y avanzar.
+-   Dar *feedback* específico y accionable, que equilibre lo que funciona y lo que se puede mejorar.
+-   Establecer expectativas compartidas entre quien mentorea y quien recibe la mentoría.
+-   Aplicar el modelo GROW y otras herramientas para guiar a alguien en un proyecto.
+-   Reconocer cómo se organiza un programa de mentoría como el de rOpenSci.
+
 Este curso forma parte de la formación y orientación de mentores y mentoras del Programa de Campeon(a|e)s de rOpenSci.
 
 Las mentorías desempeñan un papel vital en el Programa, ayudando a seleccionar la cohorte de participantes y asesorando e inspirándolos. Los mentores y mentoras también **conectan** a sus estudiantes con personas, programas y organizaciones; **recomiendan** recursos, lecturas, formación y experiencias; y proporcionan **feedback** en el projecto de sus campeones/as.
@@ -34,16 +44,6 @@ Fausti se ofreció como voluntaria para revisar paquetes en español, y aconsej�
 Fausti se enteró del [programa de Campeon(a|e)s](https://ropensci.org/champions/) y aplicó para ser mentora porque así, puede devolver algo a la comunidad y aumentar su red de contacto. Fausti sabe mucho de desarrollo de paquetes, pero nunca recibió formación específica sobre cómo acompañar a otra persona, entonces el programa también es una oportunidad de formarse como mentora, una buena habilidad para su función académica .
 
 Durante esta formación y orientación, Fausti adquirirá habilidades concretas de mentoreo (escucha activa, preguntas eficaces, dar *feedback*), una estructura para las reuniones (el modelo GROW) y recursos para organizar su papel de mentora.
-
-## Objetivos de aprendizaje
-
-- ¿Qué hace una persona mentora?
-- ¿Cómo puedo escuchar activamente a la persona a la que acompaño?
-- ¿Cómo puedo hacer preguntas eficaces?
-- ¿Cómo doy un buen *feedback*?
-- ¿Cómo establezco expectativas para mí y para la persona que mentoreo?
-- ¿Cuáles son las herramientas útiles para guiar a alguien en un proyecto?
-- ¿Cómo se organiza un programa de mentoría como el de rOpenSci?
 
 ## Recursos
 
