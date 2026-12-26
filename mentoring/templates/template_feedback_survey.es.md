@@ -17,4 +17,4 @@ en una escala del 1-peor al 5-mejor.
 
 ¿En que cohorte del programa participas?  
 
-_rOpenSci Champions Program. Mentors training. Feedback Survey. Yani Bellini Saibene (2023) - CC-BY-SA. Version 2026-2027_
+_rOpenSci Champions Program. Mentors training. Feedback Survey. Yani Bellini Saibene (2023) - CC-BY-NC. Version 2026-2027_

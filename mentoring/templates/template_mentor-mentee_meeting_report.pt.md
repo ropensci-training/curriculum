@@ -20,7 +20,7 @@ Notas
 Coorte  
    Selecione a qual coorte este relatório pertence
 
-*Modelos do Programa Campeões e Campeãs da rOpenSci – Adaptados por Yani Bellini Saibene a partir do Mozilla Open Leaders – CC-BY*  
+*Modelos do Programa Campeões e Campeãs da rOpenSci – Adaptados por Yani Bellini Saibene a partir do Mozilla Open Leaders – CC-BY-NC*  
 *     Versão 2026-2027*
 
 
