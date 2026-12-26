@@ -103,4 +103,4 @@ Sala 2:
 
 > Link a la encuesta
 
-_rOpenSci Champions Program. Mentors training. Shared document. Yani Bellini Saibene (2023) - CC-BY-SA. Version 2026-2027_
+_rOpenSci Champions Program. Mentors training. Shared document. Yani Bellini Saibene (2023) - CC-BY-NC. Version 2026-2027_
