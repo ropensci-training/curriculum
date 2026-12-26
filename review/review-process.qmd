@@ -12,6 +12,14 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 *Contenido pendiente de migración:* ver https://github.com/ropensci-training/software-review para el repo fuente de este capítulo.
 :::
 
+## Objetivos de aprendizaje
+
+-   Describir las etapas del proceso de revisión de software de rOpenSci y compararlo con la revisión académica.
+-   Proponer un paquete para revisión mediante un *issue*, considerando el alcance de rOpenSci.
+-   Preparar un paquete para enviarlo a revisión, usando los resultados de pkgcheck.
+-   Revisar un paquete y proponer una mejora concreta con la plantilla de revisión.
+-   Responder a una revisión, tanto para incorporar sugerencias como para explicar un desacuerdo.
+-   Comunicar sugerencias y decisiones de forma amable y constructiva.
 
 # Introducción al taller
 
@@ -20,17 +28,6 @@ Sobre [ustedes](https://ropensci.org/es/champions/) 🏅🇪🇸 y sobre [mí](h
 <sub>
 Licencia: [Atribución/Reconocimiento-NoComercial 4.0 Internacional](https://creativecommons.org/licenses/by-nc/4.0/deed.es)
 </sub>
-
-## Objetivos principales
-
-Día 1
-
-- Familiarizarse con las etapas y cualidades del proceso
-- Practicar proponer software para revisión
-
-Día 2
-
-- Practicar enviar software para revisión
 
 ## Plan para el dia 1
 

@@ -12,6 +12,14 @@ This chapter should be readable, but it is undergoing final polishing.
  [software-review](https://github.com/ropensci-training/software-review) repository.
 :::
 
+## Learning objectives
+
+-   Describe the stages of the rOpenSci software review process and compare it with academic review.
+-   Propose a package for review by opening an issue, considering rOpenSci's scope.
+-   Prepare a package for submission using the results from pkgcheck.
+-   Review a package and propose a specific improvement with the review template.
+-   Communicate suggestions and decisions in a kind and constructive way.
+
 # Workshop Introduction
 
 About [you](https://ropensci.org/champions/) 🏅🌐 and about [me](https://ropensci.org/author/mauro-lepore/) 👋.
@@ -19,17 +27,6 @@ About [you](https://ropensci.org/champions/) 🏅🌐 and about [me](https://rop
 <sub>
 License: [Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/deed.en)
 </sub>
-
-## Main Objectives
-
-Day 1
-
-- Familiarize yourself with the stages and qualities of the process
-- Practice proposing software for review
-
-Day 2
-
-- Practice submitting software for review
 
 ## Day 1 Plan
 
