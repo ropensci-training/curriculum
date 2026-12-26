@@ -18,3 +18,16 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 -   Elegir estrategias de participación y herramientas tecnológicas adecuadas para la comunidad.
 -   Aplicar consejos prácticos, basados en la ciencia del aprendizaje, a eventos presenciales y en línea.
 -   Pedir devoluciones para mejorar los próximos eventos.
+
+## Requisitos
+
+### Técnicos
+
+-   Computadora con conexión a internet y un navegador, para consultar las páginas de los eventos que se usan como ejemplo.
+-   Si participás en un taller virtual, una herramienta de videollamadas y acceso al documento compartido.
+
+### No técnicos
+
+-   Una idea de evento o actividad de difusión que te gustaría organizar.
+-   Haber participado en algún evento o reunión, presencial o en línea, para compartir qué funcionó y qué no.
+-   No hace falta experiencia previa organizando eventos.
