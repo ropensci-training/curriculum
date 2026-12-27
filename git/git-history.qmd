@@ -20,3 +20,17 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 -   Encontrar el commit que introdujo un problema con `git bisect`.
 -   Mejorar los commits de una rama con `git commit --amend` y "Squash and merge".
 -   Reorganizar cambios en commits más claros con `git reset`, `git add --patch` y `git rebase -i`.
+
+## Requisitos
+
+### Técnicos
+
+-   Git instalado y configurado.
+-   R y RStudio, Positron o las herramientas que uses habitualmente para trabajar con R y Git.
+-   Una terminal, para ejecutar los comandos de Git.
+-   Los paquetes `withr` y `saperlipopette`, que crea los ejercicios en carpetas temporales. Para instalar `saperlipopette`, seguí las instrucciones de [¡Miércoles, Git!](git-advanced.qmd).
+
+### No técnicos
+
+-   Tener experiencia con el uso básico de Git: commit, push, pull y ramas.
+-   Conocer qué es un pull request en GitHub o en otra plataforma.
