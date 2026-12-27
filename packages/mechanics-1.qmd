@@ -20,6 +20,22 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 -   Documentar una función con roxygen2.
 -   Declarar las dependencias del paquete en el archivo `DESCRIPTION`.
 -   Detectar problemas en el paquete con `devtools::check()`.
+
+## Requisitos
+
+### Técnicos
+
+-   El sistema preparado para desarrollar paquetes, como se explica en el [capítulo de preparación](mechanics-prereqs.qmd).
+-   Git instalado y una cuenta de GitHub conectada con R.
+-   Los paquetes `devtools`, `usethis`, `roxygen2` y `pak`.
+
+### No técnicos
+
+-   Saber escribir una función sencilla en R.
+-   Conocer el uso básico de Git y GitHub: commit y push.
+-   No hace falta experiencia previa en desarrollo de paquetes.
+
+
 ## Paquete mínimo.
 
 ## Mis slides
