@@ -47,7 +47,7 @@ Git from Rstudio
 #| echo: false
 #| fig-alt: "Screenshot of the Studio IDE for git. It shows 3 files added to the staging area an the space to write the commit message."
 
-knitr::include_graphics("images/add3.png")
+knitr::include_graphics("../images/add3_english.png")
 ```
 :::
 
@@ -58,7 +58,7 @@ Git from the terminal
 #| echo: false
 #| fig-alt: "Screenshot of the terminal."
 
-knitr::include_graphics("images/terminal.png")
+knitr::include_graphics("../images/terminal.png")
 ```
 :::
 :::
@@ -84,13 +84,13 @@ Do you have something like this in your computer?
 
 ## Control version cycle
 
-![The figure shows the states of a file: untracked or tracked. When it is tracked by the repository, the file can be staged, committed or modified. With the add action the file is "staged", with the commit action the file is "saved" to the repository. This cycles repeats teach time the file is modified.](images/file_cycle2.png)
+![The figure shows the states of a file: untracked or tracked. When it is tracked by the repository, the file can be staged, committed or modified. With the add action the file is "staged", with the commit action the file is "saved" to the repository. This cycles repeats teach time the file is modified.](../images/file_cycle2_english.png)
 
 ------------------------------------------------------------------------
 
 ## Our workflow
 
-![Concept model of a workflow using RStudio projects and git. Files are added to the staging area, and then committed to the local repository. You can push commits to the remote repository and pull new commits to your computer.](images/local_remote.png)
+![Concept model of a workflow using RStudio projects and git. Files are added to the staging area, and then committed to the local repository. You can push commits to the remote repository and pull new commits to your computer.](../images/local_remote_english.png)
 
 ## Introduce yourself to git
 
@@ -150,7 +150,7 @@ Before going back to RStudio, copy the url for the repository. For example https
 
 ## Working with others
 
-![Concep model of the remote workflow. A foreign remote repository can be forked to an owned remote repository with a "fork". The remote repository is copied into a local repository with a "clone". Files inside the local repository and the remote repository are synced with push and pull. The owned remote repository can be merged into the foreign remote repository with a pull request.](images/pull-request.png)
+![Concep model of the remote workflow. A foreign remote repository can be forked to an owned remote repository with a "fork". The remote repository is copied into a local repository with a "clone". Files inside the local repository and the remote repository are synced with push and pull. The owned remote repository can be merged into the foreign remote repository with a pull request.](../images/pull-request.png)
 
 ## Planting trees
 
@@ -186,7 +186,7 @@ You can run the code if you want :)
 
 1.  Go to your repo in GitHub, you will see that you made the last commit and a message like this:
 
-![](images/pr1.png){fig-align="center" width="783"}
+![](../images/pr1.png){fig-align="center" width="783"}
 
 2.  Click on "Open pull request".
 3.  And click on "Create pull request".
