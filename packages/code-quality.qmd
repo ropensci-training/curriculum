@@ -20,3 +20,16 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 -   Decidir cuándo un comentario aporta información y cuándo conviene reemplazarlo por una variable o función explicativa.
 -   Simplificar la lógica del código con `return()` temprano y `switch()`.
 -   Identificar oportunidades de mejora con herramientas como Jarl y lintr, y con la revisión de otras personas.
+
+## Requisitos
+
+### Técnicos
+
+-   R y RStudio, Positron u otra IDE para R.
+-   Opcional: las herramientas de las demostraciones, [Air](https://posit-dev.github.io/air/), [Jarl](https://jarl.etiennebacher.com/) y [lintr](https://lintr.r-lib.org/).
+
+### No técnicos
+
+-   Saber leer y escribir código en R, incluidas funciones sencillas.
+-   Tener a mano código propio, como un script o un paquete, para identificar qué podrías mejorar.
+-   No hace falta experiencia previa en desarrollo de paquetes.

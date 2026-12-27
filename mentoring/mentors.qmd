@@ -21,6 +21,18 @@ Este capítulo debería ser legible, pero está siendo objeto de un pulido final
 -   Aplicar el modelo GROW y otras herramientas para guiar a alguien en un proyecto.
 -   Reconocer cómo se organiza un programa de mentoría como el de rOpenSci.
 
+## Requisitos
+
+### Técnicos
+
+-   Computadora con conexión a internet, cámara y micrófono, para los ejercicios en parejas y en grupos.
+-   Una herramienta de videollamadas y acceso al documento compartido.
+
+### No técnicos
+
+-   Una experiencia propia para compartir, ya sea dando o recibiendo mentoría, y un problema sobre el que te gustaría recibir orientación. Se usan en los ejercicios.
+-   No hace falta formación ni experiencia previa como mentor o mentora.
+
 Este curso forma parte de la formación y orientación de mentores y mentoras del Programa de Campeon(a|e)s de rOpenSci.
 
 Las mentorías desempeñan un papel vital en el Programa, ayudando a seleccionar la cohorte de participantes y asesorando e inspirándolos. Los mentores y mentoras también **conectan** a sus estudiantes con personas, programas y organizaciones; **recomiendan** recursos, lecturas, formación y experiencias; y proporcionan **feedback** en el projecto de sus campeones/as.

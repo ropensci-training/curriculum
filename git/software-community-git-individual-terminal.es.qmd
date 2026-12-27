@@ -21,6 +21,22 @@ Este capítulo se está trasladando ahora mismo de los materiales del plan de fo
 -   Identificar los componentes principales de un repositorio de GitHub, como el README, la licencia y la guía para colaborar.
 -   Contribuir al proyecto de otra persona con un fork y un pull request.
 
+## Requisitos
+
+### Técnicos
+
+-   Git instalado y configurado.
+-   Una cuenta de GitHub.
+-   [GitHub CLI](https://github.com/cli/cli#installation) instalado y autenticado con `gh auth login`.
+-   Una terminal y un editor de texto.
+
+Las instrucciones para instalar Git y crear la cuenta están en [Lo que necesitas hacer antes del taller](software-community-preparation.qmd).
+
+### No técnicos
+
+-   Saber usar la terminal para moverte entre carpetas y ejecutar comandos.
+-   No hace falta experiencia previa con Git ni con GitHub.
+
 ## ¿Por qué git?
 
 ¿Tienes algo así en tu computadora?

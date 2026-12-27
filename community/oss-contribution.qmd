@@ -22,6 +22,18 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 -   Identificar herramientas y prácticas concretas que ayudan a que más personas conozcan, entiendan, accedan, se sientan parte y se apropien de un proyecto o comunidad.
 -   Aplicar estos conceptos al propio paquete de R: qué hacer para que sea fácil de descubrir, entender, y para que su repositorio sea amigable a la contribución y la colaboración.
 
+## Requisitos
+
+### Técnicos
+
+-   Una cuenta de GitHub.
+-   Para el ejercicio práctico: R, el paquete `usethis` instalado y un paquete de R en un repositorio. Puede ser propio o el que creaste en las capacitaciones de desarrollo de paquetes.
+
+### No técnicos
+
+-   Participar, o tener interés en participar, en un proyecto o comunidad de código abierto.
+-   Conocer el uso básico de Git y GitHub, para agregar archivos al repositorio en el ejercicio.
+
 ## ¿Qué es, en realidad, una contribución?
 
 Cuando alguien dice "hice una contribución a un proyecto de código abierto", lo primero que solemos imaginar es a una persona programando: alguien que aportó código de forma significativa y que, para eso, tiene que saber "un montón". Esta asociación es tan común que muchas personas la dan por sentada, y sin embargo es una idea incompleta que puede terminar siendo una barrera de entrada.

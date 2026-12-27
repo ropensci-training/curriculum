@@ -24,6 +24,18 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
     colaboración en un proyecto.
 -   Gestiona pull requests como responsable o líder de un proyecto.
 
+## Requisitos
+
+### Técnicos
+
+-   R, RStudio y Git instalados y configurados, y una cuenta de GitHub con acceso desde tu computadora. Las instrucciones están en [Lo que necesitas hacer antes del taller](software-community-preparation.qmd).
+-   El paquete `flametree` instalado, solo si querés ejecutar el código del ejercicio y ver tu árbol.
+
+### No técnicos
+
+-   Conocer el flujo de trabajo individual con Git: modificar, add, commit, push y pull. Es el tema de [Git para trabajar individualmente](software-community-git-individual.qmd).
+-   Saber clonar un repositorio de GitHub y abrirlo como proyecto de RStudio.
+
 ## Colaborando con otras personas
 
 En este encuentro vamos a ver como es el flujo de trabajo
