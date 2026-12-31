@@ -1,12 +1,144 @@
 ---
-title: "Notas para docentes"
+title: "La IA en el ciclo de desarrollo de paquetes"
+subtitle: "Notas para docentes"
 ---
 
 ::: {.callout-note}
-
 ## Borrador
 
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de Campones/as de rOpenSci.
+Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de Campeones/as de rOpenSci.
 
-Este capítulo es actualmente un borrador de ideas y no recomendamos su lectura.
+Este capítulo es actualmente un borrador y puede no reflejar todavía la versión final del contenido.
+
+*Fuente del contenido:* ver <https://github.com/yabellini/desarrollo_paquetes> para el repo fuente de este capítulo (episodio 9).
 :::
+
+## Agenda tentativa
+
+En su versión original, este contenido era el último episodio de un taller más largo, con 8 minutos de enseñanza y 12 de ejercicios. Esta es una propuesta para darlo como encuentro independiente de *60* minutos:
+
+| Tiempo | Tema |
+|:-------|:-----|
+| 5 minutos | Hora de conectarse. Código de conducta y documento compartido |
+| 5 minutos | Por qué vemos este tema al final. El ciclo clásico |
+| 10 minutos | Qué cambia con la IA. Lo que pedimos en rOpenSci |
+| 10 minutos | Ejercicio 1: ¿dónde sí y dónde no? |
+| 8 minutos | Tres formas de usar un modelo. Riesgos |
+| 7 minutos | Pedidos cortos y precisos. Cuánto delegar. Demostración con Copilot |
+| 12 minutos | Ejercicio 2: revisá lo que escribió la IA |
+| 3 minutos | Puntos clave, encuesta y cierre |
+
+Los tiempos de los ejercicios incluyen la puesta en común.
+
+## Previo a la formación
+
+Envía una invitación al calendario con el enlace a la reunión y un enlace al documento compartido.
+
+En el documento compartido, agrega los enlaces a la reunión, a las diapositivas y a la encuesta. Ya incluye una sección para cada ejercicio.
+
+Haz un recordatorio el día anterior y una hora antes.
+
+::: {.callout-tip}
+## Avisa qué van a necesitar
+
+El contenido supone que las personas ya conocen el ciclo de desarrollo de paquetes. Avísalo en la invitación. Para seguir el taller no necesitan pagar ni instalar ninguna herramienta de IA: el ejercicio 3 es opcional y se puede hacer con una cuenta gratuita de GitHub.
+:::
+
+Antes de la sesión:
+
+- Ten a mano un repositorio de GitHub con `minipkg`, el paquete de los talleres sobre la mecánica del desarrollo de paquetes. Lo vas a usar en la demostración.
+- Prueba la demostración con Copilot, porque las interfaces y los límites de uso cambian seguido.
+- Revisa que sigan vigentes los ejemplos de herramientas y las condiciones de GitHub Copilot Free.
+- Guarda una respuesta de ejemplo de la demostración, por si falla la conexión o se alcanza el límite de uso.
+
+## Formación
+
+### Hora de conectarse
+
+Empieza la reunión unos minutos antes y comprueba el vídeo y el audio. Comparte el documento en el chat. Cuando hayan llegado todas las personas, recuerda las normas de participación y el código de conducta.
+
+::: {.callout-tip}
+## Grabación
+
+Si vas a grabar la sesión, éste es un buen momento para pedir permiso. Deja claro cómo utilizarás la grabación y con quién la compartirás.
+:::
+
+### Por qué vemos este tema al final
+
+Usa las diapositivas *¿Por qué al final?* y *La tarea no es el trabajo* para plantear la idea central:
+
+> Primero hicimos todo a mano, a propósito. Ahora que saben qué hace cada paso, pueden revisar lo que les devuelve una herramienta de IA.
+
+Luego repasa el ciclo clásico. El mensaje es que los pasos son los mismos: cambia quién escribe cada parte.
+
+::: {.callout-tip}
+## Opiniones distintas sobre la IA
+
+Es probable que haya personas entusiastas y otras que prefieran no usar estas herramientas. Deja claro que usarlas es opcional y que todo el ciclo funciona sin IA. El foco del taller es decidir y revisar, no convencer.
+:::
+
+### Qué cambia con la IA y lo que pedimos en rOpenSci
+
+Recorre la tabla fila por fila. Detente en **Datos**: un modelo puede inventar un valor o una fuente con total seguridad, y la responsabilidad es de quien publica el paquete.
+
+Al presentar lo que pedimos en rOpenSci, comparte en el chat los enlaces a la [guía de desarrollo de paquetes](https://devguide.ropensci.org) y al [artículo del blog](https://ropensci.org/blog/2026/02/26/ropensci-ai-policy/). Destaca dos ideas: revisar todo antes de que lo lea otra persona y siempre decir que se usó IA.
+
+### Ejercicio 1: ¿dónde sí y dónde no?
+
+Arma parejas y dales *5* minutos. Comparte de nuevo el documento antes de abrir las salas.
+
+> Para cada tarea, decidan: ¿se la darían a la IA, le pedirían un borrador o la harían ustedes? Anoten por qué.
+
+En la puesta en común, busca las tareas donde las parejas **no** coincidieron: ahí está la conversación más interesante. No hay una sola respuesta correcta. El capítulo incluye una respuesta posible para cada tarea.
+
+Si el tiempo no alcanza, reparte las tareas entre las parejas.
+
+### Tres formas de usar un modelo y riesgos
+
+Presenta chat, cliente y agente en orden de autonomía. Pregunta quiénes usaron alguna de las tres y pide un ejemplo.
+
+En la parte de riesgos, el mensaje principal es que lo peligroso son las acciones que no se pueden deshacer. Conecta con los talleres de Git: es el botón de deshacer.
+
+### Pedidos cortos y precisos, y demostración
+
+Explica los consejos para pedir ayuda y la tabla sobre cuánto delegar. Después, muestra en vivo la diapositiva *En vivo con Copilot: pedirlo bien*:
+
+1. Pega el pedido en <https://github.com/copilot>.
+2. Lee el plan en voz alta y corrige algo antes de pedir el código.
+3. Muestra que el trabajo no termina ahí: hay que copiar el código, mirar los cambios en Git, probar con `load_all()` y correr `check()`.
+
+La respuesta va a ser distinta cada vez. Si trae errores, aprovéchalos para mostrar cómo se revisa.
+
+### Ejercicio 2: revisá lo que escribió la IA
+
+Dales *7* minutos, de forma individual o en parejas. El código de la función y el de los *tests* están en el documento compartido, porque los *tests* no entran en la diapositiva.
+
+> Encuentren al menos cinco problemas en la función y en sus *tests*.
+
+El error más importante, y el más difícil de ver, es que la función valida `timezone` pero nunca la usa: siempre devuelve la hora de la computadora. El *test* tiene el mismo problema, así que no lo detecta. Si nadie lo menciona, pregunta:
+
+> ¿Qué hora devuelve esta función si le pido la de "Asia/Tokyo"?
+
+La lista completa de problemas está en la solución del capítulo.
+
+### Ejercicio 3 (opcional)
+
+Queda para hacer en casa. Invita a compartir en el documento el pedido que usaron y qué cambiarían de la respuesta.
+
+### Cierre
+
+Repasa los puntos clave y comparte la encuesta de opinión. Deja un momento para preguntas.
+
+## Después de la formación
+
+Envía un mensaje para agradecer la participación y compartir nuevamente los recursos:
+
+- Documento compartido, con el enlace a las diapositivas.
+- Grabación de la reunión, si la hubo.
+- Encuesta de opinión.
+
+Revisa la encuesta e identifica uno o dos puntos para mejorar en la próxima edición.
+
+## Licencia
+
+A diferencia del resto del libro, estas notas tienen licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es), porque acompañan un capítulo que adapta el taller [*Modern R Workflow (ft. Positron and AI)*](https://github.com/posit-conf-2026/modern-r-workflow), de Hadley Wickham y Jenny Bryan (posit::conf 2026).
