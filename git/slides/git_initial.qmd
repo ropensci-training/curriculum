@@ -2,9 +2,8 @@
 title: "Desarrollando Software en Comunidad"
 format: 
   revealjs:
-    theme: default
+    theme: [default, ../../styles/ropensci-slides.scss]
     self-contained: true
-    fontsize: "18.5pt"
 ---
 
 # Git para trabajar individualmente
@@ -177,7 +176,7 @@ Supongamos que estas arrancando un nuevo proyecto:
 
 :::::
 
-## Escenario 1: Usamos branchs
+## Escenario 1: Usamos branchs {.smaller}
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -200,7 +199,7 @@ Supongamos que estas arrancando un nuevo proyecto:
 ::::
 
 
-## Escenario 2: Usamos forks y branchs
+## Escenario 2: Usamos forks y branchs {.smaller}
 
 :::: {.columns}
 ::: {.column width="60%"}

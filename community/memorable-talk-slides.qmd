@@ -3,22 +3,19 @@ pagetitle: "rOpenSci — Creando y dando una charla inolvidable"
 lang: es
 format:
   revealjs:
-    css: memorable-talk-theme.css
+    theme: [default, ../styles/ropensci-slides.scss]
     slide-number: c/t
     transition: none
     controls: true
     center: false
     embed-resources: true
-    include-in-header:
-      text: |
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 ---
 
 :::: {.columns style="align-items:center; margin-top:0.5em;"}
 ::: {.column width="58%"}
 **Taller Programa de Campeon(a\|e)s**
 
-<span style="font-size:1.6em; font-family: var(--font-heading, 'Poppins SemiBold'); font-weight:600;">Creando y dando una charla inolvidable</span>
+<span style="font-size:1.6em; font-weight:600;">Creando y dando una charla inolvidable</span>
 
 *De la idea a la acción*
 
@@ -32,7 +29,7 @@ format:
 ::: {style="display:flex; align-items:center; justify-content:space-between; margin-top:1em;"}
 <img src="images/memorable-talk-logo-ropensci.png" alt="" style="height:2.4em;">
 
-<span style="font-size:0.5em; color:#3C78D8;">"Diseñado por pikisuperstar / Freepik"</span>
+<span style="font-size:0.5em; color:#2d5fa8;">"Diseñado por pikisuperstar / Freepik"</span>
 :::
 
 ::: {.notes}
@@ -378,8 +375,8 @@ grackledocs.com
 ::: {.column width="80%"}
 💡
 
-<img src="images/memorable-talk-captura-slide-abstracta.jpg" alt="" style="max-height:60vh;">
-<img src="images/memorable-talk-foto-tech4impact-escenario.jpg" alt="" style="max-height:60vh;">
+<img src="images/memorable-talk-captura-slide-abstracta.jpg" alt="" style="max-height:250px;">
+<img src="images/memorable-talk-foto-tech4impact-escenario.jpg" alt="" style="max-height:250px;">
 :::
 ::::
 
@@ -798,7 +795,7 @@ alejandra.bellini@gmail.com
 ::: {.column width="58%"}
 **Taller Programa de Campeon(a\|e)s**
 
-<span style="font-size:1.6em; font-family: var(--font-heading, 'Poppins SemiBold'); font-weight:600;">Creando y dando una charla inolvidable</span>
+<span style="font-size:1.6em; font-weight:600;">Creando y dando una charla inolvidable</span>
 
 *De la idea a la acción*
 
@@ -812,7 +809,7 @@ alejandra.bellini@gmail.com
 ::: {style="display:flex; align-items:center; justify-content:space-between; margin-top:1em;"}
 <img src="images/memorable-talk-logo-ropensci.png" alt="" style="height:2.4em;">
 
-<span style="font-size:0.5em; color:#3C78D8;">"Diseñado por pikisuperstar / Freepik"</span>
+<span style="font-size:0.5em; color:#2d5fa8;">"Diseñado por pikisuperstar / Freepik"</span>
 :::
 
 ::: {.notes}

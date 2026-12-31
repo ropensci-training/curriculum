@@ -3,7 +3,7 @@ pagetitle: "rOpenSci — Orientação e capacitação para mentoras e mentores"
 lang: pt
 format:
   revealjs:
-    css: theme.css
+    theme: [default, ../../styles/ropensci-slides.scss]
     slide-number: c/t
     transition: none
     controls: true
@@ -36,7 +36,7 @@ Peça permissão para gravar a reunião
 
 ---
 
-## Reflexão sobre a mentoria {background-color="#447BCD"}
+## Reflexão sobre a mentoria {background-color="#4177ca"}
 
 :::: {.columns}
 ::: {.column width="58%"}
@@ -209,7 +209,7 @@ Exemplos por projeto para as demais reuniões (modelo)
 :::
 ::::
 
-## Modelo GROW {background-color="#447BCD"}
+## Modelo GROW {background-color="#4177ca"}
 
 :::: {.columns}
 ::: {.column width="58%"}
@@ -223,7 +223,7 @@ Exemplos por projeto para as demais reuniões (modelo)
 :::
 ::::
 
-## Modelo GROW {background-color="#447BCD"}
+## Modelo GROW {background-color="#4177ca"}
 
 :::: {.columns}
 ::: {.column width="58%"}
@@ -288,7 +288,7 @@ Exemplos por projeto para as demais reuniões (modelo)
 :::
 ::::
 
-## Perguntas e respostas {background-color="#447BCD"}
+## Perguntas e respostas {background-color="#4177ca"}
 
 :::: {.columns}
 ::: {.column width="58%"}
@@ -303,7 +303,7 @@ No documento compartilhado, ao lado do seu nome, responda:
 :::
 ::::
 
-## Feedback sobre este workshop {background-color="#447BCD"}
+## Feedback sobre este workshop {background-color="#4177ca"}
 
 :::: {.columns}
 ::: {.column width="58%"}

@@ -2,9 +2,8 @@
 title: "Developing Software Together"
 format: 
   revealjs:
-    theme: default
+    theme: [default, ../../styles/ropensci-slides.scss]
     self-contained: true
-    fontsize: "18.5pt"
 ---
 
 # Hi and welcome!
@@ -100,7 +99,7 @@ use_git_config(user.name = "Jane Doe",  # Your name!
                user.email = "jane@example.org")  # Your email (the one you use on GitHub)
 ```
 
-## Create an online repository
+## Create an online repository {.smaller}
 
 1.  Go to github.com and log in.
 2.  On the top right corner, click on the "+" bottom and then "New repository"
