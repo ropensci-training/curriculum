@@ -1,5 +1,12 @@
 ---
 title: "Git para trabajar en equipo"
+author:
+  - name: Paola Corrales
+    orcid: 0000-0003-1923-9129
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
+  - name: Elio Campitelli
+    orcid: 0000-0002-7742-9230
 ---
 
 ::: {.callout-note}

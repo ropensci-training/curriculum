@@ -1,7 +1,10 @@
 ---
 title: Creando y dando una charla inolvidable
 subtitle: De la idea a la acción
-author: Alejandra Bellini y Yanina Bellini Saibene
+author:
+  - name: Alejandra Bellini
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
 ::: {.callout-note}

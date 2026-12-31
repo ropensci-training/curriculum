@@ -1,7 +1,9 @@
 ---
 title: "La IA en el ciclo de desarrollo de paquetes"
 subtitle: "Dónde ayudan las herramientas de IA y dónde no"
-author: "Yanina Bellini Saibene"
+author:
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
 ::: {.callout-note}
