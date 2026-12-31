@@ -42,7 +42,7 @@ Eso te permite **revisar** lo que hace una herramienta de IA.
 
 ## La tarea no es el trabajo
 
-Si hago música porque disfruto hacerla, que me entreguen la canción terminada no me sirve.
+Si hago música porque disfruto y quiero aprender a hacerla, que me entreguen la canción terminada no me sirve.
 
 ::: chico
 Idea de [*The task isn't the job*](https://sunilpai.dev/posts/the-task-isnt-the-job/), Sunil Pai.
