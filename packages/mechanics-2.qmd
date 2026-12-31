@@ -1,5 +1,6 @@
 ---
-title: "Desarrolla paquetes!"
+title: "Desarrollo de paquetes: manos a la obra (2)"
+subtitle: "Tests y chequeos automáticos"
 author:
   - name: Maëlle Salmon
     orcid: 0000-0002-2815-0399

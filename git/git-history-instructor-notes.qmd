@@ -1,5 +1,6 @@
 ---
-title: "Historia de Git"
+title: "Usar y mejorar tu historial de Git"
+subtitle: "Notas para docentes"
 author:
   - name: Yanina Bellini Saibene
     orcid: 0000-0002-4522-7466

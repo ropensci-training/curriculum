@@ -1,5 +1,6 @@
 ---
-title: "Mecanica 3"
+title: "Desarrollo de paquetes: manos a la obra (3)"
+subtitle: "Documentación y sitio web"
 author:
   - name: Maëlle Salmon
     orcid: 0000-0002-2815-0399

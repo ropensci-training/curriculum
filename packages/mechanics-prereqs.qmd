@@ -1,5 +1,5 @@
 ---
-title: "Desarrollo de paquetes para principiantes: la mecánica"
+title: "Desarrollo de paquetes: antes de empezar"
 author:
   - name: Maëlle Salmon
     orcid: 0000-0002-2815-0399

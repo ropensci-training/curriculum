@@ -1,5 +1,6 @@
 ---
-title: "Notas para docentes"
+title: "Desarrollo de paquetes: manos a la obra (2)"
+subtitle: "Notas para docentes"
 author:
   - name: Yanina Bellini Saibene
     orcid: 0000-0002-4522-7466

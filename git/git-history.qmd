@@ -1,5 +1,5 @@
 ---
-title: "Git Historia"
+title: "Usar y mejorar tu historial de Git"
 author:
   - name: Maëlle Salmon
     orcid: 0000-0002-2815-0399

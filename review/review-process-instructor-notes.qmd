@@ -1,5 +1,6 @@
 ---
-title: "Notas para docentes"
+title: "Taller de revisión de software por pares de rOpenSci"
+subtitle: "Notas para docentes"
 author:
   - name: Yanina Bellini Saibene
     orcid: 0000-0002-4522-7466
