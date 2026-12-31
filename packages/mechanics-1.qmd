@@ -1,5 +1,10 @@
 ---
 title: "¿Por qué y cómo desarrollar paquetes?"
+author:
+  - name: Maëlle Salmon
+    orcid: 0000-0002-2815-0399
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
 ::: {.callout-note}

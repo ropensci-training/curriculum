@@ -1,5 +1,9 @@
 ---
 title: "rOpenSci Software Peer Review Workshop"
+author:
+  - name: Mauro Lepore
+  - name: Noam Ross
+    orcid: 0000-0002-2136-0000
 ---
 
 ::: {.callout-note}

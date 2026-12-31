@@ -1,6 +1,10 @@
 ---
 title: "Creando y dando una charla inolvidable. De la idea a la acción"
 subtitle: "Notas para docentes"
+author:
+  - name: Alejandra Bellini
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
 ::: {.callout-note}

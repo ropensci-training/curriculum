@@ -1,5 +1,9 @@
 ---
 title: "Taller de revisión de software por pares de rOpenSci"
+author:
+  - name: Mauro Lepore
+  - name: Noam Ross
+    orcid: 0000-0002-2136-0000
 ---
 
 ::: {.callout-note}

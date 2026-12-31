@@ -1,5 +1,8 @@
 ---
 title: "Formación y orientación para mentores y mentoras"
+author:
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
 ::: {.callout-note}

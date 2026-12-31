@@ -1,0 +1,245 @@
+---
+title: "La IA en el ciclo de desarrollo de paquetes"
+subtitle: "Dónde ayudan las herramientas de IA y dónde no"
+author: "Yanina Bellini Saibene"
+lang: es
+format:
+  revealjs:
+    theme: [default, ../../styles/ropensci-slides.scss]
+    slide-number: true
+    hash-type: number
+    transition: none
+    navigation-mode: linear
+    code-copy: true
+    highlight-style: a11y
+    footer: "Programa de Campeones y Campeonas de rOpenSci"
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    include-after-body: reloj.html
+execute:
+  eval: false
+  echo: true
+---
+
+## Objetivos de hoy
+
+- Distinguir tres formas de usar un modelo: chat, cliente y agente.
+- Decidir qué delegar, qué pedir como borrador y qué hacer a mano.
+- Revisar código y *tests* generados por IA.
+- Nombrar los riesgos principales y cómo protegerse.
+
+## ¿Por qué al final?
+
+En los talleres anteriores hicimos **todo a mano**, a propósito.
+
+. . .
+
+Ahora sabés qué hace cada paso.
+
+Eso te permite **revisar** lo que hace una herramienta de IA.
+
+## La tarea no es el trabajo
+
+Si hago música porque disfruto y quiero aprender a hacerla, que me entreguen la canción terminada no me sirve.
+
+::: chico
+Idea de [*The task isn't the job*](https://sunilpai.dev/posts/the-task-isnt-the-job/), Sunil Pai.
+:::
+
+. . .
+
+En un taller, **el proceso es el objetivo**.
+
+## El paquete de los ejemplos: `minipkg`
+
+El paquete que desarrollamos en los talleres anteriores.
+
+```r
+what_time()
+#> [1] "Wow! Ahora son las 15:30!"
+
+what_time(language = "en")
+#> [1] "Yay! It is 15:30 now!"
+```
+
+- Una función: `what_time()`.
+- Dos dependencias: `praise` y `rlang`.
+
+## El ciclo clásico no cambia
+
+1. Escribir la función en `R/`
+2. `load_all()` y probar en la consola
+3. `use_test()` y escribir tests
+4. `test()` hasta que pasen
+5. `document()`
+6. `check()`
+7. Reiniciar R
+
+. . .
+
+Cambia **quién escribe** cada parte.
+
+## Qué cambia con la IA
+
+| | La IA | Vos |
+|:--|:--|:--|
+| **Código** | lo escribe | lo probás y lo entendés |
+| **Tests** | le encantan | que sean pocos y fallen cuando deben |
+| **Docs** | un borrador | tu voz, para personas |
+| **`check()`** | arregla lo que encuentra | lo corrés siempre |
+| **Datos** | limpia y transforma | **son tu responsabilidad** |
+
+## Lo que pedimos en rOpenSci
+
+- **Revisá todo** lo generado con IA antes de que lo lea otra persona.
+- **La comunicación personal la escribís vos**, nunca la IA.
+- Usarla **para traducir** está bien.
+
+. . .
+
+::: clave
+**Siempre, siempre, aclará tu uso de la IA.**
+:::
+
+::: chico
+[Guía de desarrollo de paquetes](https://devguide.ropensci.org) y [*Software Review in the Era of AI*](https://ropensci.org/blog/2026/02/26/ropensci-ai-policy/), blog de rOpenSci.
+:::
+
+## Tres formas de usar un modelo
+
+| | Cómo | Ejemplos |
+|:--|:--|:--|
+| **Chat** | Conversás en una página web; vos copiás el resultado | Copilot en github.com, claude.ai, ChatGPT |
+| **Cliente** | Conecta el modelo con tu editor o tu código de R | Copilot en Positron o RStudio, ellmer |
+| **Agente** | **Hace cosas** en tu computadora: edita archivos, corre código | Posit Assistant, Claude Code, Codex |
+
+. . .
+
+Más autonomía → **más importante revisar**.
+
+## ¿Qué es un agente?
+
+Un **modelo** dentro de un **programa** que le da herramientas y restricciones.
+
+Trabaja en un **ciclo** hasta lograr un objetivo.
+
+- **Herramientas**: leer, escribir, editar, correr R, correr comandos, buscar en la web.
+
+## Gratis con tu cuenta de GitHub
+
+**GitHub Copilot Free**: con cualquier cuenta personal de GitHub.
+
+- **Chat** en el navegador: <https://github.com/copilot>
+- **Cliente** en Positron, RStudio y VS Code
+- Tiene un límite mensual de uso
+
+::: chico
+Estudiantes, docentes y personas que mantienen proyectos de código abierto pueden pedir planes más completos gratis.
+:::
+
+## Riesgos: lo que no se puede deshacer
+
+- Editar archivos **sin Git**
+- Borrar sin copia de seguridad
+- Mandar un correo, publicar algo
+- Revelar un secreto
+
+. . .
+
+::: clave
+**Usá Git siempre.** Es tu botón de deshacer.
+:::
+
+## Pedidos cortos y precisos
+
+- Usá las palabras del tema: `load_all()`, `@export`, *snapshot*.
+- Achicá el alcance: *este* paquete, *esta* función.
+- Pedí pruebas: "¿dónde dice eso?"
+- Conversaciones cortas: empezá de nuevo seguido.
+
+## Cuánto delegar: más riesgo, más controles tuyos
+
+| Si un error... | Cómo trabajar | Ejemplo en minipkg |
+|:--|:--|:--|
+| se arregla en un minuto | Pedilo y revisá el resultado | Arreglar el WARNING por «¡» en el código |
+| lleva un rato arreglar | Pedí un plan primero | Agregar `what_time_in()` |
+| afecta a otras personas | Revisá el plan **y** el resultado | Cambiar `what_time()` |
+| es difícil de deshacer | Diseñá vos, la IA implementa | Preparar el paquete para CRAN |
+
+## 💻 En vivo con Copilot: pedirlo bien
+
+::: envivo
+En <https://github.com/copilot>, con el repositorio de minipkg:
+
+> Agregá a minipkg la función `what_time_in(timezone, language = "es")` en `R/what_time_in.R`.
+> Usá los paquetes que ya están en `DESCRIPTION`, sin dependencias nuevas.
+> Si la zona horaria no existe, dá un error con `rlang::abort()` que muestre el valor recibido y sugiera `OlsonNames()`.
+> Validá `language` como en `what_time()`.
+> Documentala con roxygen2 y exportala. Tests cortos.
+> Antes de escribir código, mostrame un plan.
+:::
+
+Después: leer el plan → pedir el código → copiarlo al paquete → mirar los cambios en Git → `load_all()` → `check()`.
+
+## 🧩 Ejercicio 1: ¿dónde sí y dónde no?
+
+::: desafio
+¿Delegar, borrador o a mano?
+
+1. Elegir el nombre del paquete
+2. Escribir `what_time_in()`: la hora en otra zona
+3. Escribir la frase en un idioma que no hablás
+4. Tests de `what_time()`
+5. Arreglar el WARNING por «¡»
+6. El README
+7. Responder un *issue*
+:::
+
+[⏱ 5:00]{.reloj data-min="5" role="button" tabindex="0"}
+
+## 🧩 Ejercicio 2: revisá lo que escribió la IA
+
+::: desafio
+```r
+library(praise)
+
+# Esta función recibe una zona horaria y devuelve la hora en ese lugar.
+what_time_in <- function(timezone, language = "es") {
+  if (!timezone %in% OlsonNames()) {
+    stop("Zona horaria inválida. Probá con otra.")
+  }
+
+  time <- format(Sys.time(), "%H:%M")
+
+  exclamation <- praise("${Exclamation}")
+
+  switch(
+    language,
+    es = sprintf("%s! Ahora son las %s!", exclamation, time),
+    en = sprintf("%s! It is %s now!", exclamation, time)
+  )
+}
+```
+
+Encontrá **al menos cinco** problemas (los *tests* están en el documento compartido).
+:::
+
+[⏱ 7:00]{.reloj data-min="7" role="button" tabindex="0"}
+
+## Puntos clave
+
+- El ciclo es el mismo con o sin IA.
+- Saber hacerlo a mano te permite **revisar**.
+- Delegá lo mecánico, revisá código y tests, **quedate con las decisiones, los datos y las personas**.
+- Git siempre.
+- Revisá todo y **siempre decí que usaste IA**.
+
+## ¡Gracias! 💚
+
+::: chico
+Adaptado de [*Modern R Workflow (ft. Positron and AI)*](https://github.com/posit-conf-2026/modern-r-workflow), de Hadley Wickham y Jenny Bryan (posit::conf 2026, CC BY-SA 4.0), y del taller [Tu primer paquete de R](https://yabellini.github.io/desarrollo_paquetes/), de Yanina Bellini Saibene.
+
+Estas diapositivas tienen licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+:::
