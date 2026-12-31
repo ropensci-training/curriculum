@@ -65,10 +65,8 @@ book:
   #       - appendix/apendice-glosario.es.qmd
   #       - appendix/apendice-entorno.es.qmd
   #       - appendix/apendice-plantilla-instructor.es.qmd
-  # appendices:
-  #   - references.es.qmd
-
-# bibliography: references.bib
+  appendices:
+    - references.qmd
 
 format:
   html:
