@@ -1,114 +1,152 @@
 ---
-title: Demo
+title: "Desarrollo de paquetes: manos a la obra (1)"
+subtitle: "¿Por qué y cómo desarrollar paquetes?"
+lang: es
+format:
+  revealjs:
+    theme: [default, ../../styles/ropensci-slides.scss]
 ---
 
-## Preparación de tu sistema
+# Desarrollo de Paquetes
 
-Abre la IDE que querés usar hoy. 
+![Foto de [Alexander Dummer en Pexels](https://www.pexels.com/photo/black-road-bicycle-inside-room-132682/).](132682.jpeg){fig-alt="Bicicleta en un taller de reparación" width="400"}
 
-**Si usás Positron aqui son paginas de documentación sobre atajos de teclado: [general](https://positron.posit.co/guide-r.html#keyboard-shortcuts), [R](https://positron.posit.co/keyboard-shortcuts.html), [RStudio](https://positron.posit.co/migrate-rstudio-keybindings.html).**
+## Mis credenciales de desarrollo de paquetes R
 
-* `.Library`, `.libPaths()`
+- [Revisión de software por pares de rOpenSci](https://ropensci.org/es/software-review).
 
-* `install.packages("devtools")`. [Capítulo Setup del libro R packages](https://r-pkgs.org/setup.html).
+- [Guía de desarrollo de rOpenSci](https://devguide.ropensci.org/es/index.es.html).
 
-* `install.packages("pak")`.
+- [Blog R-hub](https://blog.r-hub.io).
 
-* `devtools::has_devel()`
+- Libro [HTTP testing in R](https://books.ropensci.org/http-testing/) con Scott Chamberlain.
 
-* `devtools::dev_sitrep()`
+- Participé en el desarrollo de varios paquetes.
 
-* `usethis::git_sitrep()`. [Managing Git(Hub) Credentials](https://usethis.r-lib.org/articles/git-credentials.html); ["Managing GitHub credentials from R, difficulty level linux"](https://blog.djnavarro.net/posts/2021-08-08_git-credential-helpers/).
+## ¿Por qué desarrollar un paquete R?
 
-* usethis y devtools en mi .Rprofile. `usethis::edit_r_profile()`, qué es un .Rprofile? [usethis setup article](https://usethis.r-lib.org/articles/articles/usethis-setup.html).
+La forma más fácil de compartir código/datos/plantillas R Markdown... con
 
-La preparación no es divertida!
+- vos (en el futuro),
 
-:toolbox: (sin grupos) ¿Algún problema? :fingers_crossed:
+- las personas que conocés,
 
----
+- y las personas que no conocés.
 
-## Creación de paquete
+## ¿Por qué aprender sobre el desarrollo de paquetes?
 
-* `pak::pkg_name_check("minipkg")`
+[Jon Calder](https://joncalder.co.za/) [explicó](https://github.com/iandurbach/datasci-fi/tree/master/docs/packages/slides)
 
-* `usethis::create_package("../minipkg")`
+- Compartir código (y datos);
+
+- Para aprovechar las herramientas existentes;
+
+- Para contribuir a otros paquetes.
+
+## ¿Quién puede escribir un paquete? ¡VOS!
+
+Susan Johnston [preguntó](https://github.com/susjoh/fibonacci).
+
+- ¿Podés abrir R o RStudio?
+
+- ¿Podés instalar un paquete?
+
+- ¿Escribiste alguna vez una función en R?
+
+- ¿Podrías *aprender* a escribir una función en R?
+
+**¡Podés escribir un paquete en R!**
+
+## Recursos sobre funciones (1/2)
+
+- [Materiales del tutorial de R-Ladies East Lansing de Stephanie Kirmer](https://github.com/rladies-eastlansing/2021-rfunctions#writing-r-functions).
+
+- [Escribe tus propias funciones de R](https://stat545.com/functions-part1.html), curso stat 545 por Jenny Bryan y The STAT 545 TAs.
+
+- [Capítulo sobre funciones](https://r4ds.had.co.nz/functions.html) en el libro "R for Data Science" de Garrett Grolemund y Hadley Wickham.
+
+## Recursos sobre funciones (2/2)
+
+- [Charla "Fun with Functions"](https://www.kaylea.co.uk/talk/funwithfunctions/) por Kaylea Haynes, R-Ladies Manchester.
+
+- Capítulo sobre Funciones del libro de la materia [Introducción a la Programación II](https://intro-programacion.netlify.app/07_funciones) de Paola Corrales y Yanina Bellini Saibene.
+
+## ¿Qué es un paquete?
+
+> Para calmar tus temores, recordá que no es más que una carpeta organizada de una manera específica.
+
+[Traducción de una frase de Sébastien Rochette](https://thinkr.fr/transformer-plusieurs-scripts-eparpilles-en-beau-package-r)
+
+## Automatización
+
+![Imagen del meme de [Allie Brosh](https://en.wikipedia.org/wiki/Hyperbole_and_a_Half).](automate_meme.jpg){fig-alt="Pequeño monstruo que dice automatizar todas las cosas"}
+
+## Automatizar... ¿Cómo?
+
+¿Te acordás de Clippy?
+
+## Automatizando... ¿Cómo?
+
+Te presento a un Clippy realmente útil, ¡`{usethis}`!
+
+![](https://usethis.r-lib.org/reference/figures/logo.png){fig-alt="Logo de usethis, un robot"}
+
+## ¿Por qué automatizar? Más fácil para...
+
+Trabajo regular, enseñanza, reproducción de problemas.
+
+![Foto de [cottonbro studio en Pexels](https://www.pexels.com/photo/wrench-on-a-ground-5446296/).](5446296.jpeg){fig-alt="Rueda de bicicleta con herramientas en el piso" width="200"}
+
+## Objetivos para las tres sesiones
+
+- Conocer (las mejores 😇) herramientas para el desarrollo de paquetes;
+
+- Aprender que no hay magia, sólo práctica y ✨ consejos ✨.
+
+![Foto de [Cristiana Raluca en Pexels](https://www.pexels.com/photo/white-bicycle-road-sign-686230/).](686230.jpeg){fig-alt="Señal de bicicleta en un carril de bicicletas, con hojas de árbol" width="300"}
+
+## Visita al sitio web
+
+🔗 <https://desarrollo-paquetes-basico-2026.netlify.app/>
+
+Diapositivas, notas de la demostración, otros recursos
+
+![Foto de [Tatiana Syrikova en Pexels](https://www.pexels.com/photo/anonymous-kid-in-helmet-riding-run-bike-on-pavement-in-countryside-3932867/).](3932867.jpeg){fig-alt="Niño pequeño en una bicicleta sin pedales" width="200"}
+
+## Hora del taller 🚲
+
+Alternando entre ver y practicar en las salas de Zoom.
+
+![Foto de [Pixabay en Pexels](https://www.pexels.com/photo/two-bicycles-parked-upright-221237/).](221237.jpeg){fig-alt="Dos bicicletas estacionadas" width="200"}
+
+## De vuelta del taller
+
+`{usethis}` para todo.
+
+![Foto de [Nika Dzamashvili en Pexels](https://www.pexels.com/photo/black-and-white-bicycle-road-sign-206040/).](206040.jpeg){fig-alt="Señal de ciclovía" width="400"}
+
+## `.Rprofile`
+
+Cómo guardar los ajustes de una bicicleta.
+
+¡No tenés que ajustar la altura del asiento cada vez que salgas a dar una vuelta!
+
+## Dos ruedas siempre girando 🚲
+
+- Cargando, probando, editando.
+
+- Ejecutar (añadir) las pruebas, editar. ¡En la próxima sesión!
+
+## R CMD check (`devtools::check()`)
+
+![Foto de [cottonbro studio en Pexels](https://www.pexels.com/photo/traffic-light-on-red-light-4543112/).](4543112.jpeg){fig-alt="Semáforo para bicicletas" width="300"}
+
+## ¿Tenés preguntas?
+
+¿Nos vemos en el próximo curso de desarrollo de paquetes?
+
+Prepará las preguntas con antelación, envialas con antelación si podés.
 
 ```{=html}
-{{< figure src="/images/screenshot.png" caption="Captura de pantalla en Positron. Azul oscuro: consola R! Azul claro: nombre del proyecto. Verde: barra de menu, por ejemplo para ver opciones. Rosa: para buscar en archivos del proyecto. Rojo: explorador de archivos. Naranja: aqui puedo yo encontrar Control de Versión porqué haciendo clics lo desplazé de la izquierda hasta la derecha, asi de facil, para que se parezca más a Rstudio." >}}
+<iframe src="https://giphy.com/embed/XFpCAWSfTwXh2uSEk2" title="GIF animado" width="480" height="269" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/moon-et-extra-terrestrial-XFpCAWSfTwXh2uSEk2">via GIPHY</a></p>
 ```
-
-* `usethis::edit_r_profile()`
-
-```{=html}
-{{< figure src="/images/rprofile.png" caption="Captura de pantalla en Positron. En rojo se ve la consola de R dondé llamé la función, y donde se abre el archivo que tengo que modificar." >}}
-```
-
-* `devtools::check()` (o [Ctrl + Shift + E](https://positron.posit.co/guide-r.html#keyboard-shortcuts)), `usethis::use_mit_license()`. Si uso `devtools::check()` todo permanece en la consola de R. Si uso la comanda de Positron, asi es:
-
-```{=html}
-{{< figure src="/images/check.png" caption="Captura de pantalla en Positron. Donde busco la comanda de chequear paquetes." >}}
-```
-
-```{=html}
-{{< figure src="/images/check2.png" caption="Captura de pantalla en Positron. Donde tengo los resultados del chequeo." >}}
-```
-
-* `usethis::use_git()`
-
-* `usethis::use_github()`. Mira al repositorio y su :sparkles: pagina de _issues_ :sparkles:.
-
-:eyes: [sitio de usethis](https://usethis.r-lib.org/)
-
-:toolbox: Repite las mismas tareas, enviá el enlace de tu repositorio en el chat!
-
----
-
-## Una primera función
-
-* `usethis::use_r("time")`. Explica qué hace `sprintf()`.
-
-* `devtools::load()` (o [Ctrl + Shift + L](https://positron.posit.co/guide-r.html#keyboard-shortcuts)), `what_time()`.
-
-* Añadí un argumento.
-
-* `devtools::load_all()`, `what_time()`, `what_time(language = "en")`.
-
-:toolbox: ¡Repetí los pasos!
-
----
-
-## Página del manual
-
-- Insertá el esqueleto roxygen2.
-
-
-```{=html}
-{{< figure src="/images/bulb.png" caption="Captura de pantalla en Positron. Bombilla debajo del nombre de la función." >}}
-```
-
-```{=html}
-{{< figure src="/images/bulb2.png" caption="Captura de pantalla en Positron. Haciendo clic en la bombilla, se puedo elegir añadir el esqueleto roxygen2" >}}
-```
-
-- `devtools::document()` (o [Ctrl + Shift + D](https://positron.posit.co/guide-r.html#keyboard-shortcuts)), `?what_time`, muestra el archivo Rd.
-
-- Construye y vuelve a cargar (instalá los paquetes desde la pestaña de construcción de RStudio o "R: Install R Package and Restart R" en Positron), intentá utilizar el paquete desde otra sesión. Instalá desde GitHub.
-
-:eyes: [sitio de roxygen2](https://roxygen2.r-lib.org/)
-
-:eyes: [Libro R Packages, the whole game](https://r-pkgs.org/whole-game.html)
-
-:toolbox: ¡Repetí los pasos!
-
----
-
-## Usá dependencias
-
-* Añadí dos dependencias, `use_package("praise")` y `use_package("rlang")`. Abre `DESCRIPTION`.
-
-* `devtools::load_all()`, `what_time()`, `what_time(language = "en")`.
-
-:toolbox: ¡Repetí los pasos!
-
----
