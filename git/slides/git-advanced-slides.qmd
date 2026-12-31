@@ -8,14 +8,13 @@ format:
     controls: auto
     progress: false
     from: markdown+emoji
-    theme: [custom.scss]
+    theme: [default, ../../styles/ropensci-slides.scss]
     center: false
-    include-in-header: noindex.html
     menu:
       width: full
 ---
 
-## {background-image="rolls.jpg"}
+## {background-image="../images/git-advanced-common-issues/rolls.jpg"}
 
 ::: r-fit-text
 ::: {style="font-size:2.0em; padding: 0.0em 0.2em; background-color: rgba(255, 255, 255, .8);"}
@@ -155,7 +154,7 @@ install.packages(
 
 ## saperlipopette
 
-![](saperlipopette.png)
+![](../images/git-advanced-common-issues/saperlipopette.png)
 
 ## saperlipopette: R para crear ejercicios de Git
 
@@ -350,7 +349,7 @@ Aprender a salir de situaciones de miércoles.
 - Athanasia Mo Mowinckel's ["Too much git cleaning"](https://drmowinckels.io/blog/2024/git-clean-woes/)
 - data leaks
 
-## {background-image="rolls.jpg"}
+## {background-image="../images/git-advanced-common-issues/rolls.jpg"}
 
 ::: {.absolute left="5%" top="5%"  style="font-size:1.4em; padding: 0.5em 1em; background-color: rgba(255, 255, 255, .8);"}
 ¡Gracias! :blue_heart:

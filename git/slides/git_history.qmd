@@ -8,15 +8,13 @@ format:
     controls: auto
     progress: false
     from: markdown+emoji
-    theme:
-    - custom.scss
+    theme: [default, ../../styles/ropensci-slides.scss]
     center: false
-    include-in-header: noindex.html
     menu:
       width: full
 ---
 
-## {background-image="cogs.jpg"}
+## {background-image="../images/git-advanced/cogs.jpg"}
 
 ::: r-fit-text
 ::: {style="font-size:2.4em; padding: 0.5em 1em; background-color: rgba(255, 255, 255, .8);"}
@@ -69,14 +67,14 @@ Pequeños _commits_ (modificaciones) con mensajes informativos.
 ## Una línea de codigo misteriosa
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/mystery.png"
+    <img src="../images/git-advanced/diagrams/mystery.png"
          alt="un script con una línea de codigo misteriosa 'x <- x - 1'" width="450"/> 
 </figure></div>
 
 ## git blame
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/blame.png"
+    <img src="../images/git-advanced/diagrams/blame.png"
          alt="diagrama simplificado de Git blame : para cada lína de un script, a la izquierda se ve quién la modificó, cuando, con cual mensaje de commit." width="500"/> 
 </figure></div>
 
@@ -129,63 +127,63 @@ saperlipopette::exo_undo_commit(dir)
 ## Tú haciendo algo hace tres días
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/cool.png"
+    <img src="../images/git-advanced/diagrams/cool.png"
          alt="un montón de guiones, con un emoji de una cara feliz con gafas de sol" width="500"/>. 
 </figure></div>
 
 ## Tú haciendo lo mismo hoy
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/sob.png"
+    <img src="../images/git-advanced/diagrams/sob.png"
          alt="un montón de guiones, con un emoji de una cara sollozando" width="500"/>. 
 </figure></div>
 
 ## Git bisect : historial de los commits
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/graph.png"
+    <img src="../images/git-advanced/diagrams/graph.png"
          alt="una serie de emoji, el primero una cara fría, luego caras durmiendo, luego una cara sollozando" width="1000"/>. 
 </figure></div>
 
 ## Git bisect : explora los commits de la mejor manera posible
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/commit1.png"
+    <img src="../images/git-advanced/diagrams/commit1.png"
          alt="una serie de emoji, el primero una cara fría, luego caras durmiendo, luego una cara sollozando. una flecha sobre un rostro dormido." width="1000"/> 
 </figure></div>
 
 ## Git bisect : explora los commits de la mejor manera posible
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/commit1good.png"
+    <img src="../images/git-advanced/diagrams/commit1good.png"
          alt="todas las caras hasta la flecha son ahora caras geniales." width="1000"/> 
 </figure></div>
 
 ## Git bisect : explora los commits de la mejor manera posible
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/commit2.png"
+    <img src="../images/git-advanced/diagrams/commit2.png"
          alt="flecha sobre otra cara dormida" width="1000"/> 
 </figure></div>
 
 ## Git bisect : explora los commits de la mejor manera posible
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/commit2bad.png"
+    <img src="../images/git-advanced/diagrams/commit2bad.png"
          alt="todas las caras después de la flecha ahora están sollozando" width="1000"/> 
 </figure></div>
 
 ## Git bisect : explora los commits de la mejor manera posible
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/commit3.png"
+    <img src="../images/git-advanced/diagrams/commit3.png"
          alt="flecha en la última cara dormida" width="1000"/> 
 </figure></div>
 
 ## Git bisect : explora los commits de la mejor manera posible
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/commit3bad.png"
+    <img src="../images/git-advanced/diagrams/commit3bad.png"
          alt="última cara dormida ahora sollozando" width="1000"/> 
 </figure></div>
 
@@ -234,7 +232,7 @@ Entradas en mi blog (inglés)
 
 - [Hack your way to a good Git history](https://masalmon.eu/2024/06/11/rewrite-git-history/)
 
-## {background-image="robin.jpg"}
+## {background-image="../images/git-advanced/robin.jpg"}
 
 ::: {.absolute left="5%" top="65%"  style="font-size:1.4em; padding: 0.5em 1em; background-color: rgba(255, 255, 255, .8);"}
 Trabajar en ramas
@@ -294,14 +292,14 @@ saperlipopette::exo_one_small_change(dir)
 ## "Squash and merge" : haz un clic en el botón corecto de GitHub/GitLab.
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/branch.png"
+    <img src="../images/git-advanced/diagrams/branch.png"
          alt="una rama principal con varios commits, una rama de funcionalidad con muchos commits" width="800"/>. 
 </figure></div>
 
 ## "Squash and merge" : haz un clic en el botón corecto de GitHub/GitLab.
 
 <div style="display:grid ; margin-top : 0rem ;"><figure>
-    <img src="diagrams/squash.png"
+    <img src="../images/git-advanced/diagrams/squash.png"
          alt="una rama principal con varios commits, incluido un commit para una nueva función" width="1000"/> 
 </figure></div>
 
@@ -391,7 +389,7 @@ Mejor historial, en particular para
 :::
 
 
-## {background-image="playground.jpg"}
+## {background-image="../images/git-advanced/playground.jpg"}
 
 ::: {.absolute left="5%" top="5%"  style="font-size:1.4em; padding: 0.5em 1em; background-color: rgba(255, 255, 255, .8);"}
 
@@ -404,7 +402,7 @@ Tobogán <https://www.pexels.com/photo/metal-slide-2326027/>
 
 
 
-## {background-image="cogs.jpg"}
+## {background-image="../images/git-advanced/cogs.jpg"}
 
 ::: {.absolute left="5%" top="5%"  style="font-size:1.4em; padding: 0.5em 1em; background-color: rgba(255, 255, 255, .8);"}
 Gracias ! :blue_heart:

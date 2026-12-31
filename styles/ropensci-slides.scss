@@ -1,0 +1,87 @@
+/*-- scss:defaults --*/
+// Estilo único para todas las diapositivas del libro, con la identidad visual de rOpenSci.
+// Para usarlo, en el encabezado de cada presentación:
+//   theme: [default, <ruta>/styles/ropensci-slides.scss]
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap");
+
+// Paleta de rOpenSci
+$ro-primary: #4177ca;
+$ro-secondary: #43d5ec;
+$ro-info: #17a2b8;
+$ro-orange: #fd7e14;
+$ro-green: #28a745;
+$ro-dark: #343a40;
+$ro-pink: #e83e8c;
+$ro-primary-texto: darken($ro-primary, 12%);
+$azul-claro: mix($ro-primary, #fff, 10%);
+$body-bg: #FFFFFF;
+$body-color: $ro-dark;
+$link-color: $ro-primary-texto;
+$presentation-heading-color: $ro-primary-texto;
+$presentation-heading-font: "Montserrat", "proxima-nova", sans-serif;
+$presentation-heading-font-weight: 700;
+$presentation-font-size-root: 32px;
+$font-family-sans-serif: "Montserrat", "proxima-nova", sans-serif;
+$font-family-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+$code-block-bg: $azul-claro;
+$callout-color-note: $ro-info;
+$callout-color-tip: $ro-green;
+$callout-color-important: $ro-primary;
+$callout-color-warning: $ro-orange;
+$callout-color-caution: $ro-orange;
+
+/*-- scss:rules --*/
+.reveal h2 { font-size: 1.4em; line-height: 1.15; }
+.reveal .slide-number { color: $ro-dark; }
+
+.reveal section.seccion { text-align: left; }
+.reveal .seccion h1 { color: #fff; font-size: 2.2em; font-weight: 800; }
+.reveal .seccion p { color: #fff; }
+
+.reveal .chico { font-size: .7em; }
+.reveal .grande { font-size: 1.4em; font-weight: 700; color: $ro-primary-texto; }
+
+.reveal .envivo { border: 3px dashed $ro-info; border-radius: 14px; padding: .4em .8em; }
+.reveal .envivo-titulo { color: darken($ro-info, 10%); font-weight: 700; }
+
+.reveal .desafio { border-left: 14px solid $ro-orange; background: mix($ro-orange, #fff, 8%); padding: .5em .9em; border-radius: 0 14px 14px 0; }
+.reveal .clave { border: 3px solid $ro-green; border-radius: 14px; padding: .4em .9em; }
+.reveal .clave strong { color: darken($ro-green, 10%); }
+
+.reveal .reloj {
+  display: inline-block; font-family: $font-family-monospace; font-size: 1.3em; font-weight: 600;
+  background: $ro-primary; color: #fff; border: 0; border-radius: 10px; padding: .15em .6em; cursor: pointer;
+}
+.reveal .reloj.corriendo { background: $ro-green; }
+.reveal .reloj.fin { background: $ro-orange; color: $ro-dark; }
+.reveal .reloj:focus-visible { outline: 4px solid $ro-secondary; }
+.reveal .nota-verde { background: mix($ro-green, #fff, 25%); padding: .05em .35em; border-radius: 6px; }
+.reveal .nota-rosa { background: mix($ro-pink, #fff, 25%); padding: .05em .35em; border-radius: 6px; }
+
+// Títulos con enlace
+.reveal h1 a, .reveal h2 a, .reveal h3 a { font-weight: inherit; }
+
+// Diapositivas con fondo de color: {background-color="..."}
+.reveal section.has-light-background { h1, h2, h3, a { color: darken($ro-primary, 25%); } }
+.reveal section.has-dark-background { h1, h2, h3, a { color: #fff; } }
+
+// Texto resaltado
+.reveal .highlight, .reveal .accent-text { color: $ro-primary-texto; font-weight: 600; }
+.reveal .highlight-label { color: $ro-primary; font-weight: 600; }
+
+// Diapositivas de actividad o reflexión: ## Título {.winter}
+.reveal .winter .slide-background-content, .reveal .slide-background.winter .slide-background-content { background-color: $azul-claro; }
+
+// Etiqueta hexagonal, para marcar las partes de una secuencia
+.reveal .hex-badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 5.6em; width: fit-content; height: 2.5em; padding: 0 .8em;
+  background: $ro-primary; color: #fff; font-weight: 700; font-size: .85em; line-height: 1.1; white-space: nowrap;
+  clip-path: polygon(50% 0%, 100% 22%, 100% 78%, 50% 100%, 0% 78%, 0% 22%);
+}
+
+// Fórmulas: "IDEA + Estructura + Oratoria"
+.reveal .formula-term { display: inline-block; vertical-align: middle; font-weight: 700; font-size: 1.6em; color: $ro-primary-texto; }
+.reveal .formula-term small { display: block; font-weight: 400; font-size: .5em; color: $ro-dark; }
+.reveal .formula-term.is-label { color: $ro-primary; }
+.reveal .formula-plus { font-weight: 700; font-size: 1.8em; padding: 0 .3em; color: $ro-dark; }

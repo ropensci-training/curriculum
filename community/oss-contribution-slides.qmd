@@ -3,8 +3,8 @@ title: "Cómo contribuir a proyectos y comunidades abiertas"
 author: "Yani Bellini Saibene"
 format: 
   revealjs:
-    theme: [default, slides_styles/stilos.scss]
-    logo: ropensci.svg
+    theme: [default, ../styles/ropensci-slides.scss]
+    logo: images/ropensci.svg
     slide-number: c/t
 ---
 
