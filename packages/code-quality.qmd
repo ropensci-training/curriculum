@@ -1,5 +1,5 @@
 ---
-title: "Calidad Codigo"
+title: "¡Código hermoso, porque lo valemos!"
 author:
   - name: Maëlle Salmon
     orcid: 0000-0002-2815-0399

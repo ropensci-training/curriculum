@@ -1,5 +1,6 @@
 ---
-title: "Mecanica 3"
+title: "Desarrollo de paquetes: manos a la obra (3)"
+subtitle: "Documentación y sitio web"
 author:
   - name: Maëlle Salmon
     orcid: 0000-0002-2815-0399
@@ -53,7 +54,7 @@ Abre la IDE que querés usar hoy.
 
 ## Documentación
 
-:warning: pkgdown necesita que tu paquete sea *instalado*.
+⚠️ pkgdown necesita que tu paquete sea *instalado*.
 
 - `install.packages("rmarkdown")`, [`usethis::use_readme_rmd()`](https://usethis.r-lib.org/reference/use_readme_rmd.html), escribir cosas, [`devtools::build_readme()`](https://devtools.r-lib.org/reference/build_readme.html), commit+push, mirar el repositorio de GitHub.
 
@@ -61,17 +62,17 @@ Abre la IDE que querés usar hoy.
 
 - `install.packages("pkgdown")`, [`usethis::use_pkgdown()`](https://usethis.r-lib.org/reference/use_pkgdown.html), [`pkgdown::build_site()`](https://pkgdown.r-lib.org/reference/build_site.html). Localmente.
 
-:eyes: [pkgdown sitio web](https://pkgdown.r-lib.org/)
+👀 [pkgdown sitio web](https://pkgdown.r-lib.org/)
 
-:toolbox: ¡Repetí los pasos!
+🧰 ¡Repetí los pasos!
 
 ## Construir el sitio web automáticamente
 
 - [`usethis::use_pkgdown_github_pages()`](https://usethis.r-lib.org/reference/use_pkgdown.html) cambia la configuración de las páginas GitHub del repositorio, añade la URL a la configuración pkgdown y a DESCRIPTION.
 
-:eyes: [usá esta función para configurar las Acciones de GitHub](https://usethis.r-lib.org/reference/github_actions.html)
+👀 [usá esta función para configurar las Acciones de GitHub](https://usethis.r-lib.org/reference/github_actions.html)
 
-:toolbox: ¡Repetí los pasos!
+🧰 ¡Repetí los pasos!
 
 ------------------------------------------------------------------------
 

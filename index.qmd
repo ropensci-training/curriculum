@@ -66,10 +66,11 @@ Cada capítulo indica, debajo del título, quiénes lo escribieron:
 |---|---|---|
 | Mentoría | Yanina Bellini Saibene | Yanina Bellini Saibene |
 | Git: preparación, trabajo individual y en equipo | Paola Corrales, Yanina Bellini Saibene, Elio Campitelli | Yanina Bellini Saibene |
-| Historia de Git | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Usar y mejorar tu historial de Git | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
 | ¡Miércoles, Git! | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene, Maëlle Salmon |
-| Calidad de código | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
-| Desarrollo de paquetes: mecánica y avanzado | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
+| ¡Código hermoso, porque lo valemos! | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Desarrollo de paquetes: manos a la obra | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Desarrollo de paquetes: no es física cuántica | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
 | Desarrollo de paquetes con IA | Yanina Bellini Saibene | Yanina Bellini Saibene |
 | Revisión de software por pares | Mauro Lepore, Noam Ross | Yanina Bellini Saibene |
 | Cómo contribuir a proyectos y comunidades abiertas | Yanina Bellini Saibene | Yanina Bellini Saibene |

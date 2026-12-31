@@ -1,5 +1,6 @@
 ---
-title: "Calidad de Codigo"
+title: "¡Código hermoso, porque lo valemos!"
+subtitle: "Notas para docentes"
 author:
   - name: Yanina Bellini Saibene
     orcid: 0000-0002-4522-7466

@@ -1,5 +1,6 @@
 ---
-title: "Desarrolla paquetes!"
+title: "Desarrollo de paquetes: manos a la obra (2)"
+subtitle: "Tests y chequeos automáticos"
 lang: es
 format:
   revealjs:
