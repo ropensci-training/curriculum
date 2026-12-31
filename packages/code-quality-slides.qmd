@@ -8,35 +8,14 @@ format:
     controls: auto
     progress: false
     from: markdown+emoji
-    theme: [custom.scss]
+    theme: [default, ../styles/ropensci-slides.scss]
     center: false
     menu:
       width: full
 ---
 
-## {background-image="cogs.jpg"}
+## {background-image="images-code-quality/cogs.jpg"}
 
-```{r}
-#| echo: false
-get_pic <- function(id, alt, width) {
-  info <- httr::GET(
-    paste0("https://api.pexels.com/v1/photos/", id),
-    httr::add_headers(Authorization = Sys.getenv("PEXELS_KEY"))
-  ) |>
-    httr::content()
-  download.file(info$src$large, paste0(id, ".jpeg"))
-  cat("```{=html}\n")
-  cat(glue::glue(
-    '<div style="display:grid; margin-top: 3rem;"><figure>
-    <img src="{id}.jpeg"
-         alt="{alt}" width="{width}"/> <figcaption>
-            <p>Picture by <a href="{info$url}">{info$photographer} on Pexels</a>.</p>
-        </figcaption>
-</figure></div>'
-  ))
-  cat("\n```\n")
-}
-```
 ::: r-fit-text
 ::: {style="font-size:2.5em; padding: 0.5em 1em; background-color: rgba(255, 255, 255, .8);"}
 ¡Código hermoso, <br/>porque lo valemos!
@@ -487,11 +466,6 @@ Necesidad de mantenimiento del código y de tus conocimientos.
 
 <https://codigo-hermoso-2026.netlify.app/>
 
-```{r merci}
-#| results: "asis"
-#| cache: true
-#| echo: false
-get_pic(id = 1887992, alt = "Thank you", 300)
-```
+![Foto de [Ann H en Pexels](https://www.pexels.com/photo/yellow-letter-tiles-on-blue-background-1887992/).](images-code-quality/1887992.jpeg){fig-alt="Letras amarillas sobre fondo azul que dicen «Thank you»" width="300"}
 
 

@@ -60,7 +60,7 @@ This workflow `modify then add then commit` will repeat every time you want to s
 We don't recommend making a commit every time you save the file or change a comma, and its also not a good idea to make a commit with a billion of changes.
 With practice and depending on how do you work, you will find a comfortable middle ground.
 
-![The figure shows the states of a file: untracked or tracked. When it is tracked by the repository, the file can be staged, committed or modified. With the add action the file is "staged", with the commit action the file is "saved" to the repository. This cycles repeats teach time the file is modified.](images/file_cycle2.png)
+![The figure shows the states of a file: untracked or tracked. When it is tracked by the repository, the file can be staged, committed or modified. With the add action the file is "staged", with the commit action the file is "saved" to the repository. This cycles repeats teach time the file is modified.](images/file_cycle2_english.png)
 
 So, we mentioned `add` and `commit`, these are git commands.
 If you have experience working with the command line you could use git from there, add the same commands can be executed from a GUI like [GitHub Desktop](https://desktop.github.com/) or [GitKraken](https://www.gitkraken.com/).
@@ -88,7 +88,7 @@ Later, a colleague makes a change to a file in their local repo and push it to t
 Now, your local repo is "outdated" and you need to download those new commits from the remote repository to your computer.
 You **pull** the commits.
 
-![Concept model of a workflow using RStudio projects and git. Files are added to the staging area, and then commited to the local repository. You can push commits to the remote repository in GitHub and pull new commits from the remote repository to your computer.](images/local_remote.png)
+![Concept model of a workflow using RStudio projects and git. Files are added to the staging area, and then commited to the local repository. You can push commits to the remote repository in GitHub and pull new commits from the remote repository to your computer.](images/local_remote_english.png)
 
 Tools like GitHub also include features that help you to collaborate and manage repositories.
 For example, you can modify files and commit those changes using the web interface.

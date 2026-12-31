@@ -20,6 +20,20 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 -   Ejecutar los *tests* y el chequeo del paquete de forma local.
 -   Automatizar `R CMD check` en distintos sistemas operativos con GitHub Actions.
 
+## Requisitos
+
+### Técnicos
+
+-   El sistema preparado para desarrollar paquetes, como se explica en el [capítulo de preparación](mechanics-prereqs.qmd).
+-   El paquete de práctica creado en la [sesión 1](mechanics-1.qmd), con al menos una función, y su repositorio en GitHub.
+-   Los paquetes `devtools`, `usethis`, `testthat` y `withr`.
+
+### No técnicos
+
+-   Haber completado la sesión 1 o saber crear un paquete, agregar una función y ejecutar `devtools::check()`.
+-   Conocer el uso básico de Git y GitHub: commit y push.
+-   No hace falta experiencia previa con *tests* ni con GitHub Actions.
+
 ## Recordatorio del último encuentro
 
 Tenemos un paquete con una función.

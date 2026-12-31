@@ -3,7 +3,7 @@ pagetitle: "rOpenSci — Mentorship Training and Orientation"
 lang: en
 format:
   revealjs:
-    css: theme.en.css
+    theme: [default, ../../styles/ropensci-slides.scss]
     slide-number: c/t
     transition: none
     controls: true
@@ -36,7 +36,7 @@ Ask for permission to record
 
 ---
 
-## Mentorship Reflection {background-color="#447BCD"}
+## Mentorship Reflection {background-color="#4177ca"}
 
 :::: {.columns}
 ::: {.column width="58%"}
@@ -215,7 +215,7 @@ Examples by project for the others meetings (template)
 :::
 ::::
 
-## GROW Model {background-color="#447BCD"}
+## GROW Model {background-color="#4177ca"}
 
 :::: {.columns}
 ::: {.column width="58%"}
@@ -229,7 +229,7 @@ Examples by project for the others meetings (template)
 :::
 ::::
 
-## GROW Model {background-color="#447BCD"}
+## GROW Model {background-color="#4177ca"}
 
 :::: {.columns}
 ::: {.column width="58%"}
@@ -286,7 +286,7 @@ Examples by project for the others meetings (template)
 :::
 ::::
 
-## Ready - Q&A {background-color="#447BCD"}
+## Ready - Q&A {background-color="#4177ca"}
 
 :::: {.columns}
 ::: {.column width="58%"}
@@ -301,7 +301,7 @@ In the shared doc, next to your name, please answer
 :::
 ::::
 
-## Feedback on this training {background-color="#447BCD"}
+## Feedback on this training {background-color="#4177ca"}
 
 :::: {.columns}
 ::: {.column width="58%"}

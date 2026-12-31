@@ -1,41 +1,14 @@
 ---
 title: "Desarrolla paquetes!"
+lang: es
+format:
+  revealjs:
+    theme: [default, ../../styles/ropensci-slides.scss]
 ---
 
 # Desarrollo de Paquetes
 
-```{r, echo=FALSE}
-library("magrittr")
-get_pic <- function(id, alt, width) {
-  info <- httr::GET(
-    paste0("https://api.pexels.com/v1/photos/", id),
-    httr::add_headers(Authorization = Sys.getenv("PEXELS_KEY"))
-  ) %>%
-    httr::content()
-  download.file(info$src$large, paste0(id, ".jpeg"))
-  cat("```{=html}\n")
-  cat(paste0(
-    '{',
-    '{< figure src="',
-    paste0(id, ".jpeg"),
-    '" alt="',
-    alt,
-    '" caption="Foto de [',
-    info$photographer,
-    ' en Pexels](',
-    info$url,
-    ')." width="',
-    width,
-    '" >}',
-    '}'
-  ))
-  cat("\n```\n")
-}
-```
-
-```{r repair, results="asis", cache=TRUE, echo=FALSE}
-get_pic(id = 132682, alt = "Bike in repair room", 400)
-```
+![Foto de [Alexander Dummer en Pexels](https://www.pexels.com/photo/black-road-bicycle-inside-room-132682/).](132682.jpeg){fig-alt="Bicicleta en un taller de reparación" width="400"}
 
 
 ---

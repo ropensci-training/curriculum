@@ -21,6 +21,20 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 -   Aplicar el storytelling para conectar con tu audiencia y transformar una emoción en una acción.
 -   Mejorar tu oratoria.
 
+## Requisitos
+
+### Técnicos
+
+-   Un celular o una computadora con cámara y micrófono, para grabarte.
+-   Papel y lápiz.
+-   Si participás en un taller virtual, conexión a internet y una herramienta de videollamadas.
+
+### No técnicos
+
+-   Una idea de charla, aunque todavía sea general. Si ya tenés un evento previsto, reuní los datos que conozcas: fecha, público, duración y pedidos de la organización.
+-   Disposición para grabarte, mirar tu video y recibir comentarios de otras personas.
+-   No hace falta experiencia previa dando charlas ni saber programar.
+
 ## ¿Por qué hablar de charlas?
 
 Escribir buen código, mantener un paquete o liderar un proyecto es solo una parte del trabajo.

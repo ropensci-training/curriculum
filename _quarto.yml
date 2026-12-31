@@ -21,7 +21,6 @@ book:
         - mentoring/mentors-materials.qmd
     - part: "Desarrollo colaborativo de software"
       chapters:
-        - git/software-community-intro.qmd
         - git/software-community-preparation.qmd
         - git/software-community-git-individual.qmd
         - git/software-community-git-team.qmd

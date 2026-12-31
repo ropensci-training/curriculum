@@ -2,9 +2,8 @@
 title: "Desarrollando Software en Comunidad"
 format: 
   revealjs:
-    theme: default
+    theme: [default, ../../styles/ropensci-slides.scss]
     self-contained: true
-    fontsize: "18.5pt"
 ---
 
 # Git para trabajar individualmente
@@ -52,17 +51,17 @@ Tienen algo asi en su computadora?
 
 ## Ciclo del control de versiones
 
-![La figura muestra los estados de un archivo: sin rastrear o rastreado. Cuando es rastreado por el repositorio, el archivo puede ser preparado, confirmado o modificado. Con la acción «add, añadir», el archivo se «prepara, staged», y con la acción «commit, confirmar», el archivo se «guarda» en el repositorio. Este ciclo se repite cada vez que se modifica el archivo.](images/file_cycle2.png)
+![La figura muestra los estados de un archivo: sin rastrear o rastreado. Cuando es rastreado por el repositorio, el archivo puede ser preparado, confirmado o modificado. Con la acción «add, añadir», el archivo se «prepara, staged», y con la acción «commit, confirmar», el archivo se «guarda» en el repositorio. Este ciclo se repite cada vez que se modifica el archivo.](../images/file_cycle2.png)
 
 ------------------------------------------------------------------------
 
 ## Nuestro flujo de trabajo
 
-![Modelo conceptual de un flujo de trabajo utilizando proyectos de RStudio y git. Los archivos se añaden al área de preparación y a continuación se envían al repositorio local. Puede enviar los cambios al repositorio remoto y descargar los nuevos cambios a su ordenador.](images/local_remote.png)
+![Modelo conceptual de un flujo de trabajo utilizando proyectos de RStudio y git. Los archivos se añaden al área de preparación y a continuación se envían al repositorio local. Puede enviar los cambios al repositorio remoto y descargar los nuevos cambios a su ordenador.](../images/local_remote.png)
 
 ## `add --> commmit --> push`
 
-![](images/add-commit-push.png)
+![](../images/add-commit-push.png)
 
 ## Chequear que todo esta listo
 
@@ -145,11 +144,11 @@ Supongamos que estas arrancando un nuevo proyecto:
 
 
 ::: {.column width="60%" .fragment}
-![](images/merge-conflict.png)
+![](../images/merge-conflict.png)
 :::
 
 ::: {.column width="40%" .fragment}
-![](images/merge-conflicts-meme.png)
+![](../images/merge-conflicts-meme.png)
 :::
 :::::
 
@@ -172,17 +171,17 @@ Supongamos que estas arrancando un nuevo proyecto:
 ::::
 
 :::: {.column width="50%" .fragment}
-![](images/branch.png)
+![](../images/branch.png)
 ::::
 
 :::::
 
-## Escenario 1: Usamos branchs
+## Escenario 1: Usamos branchs {.smaller}
 
 :::: {.columns}
 ::: {.column width="60%"}
 
-![](images/no_fork.png)
+![](../images/no_fork.png)
 
 ::: 
 
@@ -200,12 +199,12 @@ Supongamos que estas arrancando un nuevo proyecto:
 ::::
 
 
-## Escenario 2: Usamos forks y branchs
+## Escenario 2: Usamos forks y branchs {.smaller}
 
 :::: {.columns}
 ::: {.column width="60%"}
 
-![](images/si_fork.png)
+![](../images/si_fork.png)
 
 ::: 
 
@@ -225,4 +224,4 @@ Supongamos que estas arrancando un nuevo proyecto:
 
 ## ✏️ Plantemos árboles
 
-![](images/tree_pao.png)
+![](../images/tree_pao.png)
