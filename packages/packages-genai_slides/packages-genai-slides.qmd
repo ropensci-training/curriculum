@@ -5,7 +5,7 @@ author: "Yanina Bellini Saibene"
 lang: es
 format:
   revealjs:
-    theme: [default, slides.scss]
+    theme: [default, ../../styles/ropensci-slides.scss]
     slide-number: true
     hash-type: number
     transition: none
