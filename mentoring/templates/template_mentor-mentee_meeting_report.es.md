@@ -20,5 +20,5 @@ Cualquier comentario que quieras añadir.  Si tienes un minuto o agenda, puedes 
 Cohorte  
 Selecciona a que cohorte pertenece este reporte
 
-*rOpenSci Champions Program Templates \- Adapted by Yani Bellini Saibene from Mozilla Open Leaders \- CC-BY*  
+*rOpenSci Champions Program Templates \- Adapted by Yani Bellini Saibene from Mozilla Open Leaders \- CC-BY-NC*  
 *Version 2026-2027*

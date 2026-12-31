@@ -105,4 +105,4 @@ Agenda
   *    
   * 
   
-> *rOpenSci Champions Program Templates \- Adapted by Yani Bellini Saibene from Mozilla Open Leaders \- CC-BY \- version 2022-2023* 
+> *rOpenSci Champions Program Templates \- Adapted by Yani Bellini Saibene from Mozilla Open Leaders \- CC-BY-NC \- version 2022-2023* 

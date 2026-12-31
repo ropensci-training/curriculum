@@ -88,6 +88,6 @@ Sala 2:
 
 > Link para a pesquisa
 
-*Programa Campeões e Campeãs da rOpenSci. Treinamento de mentores(as). Documento compartilhado. Yani Bellini Saibene (2023) - CC-BY-SA. Versão 2026-2027*
+*Programa Campeões e Campeãs da rOpenSci. Treinamento de mentores(as). Documento compartilhado. Yani Bellini Saibene (2023) - CC-BY-NC. Versão 2026-2027*
 
 

@@ -17,6 +17,6 @@ Você pode avaliar esta reunião?
 
 Em qual turma do programa você participa?
 
-*Programa Campeões e Campeãs da rOpenSci. Treinamento de mentores(as). Pesquisa de opinião. Yani Bellini Saibene (2023) - CC-BY-SA. Versão 2026-2027*
+*Programa Campeões e Campeãs da rOpenSci. Treinamento de mentores(as). Pesquisa de opinião. Yani Bellini Saibene (2023) - CC-BY-NC. Versão 2026-2027*
 
 

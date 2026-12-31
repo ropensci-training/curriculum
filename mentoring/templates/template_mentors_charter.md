@@ -104,4 +104,4 @@ You can create a copy of this document (google doc) to edit by selecting **File 
 - [ ] Complete the final anonymous survey.
 - [ ] Attend a discussion group to give your feedback on the champions program.
 
-*rOpenSci Champions Program Templates \- Adapted by Yani Bellini Saibene from Mozilla Open Leaders \- CC-BY \- version 2026-2027*
+*rOpenSci Champions Program Templates \- Adapted by Yani Bellini Saibene from Mozilla Open Leaders \- CC-BY-NC \- version 2026-2027*

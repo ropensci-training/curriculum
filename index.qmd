@@ -52,7 +52,7 @@ Este libro está dirigido a:
 
 ## Licencia y autoría
 
-A menos que se indique lo contrario, el contenido está disponible bajo licencia [Creative Commons Atribución 4.0 Internacional (CC-BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es).
+A menos que se indique lo contrario, el contenido está disponible bajo licencia [Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es).
 Si reutilizás o adaptás estos materiales, te pedimos que cites este libro y que hagas referencia a rOpenSci como fuente.
 
 TODO: agregar cita con DOI.
