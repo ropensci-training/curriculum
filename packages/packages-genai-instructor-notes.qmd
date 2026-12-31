@@ -1,6 +1,9 @@
 ---
 title: "La IA en el ciclo de desarrollo de paquetes"
 subtitle: "Notas para docentes"
+author:
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
 ::: {.callout-note}

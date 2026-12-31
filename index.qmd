@@ -57,6 +57,25 @@ Si reutilizás o adaptás estos materiales, te pedimos que cites este libro y qu
 
 TODO: agregar cita con DOI.
 
+### Autoría de los capítulos
+
+Las personas autoras del libro son todas las que crearon los talleres que lo componen.
+Cada capítulo indica, debajo del título, quiénes lo escribieron:
+
+| Capítulo | Autoría | Notas para docentes |
+|---|---|---|
+| Mentoría | Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Git: preparación, trabajo individual y en equipo | Paola Corrales, Yanina Bellini Saibene, Elio Campitelli | Yanina Bellini Saibene |
+| Historia de Git | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
+| ¡Miércoles, Git! | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene, Maëlle Salmon |
+| Calidad de código | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Desarrollo de paquetes: mecánica y avanzado | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Desarrollo de paquetes con IA | Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Revisión de software por pares | Mauro Lepore, Noam Ross | Yanina Bellini Saibene |
+| Cómo contribuir a proyectos y comunidades abiertas | Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Charla inolvidable y sus herramientas | Alejandra Bellini, Yanina Bellini Saibene | Alejandra Bellini, Yanina Bellini Saibene |
+| Evento maravilloso | Yanina Bellini Saibene | Yanina Bellini Saibene |
+
 ## Agradecimientos
 
 Este curriculum es el resultado del trabajo colectivo de muchas personas que han participado en el Programa de Campeonas y Campeones de rOpenSci.

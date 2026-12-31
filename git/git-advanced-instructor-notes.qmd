@@ -1,6 +1,10 @@
 ---
 title: "¡Miércoles, Git! - Notas para Docentes"
-author: "Yanina Bellini Saibene y Maëlle Salmon"
+author:
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
+  - name: Maëlle Salmon
+    orcid: 0000-0002-2815-0399
 ---
 
 ::: {.callout-note}

@@ -1,7 +1,11 @@
 ---
 title: "¡Miércoles, Git! — Prevención y Resolución de Problemas Comunes"
 subtitle: "Un capítulo práctico sobre Git para desarrolladores"
-author: "Maëlle Salmon y Yanina Bellini Saibene"
+author:
+  - name: Maëlle Salmon
+    orcid: 0000-0002-2815-0399
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
 ::: {.callout-note}
