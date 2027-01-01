@@ -69,12 +69,13 @@ book:
 
 # bibliography: references.bib
 
+lang: es
+
 format:
   html:
     theme: cosmo
     toc: true
     toc-depth: 3
-    lang: es
   # pdf:
   #   documentclass: book
   #   lang: es

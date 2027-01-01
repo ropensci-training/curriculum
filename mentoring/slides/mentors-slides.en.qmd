@@ -256,13 +256,23 @@ Examples by project for the others meetings (template)
 :::
 ::::
 
-## Previews Mentors Advice
+## Previous Mentors' Advice
 
 ::: {style="font-size:0.8em;"}
 - *Let your mentee talk more than you, and mostly just nudge them in the direction they need to go.*
 - *I'd probably try to take more advantage of asynchronous Slack chats. Finding times to meet, AND having good enough internet to do video chats was a challenge.*
 - *Talk more with the other mentors.*
 - *Nurture a regular connection with your mentee. Talk with them often and about things beside the program.*
+:::
+
+## Previous Mentors' Advice
+
+::: {style="font-size:0.62em;"}
+- *I would recommend that mentors attend as many training and coworking sessions as possible. If you can, meeting your mentee in person can also be incredibly beneficial for building a better relationship.*
+- *Use the monthly calendar document.*
+- *Don't worry about knowing enough: there are resources on every aspect of mentoring that you can rely on.*
+- *Maintain an enriching relationship with your mentee, both technically and non-technically.*
+- *Technical knowledge is important, but it often matters less than taking the time to truly understand your mentee's project and goals. Focus on supporting their success by listening carefully and helping them find the best way forward.*
 :::
 
 ## Mentorship Tools
