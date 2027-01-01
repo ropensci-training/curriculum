@@ -1,0 +1,108 @@
+---
+title: "Bibliografía"
+filters:
+  - scripts/bibliografia.lua
+---
+
+{{< include includes/_estado-revision.qmd >}}
+
+Este libro reúne y actualiza talleres que ya se dictaron.
+En esta página están las referencias y los enlaces a **las versiones anteriores de esos talleres** y a **los materiales que esos talleres citaban**.
+
+::: {.callout-note}
+## Cómo leer esta lista
+
+-   Cada material aparece una sola vez, con los talleres que lo citan.
+-   Cuando un taller citaba un capítulo o una sección de una guía o de un libro, la referencia es a la obra completa.
+-   «s. f.» significa que no hay una fecha de publicación confirmada.
+-   Las listas se arman a partir del archivo `references.bib`. Para agregar o corregir una referencia, editá ese archivo.
+:::
+
+## Versiones anteriores de los talleres
+
+### Mentoría
+
+::: {.bibliografia grupo="versiones" taller="mentoria"}
+:::
+
+### Git individual y en equipo
+
+::: {.bibliografia grupo="versiones" taller="git-comunidad"}
+:::
+
+### Usar y mejorar tu historial de Git
+
+::: {.bibliografia grupo="versiones" taller="git-historial"}
+:::
+
+### ¡Miércoles, Git!
+
+::: {.bibliografia grupo="versiones" taller="git-miercoles"}
+:::
+
+### ¡Código hermoso, porque lo valemos!
+
+::: {.bibliografia grupo="versiones" taller="calidad"}
+:::
+
+### Desarrollo de paquetes: manos a la obra
+
+::: {.bibliografia grupo="versiones" taller="mecanica"}
+:::
+
+### Desarrollo de paquetes: no es física cuántica
+
+::: {.bibliografia grupo="versiones" taller="avanzado"}
+:::
+
+### La IA en el ciclo de desarrollo de paquetes
+
+::: {.bibliografia grupo="versiones" taller="ia"}
+:::
+
+### Revisión de software por pares
+
+::: {.bibliografia grupo="versiones" taller="revision"}
+:::
+
+### Cómo contribuir a proyectos y comunidades abiertas
+
+::: {.bibliografia grupo="versiones" taller="contribuir"}
+:::
+
+### Creando y dando una charla inolvidable
+
+::: {.bibliografia grupo="versiones" taller="charla"}
+:::
+
+### Cómo organizar un evento maravilloso
+
+::: {.bibliografia grupo="versiones" taller="evento"}
+:::
+
+## Materiales citados en los talleres
+
+### Libros, cursos y artículos académicos
+
+::: {.bibliografia grupo="libros"}
+:::
+
+### Guías, estándares y documentación
+
+::: {.bibliografia grupo="guias"}
+:::
+
+### Artículos de blog y prensa
+
+::: {.bibliografia grupo="blogs"}
+:::
+
+### Charlas, videos y fanzines
+
+::: {.bibliografia grupo="charlas"}
+:::
+
+### Paquetes de R y otras herramientas
+
+::: {.bibliografia grupo="software"}
+:::
