@@ -8,14 +8,12 @@ author:
     orcid: 0000-0002-4522-7466
 ---
 
+{{< include ../includes/_estado-revision.qmd >}}
+
 ::: {.callout-note}
-## Migración
+## Fuente del contenido
 
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de rOpenSci. 
-
-Este capítulo está siendo migrado desde los materiales del currículum al formato del libro y puede no reflejar todavía la versión final del contenido.
-
-*Contenido pendiente de migración:* ver https://github.com/ropensci-training/mierda-git-mejor para el repo fuente de este capítulo.
+Ver https://github.com/ropensci-training/mierda-git-mejor para el repo fuente de este capítulo.
 :::
 
 ## Objetivos de aprendizaje

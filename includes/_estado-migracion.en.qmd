@@ -1,0 +1,7 @@
+::: {.callout-note}
+## Being migrated
+
+You are reading the **first edition in progress and in Spanish** of this book, based on the training curriculum of the rOpenSci Champions Program.
+
+This chapter is currently being migrated from the curriculum materials into the book format and may not yet reflect the final version of the content.
+:::

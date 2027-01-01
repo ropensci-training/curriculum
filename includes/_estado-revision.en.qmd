@@ -1,0 +1,7 @@
+::: {.callout-note}
+## Being refined
+
+You are reading the **first edition in progress and in Spanish** of this book, based on the training curriculum of the rOpenSci Champions Program.
+
+This chapter should be readable, but it is undergoing final polishing.
+:::
