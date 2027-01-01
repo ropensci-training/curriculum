@@ -1,0 +1,7 @@
+::: {.callout-tip}
+## Documento compartido
+
+Comparte el enlace al documento en el chat cuando empieza a llegar la gente, y otra vez cuando ya estén todas las personas: quienes llegan tarde no ven lo que se escribió antes en el chat.
+
+Vuelve a compartirlo antes de cada ejercicio, para asegurarte de que todas las personas pueden acceder.
+:::

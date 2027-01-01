@@ -15,3 +15,66 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 
 *Contenido pendiente de migración:* ver https://github.com/ropensci-training/software-review para el repo fuente de este capítulo.
 :::
+
+## Agenda
+
+{{< include ../includes/_agenda-tentativa.qmd >}}
+
+El taller se da en dos días.
+
+### Día 1
+
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 5 | Bienvenida. Código de conducta y documento compartido |
+| 10 | El proceso de punta a punta. Comparación con la academia |
+| 15 | Proponer y enviar software para revisión |
+| 15 | {pkgcheck}: uso en un *issue* y uso local |
+| 15 | Código de conducta y comunicación amable y constructiva |
+| 10 | Descanso lejos de la pantalla |
+| 25 | **Ejercicio:** abrir un *issue* para proponer software para revisión |
+| 10 | Uso de IA |
+| 15 | Preguntas, comentarios y cierre |
+:::
+
+### Día 2
+
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 5 | Bienvenida. Código de conducta y documento compartido |
+| 15 | Repaso: proponer software y comunicación |
+| 20 | **Ejercicio:** preparar un paquete |
+| 15 | Revisar un paquete: introducción |
+| 10 | Descanso lejos de la pantalla |
+| 30 | **Ejercicio:** revisar un paquete y proponer una mejora |
+| 15 | Responder a una revisión |
+| 10 | Preguntas, cierre y encuesta |
+:::
+
+Los tiempos de los ejercicios incluyen la puesta en común.
+
+{{< include ../includes/_actividades.qmd >}}
+
+## Previo a la formación
+
+{{< include ../includes/_preparacion.qmd >}}
+
+{{< include ../includes/_recordatorios.qmd >}}
+
+## Formación
+
+### Hora de conectarse
+
+{{< include ../includes/_hora-de-conectarse.qmd >}}
+
+{{< include ../includes/_documento-compartido.qmd >}}
+
+{{< include ../includes/_grabacion.qmd >}}
+
+## Después de la formación
+
+{{< include ../includes/_despues-del-taller.qmd >}}

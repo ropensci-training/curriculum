@@ -107,6 +107,22 @@ Cambia **quién escribe** cada parte.
 [Guía de desarrollo de paquetes](https://devguide.ropensci.org) y [*Software Review in the Era of AI*](https://ropensci.org/blog/2026/02/26/ropensci-ai-policy/), blog de rOpenSci.
 :::
 
+## 🧩 Ejercicio 1: ¿dónde sí y dónde no?
+
+::: desafio
+¿Delegar, borrador o a mano?
+
+1. Elegir el nombre del paquete
+2. Escribir `what_time_in()`: la hora en otra zona
+3. Escribir la frase en un idioma que no hablás
+4. Tests de `what_time()`
+5. Arreglar el WARNING por «¡»
+6. El README
+7. Responder un *issue*
+:::
+
+[⏱ 5:00]{.reloj data-min="5" role="button" tabindex="0"}
+
 ## Tres formas de usar un modelo
 
 | | Cómo | Ejemplos |
@@ -168,6 +184,13 @@ Estudiantes, docentes y personas que mantienen proyectos de código abierto pued
 | afecta a otras personas | Revisá el plan **y** el resultado | Cambiar `what_time()` |
 | es difícil de deshacer | Diseñá vos, la IA implementa | Preparar el paquete para CRAN |
 
+## Contarle al agente cómo es tu paquete
+
+- Si repetís lo mismo tres veces, escribilo en **`AGENTS.md`**, en la raíz del proyecto.
+- Los agentes lo leen al empezar cada conversación.
+- `usethis::use_tidy_agents()` crea uno con las convenciones del tidyverse (experimental).
+- Mantenelo corto: se manda en cada pedido.
+
 ## 💻 En vivo con Copilot: pedirlo bien
 
 ::: envivo
@@ -182,22 +205,6 @@ En <https://github.com/copilot>, con el repositorio de minipkg:
 :::
 
 Después: leer el plan → pedir el código → copiarlo al paquete → mirar los cambios en Git → `load_all()` → `check()`.
-
-## 🧩 Ejercicio 1: ¿dónde sí y dónde no?
-
-::: desafio
-¿Delegar, borrador o a mano?
-
-1. Elegir el nombre del paquete
-2. Escribir `what_time_in()`: la hora en otra zona
-3. Escribir la frase en un idioma que no hablás
-4. Tests de `what_time()`
-5. Arreglar el WARNING por «¡»
-6. El README
-7. Responder un *issue*
-:::
-
-[⏱ 5:00]{.reloj data-min="5" role="button" tabindex="0"}
 
 ## 🧩 Ejercicio 2: revisá lo que escribió la IA
 
@@ -227,6 +234,20 @@ Encontrá **al menos cinco** problemas (los *tests* están en el documento compa
 :::
 
 [⏱ 7:00]{.reloj data-min="7" role="button" tabindex="0"}
+
+## 🧩 Ejercicio 3: pedilo bien
+
+::: desafio
+Escribí un pedido **corto y preciso** para agregar una función a tu paquete (o a `minipkg`).
+
+1. Decí qué función, en qué archivo y con qué paquetes.
+2. Pedí documentación y *tests* cortos.
+3. Pedí **un plan antes del código**, leelo y corregilo.
+
+¿Qué hizo distinto a lo que habrías hecho vos?
+:::
+
+[⏱ 12:00]{.reloj data-min="12" role="button" tabindex="0"}
 
 ## Puntos clave
 

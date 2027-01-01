@@ -15,6 +15,30 @@ Estás leyendo la **primera edición en progreso y en castellano** de este libro
 Este capítulo es actualmente un borrador de ideas y no recomendamos su lectura.
 :::
 
+## Agenda
+
+En la edición que grabamos, el tiempo se distribuyó aproximadamente así:
+
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 4 | Bienvenida y **ejercicio 1** |
+| 3 | ¿Existe una fórmula? Video de Chris Anderson |
+| 10 | Guía de trabajo: datos, idea y objetivo |
+| 15 | **Ejercicio 2:** armamos la guía en grupos y la compartimos |
+| 13 | Estructura, inicio y cuerpo (con ejemplos) |
+| 8 | **Ejercicio** del dibujo |
+| 5 | Receso |
+| 15 | *Storytelling* y plantilla de Pixar |
+| 4 | Cuerpo (diapositivas) y cierre |
+| 20 | **Ejercicio 3:** oratoria |
+| 11 | Caja de herramientas, preguntas y encuesta |
+:::
+
+Los tiempos de los ejercicios incluyen la puesta en común.
+
+{{< include ../includes/_actividades.qmd >}}
 
 ## Previo a la formación
 
@@ -22,19 +46,18 @@ Este capítulo es actualmente un borrador de ideas y no recomendamos su lectura.
 Esta formación funciona mejor con **dos personas**: una que presenta y guía los ejercicios, y otra que acompaña (gestiona el chat, las salas de grupos y el tiempo, y aporta ejemplos).
 :::
 
-Envía una invitación al calendario con el enlace a la reunión y un enlace a las notas compartidas.
+{{< include ../includes/_preparacion.qmd >}}
 
-En el archivo de notas compartidas, añade el enlace a la reunión, las diapositivas y la caja de herramientas. Deja preparada una sección para cada ejercicio:
+Agrega también la caja de herramientas y deja preparado:
 
 - Una lista para que cada persona agregue su nombre, si trajo una idea de charla, si alguna vez dio una charla y cómo le fue (ejercicio 1).
 - Un espacio por grupo con los siete datos de la *Guía de trabajo* (ejercicio 2).
 - Un espacio por grupo para las conclusiones del ejercicio de oratoria (ejercicio 3).
 - Una lista con los videos de ejemplo de inicios y cierres.
-- El enlace a la encuesta anónima de opinión, al final.
 
 Comparte también la *Guía de trabajo para romper la hoja en blanco* como documento que cada grupo pueda **copiar** antes de completar.
 
-Haz un recordatorio el día anterior y una hora antes.
+{{< include ../includes/_recordatorios.qmd >}}
 
 ::: {.callout-tip}
 
@@ -53,22 +76,6 @@ Decide cuántos grupos vas a armar para el ejercicio 2. En la edición que graba
 
 ## Formación
 
-Esta formación dura aproximadamente **110 minutos**, incluido un receso de 5 minutos. En la edición que grabamos el tiempo se distribuyó así:
-
-| Bloque | Duración aproximada |
-|----------------------------------------|-----------------------|
-| Bienvenida y ejercicio 1 | 4 minutos |
-| ¿Existe una fórmula? Video de Chris Anderson | 3 minutos |
-| Guía de trabajo: datos, idea y objetivo | 10 minutos |
-| Ejercicio 2: armamos la guía en grupos y la compartimos | 15 minutos |
-| Estructura, inicio y cuerpo (con ejemplos) | 13 minutos |
-| Ejercicio del dibujo | 8 minutos |
-| Receso | 5 a 6 minutos |
-| Storytelling y plantilla de Pixar | 15 minutos |
-| Cuerpo (slides) y cierre | 4 minutos |
-| Ejercicio 3: oratoria | 20 minutos |
-| Caja de herramientas, preguntas y encuesta | 11 minutos |
-
 ::: {.callout-tip}
 
 ## Cuida el tiempo de la última parte
@@ -78,27 +85,17 @@ En la edición que grabamos la última parte (tips de oratoria, caja de herramie
 
 ### Hora de conectarse
 
-Empieza la reunión unos minutos antes, permite que la gente entre y comprueba el video y el audio. Asegúrate de que las personas conectadas pueden escucharte y verte. Hazles saber que no pasa nada si no encienden la cámara, pero que habrá un momento (el ejercicio del dibujo) en el que se les pedirá encenderla.
+{{< include ../includes/_hora-de-conectarse.qmd >}}
 
-Comparte el documento de notas compartidas en el chat. Mientras llegan, invita a las personas a agregar su nombre en la lista de presentación.
+Avisa que habrá un momento (el ejercicio del dibujo) en el que se les pedirá encender la cámara. Mientras llegan, invita a las personas a agregar su nombre en la lista de presentación.
 
-Cuando lleguen todos/as, recuérdales las normas de participación, como el código de conducta y cómo utilizarlo. Si la formación es parte de un programa más grande (por ejemplo un programa de campeones), la persona que acompaña puede presentar a quien dicta el taller, contar quién es y por qué la comunicación es parte de la formación integral de quienes desarrollan software:
+Si la formación es parte de un programa más grande (por ejemplo un programa de campeones), la persona que acompaña puede presentar a quien dicta el taller, contar quién es y por qué la comunicación es parte de la formación integral de quienes desarrollan software:
 
 > Hoy [nombre] nos va a dar herramientas para generar charlas que nos permitan contar lo que queremos contar de manera efectiva. La parte de comunicación es muy importante en lo que hacemos, pero a veces no recibimos formación sobre eso.
 
-::: {.callout-tip}
+{{< include ../includes/_documento-compartido.qmd >}}
 
-## Documento compartido
-
-Las personas no pueden ver lo que se compartió en el chat antes de que se sumaran a la reunión. Si hay quien llega tarde, vuelve a compartir el enlace del documento. También comparte el documento antes de cada ejercicio para asegurarte de que todos/as pueden acceder a él.
-:::
-
-::: {.callout-tip}
-
-## Grabación
-
-Si vas a grabar la sesión, éste es un buen momento para pedir permiso. Deja claro cómo utilizarás la grabación y con quién la compartirás. Si lo prometes, comparte después las diapositivas, los documentos y el video.
-:::
+{{< include ../includes/_grabacion.qmd >}}
 
 Aclara que la sesión es participativa y que pueden interrumpirte cuando quieran:
 
@@ -456,13 +453,8 @@ Agradece la participación y el respeto, y cierra con la idea principal:
 
 ## Después de la formación
 
-Después de la formación, envía un mensaje (correo electrónico, Slack) dando las gracias a los asistentes y volviendo a compartir los recursos esenciales:
+{{< include ../includes/_despues-del-taller.qmd >}}
 
-- Documento compartido (que tiene enlaces a las diapositivas, la caja de herramientas, los videos de ejemplo, etc.).
-- Las diapositivas.
-- Grabación de la reunión (en caso de que la hayas grabado).
-- La encuesta de opinión (para tener una segunda oportunidad de rellenarla).
-
-Revisa la encuesta de opinión e identifica uno o dos puntos a mejorar para la próxima iteración de la formación.
+El documento compartido incluye también la caja de herramientas y los videos de ejemplo.
 
 Anima a las personas a poner en práctica lo aprendido: completar la *Guía de trabajo* para una charla real, grabarse nuevamente y pedir feedback usando la rúbrica.

@@ -1,0 +1,8 @@
+Envía un mensaje (correo electrónico, Slack) para agradecer la participación y volver a compartir los recursos:
+
+- El documento compartido.
+- Las diapositivas.
+- La grabación, si la hubo.
+- La encuesta de opinión, para quienes no la completaron.
+
+Revisa la encuesta e identifica uno o dos puntos a mejorar para la próxima edición.

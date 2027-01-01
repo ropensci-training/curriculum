@@ -26,7 +26,9 @@ Documento compartido para ejercicios, notas y preguntas.
 
 ### Notas
 
-### Ejercicio 1: ¿Dónde sí y dónde no? (5 minutos, en parejas)
+### Ejercicio 1: ¿Dónde sí y dónde no? (en parejas)
+
+**Tiempo:** _completar antes del ejercicio_
 
 Para cada tarea: ¿se la darías a la IA, le pedirías un borrador o la harías vos? ¿Por qué?
 
@@ -40,7 +42,9 @@ Para cada tarea: ¿se la darías a la IA, le pedirías un borrador o la harías 
 | 6. Escribir el README | | | |
 | 7. Responder un issue de otra persona | | | |
 
-### Ejercicio 2: Revisá lo que escribió la IA (7 minutos)
+### Ejercicio 2: Revisá lo que escribió la IA
+
+**Tiempo:** _completar antes del ejercicio_
 
 Encontrá al menos cinco problemas en este código.
 
@@ -86,7 +90,11 @@ Problemas que encontramos:
 * 
 * 
 
-### Ejercicio 3 (opcional, para casa): Pedilo bien
+### Ejercicio 3: Pedilo bien
+
+**Tiempo:** _completar antes del ejercicio_
+
+Escribí un pedido corto y preciso para agregar una función a tu paquete o a minipkg. Pedí un plan antes del código y revisalo.
 
 Compartí tu pedido y qué hizo distinto a lo que habrías hecho vos.
 

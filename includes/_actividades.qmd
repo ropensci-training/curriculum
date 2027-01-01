@@ -1,0 +1,7 @@
+::: {.callout-tip}
+## Actividades y ejercicios
+
+Al inicio de cada actividad, aclara cuánto tiempo disponemos para realizarla. Por ejemplo: *"Utilizaremos 10 minutos para este ejercicio"*, *"Haremos una pausa de 10 minutos"*.
+
+Escribe también ese tiempo en el documento compartido junto a la actividad, para que las personas que participan puedan consultarlo mientras trabajan.
+:::

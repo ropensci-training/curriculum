@@ -248,7 +248,7 @@ saperlipopette::exo_latest_message(carpeta)
 
 ## Mi último commit me da vergüenza {.center}
 
-15 minutos para resolver estos ejercicios. :smiling_imp:
+8 minutos para cada ejercicio. :smiling_imp:
 
 ```r
 withr::local_language("es")
@@ -276,7 +276,7 @@ saperlipopette::exo_revert_file(carpeta)
 
 ## Mis cambios eran equivocados {.center}
 
-15 minutos para resolver estos ejercicios. :smiling_imp:
+8 minutos para cada ejercicio. :smiling_imp:
 
 ```r
 withr::local_language("es")
@@ -305,7 +305,7 @@ saperlipopette::exo_committed_to_wrong(carpeta)
 
 ## Hice el commit en una rama equivocada {.center}
 
-15 minutos para resolver estos ejercicios. :smiling_imp:
+8 minutos para cada ejercicio. :smiling_imp:
 
 ```r
 withr::local_language("es")
@@ -326,7 +326,7 @@ saperlipopette::exo_time_machine(carpeta)
 
 . . .
 
-Soluciónalo tu también en 10 minutos.
+Soluciónalo tu también en 8 minutos.
 
 
 ## Conclusión {.center}

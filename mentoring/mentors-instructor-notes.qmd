@@ -14,45 +14,69 @@ Este capítulo debería ser legible, pero está siendo objeto de un pulido final
 *Fuente del contenido:* este capítulo proviene del repositorio [ropensci-mentors](https://github.com/ropensci-training/ropensci-mentors). 
 :::
 
+## Agenda
+
+Organizamos la formación varias veces para que los mentores puedan asistir el mejor día y hora para ellos según su zona horaria.
+
+### Versión de 90 minutos
+
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 5 | Normas de participación. Código de conducta. Compartir materiales |
+| 10 | **Ejercicio:** reflexión sobre la mentoría. Piensa en una experiencia como mentor/a o como la persona que recibió la mentoría |
+| 10 | Funciones de los mentores. Habilidades para ser mentor/a |
+| 15 | Herramientas del mentor/a. Modelo GROW |
+| 15 | **Ejercicio:** trabajo en grupo con el modelo GROW |
+| 15 | Herramientas del mentor/a. Logística e infraestructura del programa |
+| 10 | **Ejercicio:** ¿estás preparado para ser mentor/a? Preguntas y comentarios |
+| 5 | **Ejercicio:** practicar *feedback* |
+| 5 | Cierre |
+:::
+
+### Versión de 120 minutos
+
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 5 | Normas de participación. Código de conducta. Compartir materiales |
+| 10 | **Ejercicio:** reflexión sobre la mentoría. Piensa en una experiencia como mentor/a o como la persona que recibió la mentoría |
+| 10 | Funciones de los mentores. Habilidades para ser mentor/a |
+| 15 | Herramientas del mentor/a. Modelo GROW |
+| 15 | **Ejercicio:** trabajo en grupo con el modelo GROW |
+| 10 | Descanso lejos de la pantalla |
+| 15 | **Ejercicio:** practicar el modelo GROW orientando a otra persona del grupo, con los resultados del ejercicio 1 |
+| 15 | Herramientas del mentor/a. Logística e infraestructura del programa |
+| 10 | **Ejercicio:** ¿estás preparado para ser mentor/a? Preguntas y comentarios |
+| 10 | **Ejercicio:** practicar *feedback* |
+| 5 | Cierre |
+:::
+
+Los tiempos de los ejercicios incluyen la puesta en común.
+
+{{< include ../includes/_actividades.qmd >}}
 
 ## Previo a la formación
 
-Envía una invitación al calendario con el enlace a la reunión y un enlace a las notas compartidas.
+{{< include ../includes/_preparacion.qmd >}}
 
-En el archivo de notas compartidas, añade el enlace a la reunión y el resto del material (como diapositivas, vídeos, etc.).
-
-Haz un recordatorio el día anterior y una hora antes.
-
-::: {.callout-tip}
-
-## Recordatorios
-
-Utiliza los diferentes canales que tengas. Por ejemplo, nosotros utilizamos Slack y el correo electrónico.  Intenta utilizar recordatorios independientes de la zona horaria como *"Nos vemos en 50 minutos, aquí (enlace)"*
-:::
+{{< include ../includes/_recordatorios.qmd >}}
 
 ## Formación
 
-### Hora de conectarse.
+### Hora de conectarse
 
-Empieza la reunión unos minutos antes, permite que la gente entre y comprueba el vídeo y el audio. Asegúrate que las personas conectadas pueden escucharte y verte. Hazles saber que no pasa nada si no encienden la cámara. Comparte el documento que utilizarás como notas compartidas en el chat.
+{{< include ../includes/_hora-de-conectarse.qmd >}}
 
-Cuando lleguen todos/as, recuérdale a todas las personas conectadas las normas de participación, como el código de conducta y cómo utilizarlo. Menciona un breve orden del día:
+Menciona un breve orden del día:
 
 > Veremos herramientas para ayudarte en tu rol de mentor/a y logística sobre el programa. También compartiremos recursos que construimos para ti, para ayudarte en tu rol.
 
-::: {.callout-tip}
+{{< include ../includes/_documento-compartido.qmd >}}
 
-## Documento compartido
-
-Las personas no pueden ver lo que se compartió en el chat antes de que se sumaran a la reunión. Así que comparte el documento una última vez cuando ya estén todos los asistentes. También comparte el documento antes de cada ejercicio para asegurarte de que todos/as pueden acceder a él.
-:::
-
-::: {.callout-tip}
-
-## Grabación
-
-Si vas a grabar la sesión, éste es un buen momento para pedir permiso. Deja claro cómo utilizarás la grabación y con quién la compartirás.
-:::
+{{< include ../includes/_grabacion.qmd >}}
 
 ### Comienza la formación
 
@@ -67,14 +91,6 @@ Lee las preguntas en voz alta y da algunos ejemplos más sobre qué pensar para 
 > ¿Qué no funcionó? ¿Qué necesitabas y tu mentor/a o aprendiz no pudo ayudarte o no te entendió?
 > 
 > Piensa en un problema sobre el que te gustaría recibir tutoría ahora mismo.
-
-::: {.callout-tip}
-
-## Actividades
-
-Aclara siempre al principio de la actividad de cuánto tiempo disponemos para realizarla.
-*"Utilizaremos 10 minutos para este ejercicio".*, *"Haremos una pausa de 10 minutos"*
-:::
 
 Dales uno o dos minutos para escribir en silencio. Luego puedes leer algunas de las respuestas en voz alta o añadir algunos comentarios en el documento en silencio. Anímales a leer las respuestas de sus compañeros/as y a hacer comentarios.
 
@@ -179,12 +195,6 @@ Para este ejercicio final, también puedes pedir a los participantes que escriba
 
 ## Después de la formación
 
-Después de la formación, envía un mensaje (correo electrónico, Slack) dando las gracias a los asistentes y volviendo a compartir los recursos esenciales:
+{{< include ../includes/_despues-del-taller.qmd >}}
 
-- Documento compartido (que tiene enlaces a las diapositivas, guía de tutoría, plantillas de reuniones, etc.).
-- Grabación de la reunión (en caso de que la hayas grabado).
-- La encuesta de opinión (para tener una segunda oportunidad de rellenarla).
-
-Revisa la encuesta de opinión e identifica uno o dos puntos a mejorar para la próxima iteración de formación.
-
-
+En esta formación, el documento compartido incluye también la guía de tutoría y las plantillas de reuniones.
