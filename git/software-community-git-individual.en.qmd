@@ -1,5 +1,6 @@
 ---
 title: "Getting the most of git (and RStudio)"
+diapositivas: git_initial
 author:
   - name: Paola Corrales
     orcid: 0000-0003-1923-9129
@@ -25,6 +26,8 @@ See https://github.com/ropensci-training/git-developing-software-together and ht
 -   Synchronize local and remote changes with push and pull.
 -   Identify the main components of a GitHub repository, such as the README, license and contributing guide.
 -   Contribute to someone else's project with a fork and a pull request.
+
+{{< include ../includes/_diapositivas.en.qmd >}}
 
 ## Why git?
 

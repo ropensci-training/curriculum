@@ -1,5 +1,6 @@
 ---
 title: "Git para trabajar individualmente"
+diapositivas: git_initial
 author:
   - name: Paola Corrales
     orcid: 0000-0003-1923-9129
@@ -39,6 +40,8 @@ Las instrucciones para preparar todo están en [Lo que necesitas hacer antes del
 
 -   Saber entrar en RStudio, crear y guardar archivos, y ejecutar código en la consola.
 -   No hace falta experiencia previa con Git ni con GitHub.
+
+{{< include ../includes/_diapositivas.qmd >}}
 
 ## ¿Por qué git?
 
