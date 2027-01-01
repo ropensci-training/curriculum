@@ -1,0 +1,7 @@
+::: {.callout-note}
+## En reestructuración
+
+Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de Campeones/as de rOpenSci.
+
+Este capítulo está siendo reestructurado y puede resultar confuso o incompleto.
+:::

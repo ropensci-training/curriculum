@@ -6,14 +6,12 @@ author:
     orcid: 0000-0002-4522-7466
 ---
 
+{{< include ../includes/_estado-revision.qmd >}}
+
 ::: {.callout-note}
-## Borrador
+## Fuente del contenido
 
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de Campeones/as de rOpenSci.
-
-Este capítulo es actualmente un borrador y puede no reflejar todavía la versión final del contenido.
-
-*Fuente del contenido:* ver <https://github.com/yabellini/desarrollo_paquetes> para el repo fuente de este capítulo (episodio 9).
+Ver <https://github.com/yabellini/desarrollo_paquetes> para el repo fuente de este capítulo (episodio 9).
 :::
 
 ## Agenda

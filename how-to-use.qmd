@@ -2,12 +2,14 @@
 title: "Cómo usar este libro"
 ---
 
-::: {.callout-note}
+{{< include includes/_estado-borrador.qmd >}}
 
-## Borrador
+## Estado de los capítulos
 
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de Campones/as de rOpenSci. 
+Al principio de cada capítulo hay una nota que indica su estado. Te ayuda a decidir si querés leerlo y en qué podés colaborar:
 
-Este capítulo es actualmente un borrador de ideas y no recomendamos su lectura.
-
-:::
+-   **En migración:** se está pasando desde los materiales del currículum al formato del libro y puede no reflejar todavía la versión final del contenido.
+-   **En reestructuración:** se está reorganizando y puede resultar confuso o incompleto.
+-   **En revisión:** debería ser legible, pero le falta un pulido final.
+-   **Completo:** está prácticamente terminado y solo necesita una última revisión.
+-   **Borrador:** es un borrador de ideas y no recomendamos su lectura.

@@ -5,14 +5,12 @@ author:
     orcid: 0000-0002-4522-7466
 ---
 
+{{< include ../includes/_estado-revision.en.qmd >}}
+
 ::: {.callout-note}
-## Being refined
+## Source of the content
 
-You are reading the **first edition in progress and in Spanish** of this book, based on the training curriculum of the rOpenSci Champions Program. 
-This chapter should be readable, but it is undergoing final polishing.
-
-*Source of the migrated content:* this chapter originates from the
- [ropensci-mentors](https://github.com/ropensci-training/ropensci-mentors) repository.
+This chapter originates from the [ropensci-mentors](https://github.com/ropensci-training/ropensci-mentors) repository.
 :::
 
 ## Learning objectives
