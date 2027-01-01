@@ -4,6 +4,8 @@ filters:
   - scripts/bibliografia.lua
 ---
 
+{{< include includes/_estado-revision.qmd >}}
+
 Este libro reúne y actualiza talleres que ya se dictaron.
 En esta página están las referencias y los enlaces a **las versiones anteriores de esos talleres** y a **los materiales que esos talleres citaban**.
 
@@ -28,7 +30,7 @@ En esta página están las referencias y los enlaces a **las versiones anteriore
 ::: {.bibliografia grupo="versiones" taller="git-comunidad"}
 :::
 
-### Historial de Git
+### Usar y mejorar tu historial de Git
 
 ::: {.bibliografia grupo="versiones" taller="git-historial"}
 :::
@@ -38,42 +40,42 @@ En esta página están las referencias y los enlaces a **las versiones anteriore
 ::: {.bibliografia grupo="versiones" taller="git-miercoles"}
 :::
 
-### Calidad de código
+### ¡Código hermoso, porque lo valemos!
 
 ::: {.bibliografia grupo="versiones" taller="calidad"}
 :::
 
-### Mecánica del desarrollo de paquetes
+### Desarrollo de paquetes: manos a la obra
 
 ::: {.bibliografia grupo="versiones" taller="mecanica"}
 :::
 
-### Desarrollo de paquetes avanzado
+### Desarrollo de paquetes: no es física cuántica
 
 ::: {.bibliografia grupo="versiones" taller="avanzado"}
 :::
 
-### Desarrollo de paquetes con IA
+### La IA en el ciclo de desarrollo de paquetes
 
 ::: {.bibliografia grupo="versiones" taller="ia"}
 :::
 
-### Revisión de software
+### Revisión de software por pares
 
 ::: {.bibliografia grupo="versiones" taller="revision"}
 :::
 
-### Contribuir a proyectos y comunidades abiertas
+### Cómo contribuir a proyectos y comunidades abiertas
 
 ::: {.bibliografia grupo="versiones" taller="contribuir"}
 :::
 
-### Charla memorable
+### Creando y dando una charla inolvidable
 
 ::: {.bibliografia grupo="versiones" taller="charla"}
 :::
 
-### Evento maravilloso
+### Cómo organizar un evento maravilloso
 
 ::: {.bibliografia grupo="versiones" taller="evento"}
 :::

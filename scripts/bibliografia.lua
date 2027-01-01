@@ -12,16 +12,16 @@
 local nombres = {
   ["mentoria"] = "Mentoría",
   ["git-comunidad"] = "Git individual y en equipo",
-  ["git-historial"] = "Historial de Git",
+  ["git-historial"] = "Usar y mejorar tu historial de Git",
   ["git-miercoles"] = "¡Miércoles, Git!",
-  ["calidad"] = "Calidad de código",
-  ["mecanica"] = "Mecánica del desarrollo de paquetes",
-  ["avanzado"] = "Desarrollo de paquetes avanzado",
-  ["ia"] = "Desarrollo de paquetes con IA",
-  ["revision"] = "Revisión de software",
-  ["contribuir"] = "Contribuir a proyectos abiertos",
-  ["charla"] = "Charla memorable",
-  ["evento"] = "Evento maravilloso",
+  ["calidad"] = "¡Código hermoso, porque lo valemos!",
+  ["mecanica"] = "Desarrollo de paquetes: manos a la obra",
+  ["avanzado"] = "Desarrollo de paquetes: no es física cuántica",
+  ["ia"] = "La IA en el ciclo de desarrollo de paquetes",
+  ["revision"] = "Revisión de software por pares",
+  ["contribuir"] = "Cómo contribuir a proyectos y comunidades abiertas",
+  ["charla"] = "Creando y dando una charla inolvidable",
+  ["evento"] = "Cómo organizar un evento maravilloso",
   ["issue84"] = "propuesto en el issue #84",
 }
 
@@ -68,7 +68,7 @@ function Div(div)
         notas[id] = pandoc.Inlines(ref.note)
         ref.note = nil
       end
-      citas[id] = table.concat(quienes, ", ")
+      citas[id] = table.concat(quienes, "; ")
     end
   end
   assert(#elegidas > 0, "No hay referencias para " .. tostring(grupo) .. " / " .. tostring(taller))
