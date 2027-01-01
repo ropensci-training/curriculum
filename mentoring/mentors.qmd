@@ -63,16 +63,16 @@ Durante esta formación y orientación, Fausti adquirirá habilidades concretas 
 
 Estos materiales de capacitación utilizan:
 
-- un juego de [diapositivas](),
-- un [documento compartido]() con los ejercicios para resolver durante la clase, para tomar notas compartidas y también para compartir recursos.
-- una [encuesta de opinión]()
+- un juego de [diapositivas](https://github.com/ropensci-training/curriculum/blob/main/mentoring/slides/mentors-slides.qmd),
+- un [documento compartido](https://github.com/ropensci-training/curriculum/blob/main/mentoring/templates/template_%20shared_notes_mentors_training.es.md) con los ejercicios para resolver durante la clase, para tomar notas compartidas y también para compartir recursos.
+- una [encuesta de opinión](https://github.com/ropensci-training/curriculum/blob/main/mentoring/templates/template_feedback_survey.es.md)
 
 También proporcionamos a los mentores y mentoras herramientas para desempeñar sus funciones:
 
 - [Directrices para mentores/as del Programa rOpenSci Champions](https://ropensci-org.github.io/champions-mentor-guidelines/)
-- [Plantillas de reuniones]()
-- [Formulario de informe de reunión]()
-- [Cronograma Mensual de Mentoría]()
+- [Plantillas de reuniones](https://github.com/ropensci-training/curriculum/blob/main/mentoring/templates/templates_mentor-mentee_meetings.es.md)
+- [Formulario de informe de reunión](https://github.com/ropensci-training/curriculum/blob/main/mentoring/templates/template_mentor-mentee_meeting_report.es.md)
+- [Cronograma Mensual de Mentoría](https://github.com/ropensci-training/curriculum/blob/main/mentoring/templates/template_mentors_charter.es.md)
 
 
 ## Fuentes

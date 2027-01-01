@@ -72,7 +72,7 @@ Si trabajas en equipo, puedes aprovechar todo lo anterior y, además, usar el co
 
 ## Pero, ¿qué entendemos por control de versiones?
 
-Imaginemos que ya tenemos un repositorio en funcionamiento ([más adelante](/reproducibility-with-r/materials/day2/01-git/#creating-a-new-repository) vemos cómo crear uno).
+Imaginemos que ya tenemos un repositorio en funcionamiento ([más adelante](#crear-un-nuevo-repositorio) vemos cómo crear uno).
 Cuando creas un archivo nuevo dentro del repositorio (o *repo*), ese archivo está **sin seguimiento** o **sin versionar**.
 Esto significa que Git ignora el archivo y cualquier cambio hasta que lo *agregues* al repo con *add* y empieces a registrar sus cambios.
 En ese momento el archivo queda en el **área de preparación** (*staging*) y listo para entrar al repositorio.
@@ -124,7 +124,7 @@ Los comandos de Git para trabajar con un repositorio remoto son:
 ## Preséntate a Git
 
 Antes de crear tu primer repositorio, tienes que asegurarte de que Git te conoce.
-Si seguiste las [instrucciones previas al taller](preparation.html), ya tienes Git instalado en tu computadora y una cuenta de GitHub.
+Si seguiste las [instrucciones previas al taller](software-community-preparation.qmd), ya tienes Git instalado en tu computadora y una cuenta de GitHub.
 
 Para presentarte a Git, es decir, para decirle tu nombre y tu correo, puedes usar la línea de comandos.
 
@@ -292,7 +292,7 @@ Cuando colaboras en un proyecto, puedes estar en una de estas dos situaciones:
 - No tienes permiso de escritura en el repositorio.
 
 La primera situación es la más habitual cuando trabajas con un equipo en un proyecto a largo plazo.
-Puedes clonar el repositorio siguiendo [estas mismas instrucciones](/reproducibility-with-r/materials/day2/01-git/#creating-a-new-repository) y usar el mismo flujo de trabajo que antes.
+Puedes clonar el repositorio siguiendo [estas mismas instrucciones](#crear-un-nuevo-repositorio) y usar el mismo flujo de trabajo que antes.
 Cuando intentes hacer push de tus cambios al repositorio remoto, GitHub comprueba si tienes permiso para modificar el repositorio.
 La única diferencia con trabajar en solitario es que hay que comunicarse bien para que dos personas no trabajen en lo mismo.
 Esto pasa uses Git o no.
@@ -315,7 +315,7 @@ Como ejemplo, vamos a colaborar con la galería de Flametree, abierta hace poco,
 
 Para este ejemplo seguimos trabajando desde la terminal, en lugar de usar la interfaz web de GitHub.
 Para eso necesitamos GitHub CLI, una interfaz de línea de comandos para GitHub.
-Las instrucciones para instalarlo están en [cómo descargar GitHub CLI, en la sección de preparación](preparation.html).
+Las instrucciones para instalarlo están en [cómo descargar GitHub CLI, en la sección de preparación](software-community-preparation.qmd).
 
 ::: {.alert .alert-dismissible .alert-light}
 ### Haz un fork del repositorio

@@ -300,7 +300,7 @@ Ahora tenés una copia del repositorio en tu cuenta de GitHub.
 
 3.  Copia la url del repositorio y clónalo en tu computadora siguiendo
     las instrucciones [para crear un nuevo repositorio que vimos en la
-    sección de git trabajando de manera individual.](01_git-solo.qmd)
+    sección de git trabajando de manera individual.](software-community-git-individual.qmd#nuevo-repositorio)
 
 ![Captura de pantalla de un repositorio fork*eado* mostrando dónde
 copiar la url para clonar el repositorio.](images/clone.png)

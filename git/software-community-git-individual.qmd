@@ -40,10 +40,6 @@ Las instrucciones para preparar todo están en [Lo que necesitas hacer antes del
 -   Saber entrar en RStudio, crear y guardar archivos, y ejecutar código en la consola.
 -   No hace falta experiencia previa con Git ni con GitHub.
 
-## Mis slides
-
-
-
 ## ¿Por qué git?
 
 ¿Tenés algo así en tu computadora?
@@ -74,7 +70,7 @@ Si trabajas en equipo, podés aprovechar todo lo anterior y utilizar también el
 
 ## Pero, ¿qué entendemos por control de versiones?
 
-Imaginemos que tenemos un repositorio funcionando ([más adelante](04-git-1/#crear-un-nuevo-repositorio) veremos cómo crear uno).
+Imaginemos que tenemos un repositorio funcionando ([más adelante](#nuevo-repositorio) veremos cómo crear uno).
 Cuando creas un nuevo archivo como parte del repositorio (o *repo*), ese archivo inicialmente no es **trackeado/rastreado** o **no está versionado**.
 Esto significa que git ignorará el archivo y cualquier cambio que hayas hecho hasta que lo *agregues* al repositorio (*add* en inglés) y empieces a registrar los cambios que hagas en el contenido.
 En ese momento el archivo está en el area **staging** (que podemos imagina como una sala de espera de git) y está listo para entrar en el repositorio.
@@ -118,7 +114,7 @@ Por ejemplo, puedes modificar archivos y hacer *commits* con esos cambios utiliz
 ## Configuración inicial
 
 Antes de crear tu primer repositorio es importante revisar que git esté configurado correctamente en tu computadora y que tengas permisos para modificar cosas en GitHub.
-Si seguiste las instrucciones [instrucciones previas al curso](preparacion.html) deberías tener todo listo, pero podemos revisar el estado de situación con `usethis::git_sitrep()` para comprobarlo.
+Si seguiste las [instrucciones previas al curso](software-community-preparation.qmd) deberías tener todo listo, pero podemos revisar el estado de situación con `usethis::git_sitrep()` para comprobarlo.
 
 ``` r
 > usethis::git_sitrep()
@@ -143,7 +139,7 @@ Si seguiste las instrucciones [instrucciones previas al curso](preparacion.html)
 
 Revisá que la información sea correcta y que `Personal access token for "https://github.com":` sea igual a `<discovered>`.
 Eso te garantizará que puedas trabajar con git y GitHub.
-Si vez alguna diferencia, es útil revisar las instrucciones de instalación en "[Lo que necesitas hacer antes del curso](preparacion.html)".
+Si ves alguna diferencia, es útil revisar las instrucciones de instalación en "[Lo que necesitas hacer antes del curso](software-community-preparation.qmd)".
 
 ## Nuevo repositorio
 
