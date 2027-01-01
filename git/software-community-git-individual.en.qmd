@@ -1,15 +1,20 @@
 ---
 title: "Getting the most of git (and RStudio)"
+author:
+  - name: Paola Corrales
+    orcid: 0000-0003-1923-9129
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
+  - name: Elio Campitelli
+    orcid: 0000-0002-7742-9230
 ---
 
+{{< include ../includes/_estado-migracion.en.qmd >}}
+
 ::: {.callout-note}
-## Migration
+## Content pending migration
 
-You are reading the **first work-in-progress edition in Spanish** of this book, based on the training curriculum developed for the rOpenSci program.
-
-This chapter is currently being migrated from the curriculum materials into the book format and may not yet reflect the final version of the content.
-
-*Content pending migration:* see https://github.com/ropensci-training/git-developing-software-together and https://github.com/ropensci-training/git-desarrollo-software for the source repositories for this chapter.
+See https://github.com/ropensci-training/git-developing-software-together and https://github.com/ropensci-training/git-desarrollo-software for the source repositories for this chapter.
 :::
 
 ## Learning objectives

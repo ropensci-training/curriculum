@@ -1,0 +1,7 @@
+::: {.callout-note}
+## Completo
+
+Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de Campeones/as de rOpenSci.
+
+Este capítulo está prácticamente terminado y solo necesita una última revisión.
+:::

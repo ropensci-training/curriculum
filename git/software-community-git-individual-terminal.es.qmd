@@ -1,15 +1,20 @@
 ---
 title: "Cómo sacar el máximo partido a Git"
+author:
+  - name: Paola Corrales
+    orcid: 0000-0003-1923-9129
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
+  - name: Elio Campitelli
+    orcid: 0000-0002-7742-9230
 ---
 
+{{< include ../includes/_estado-revision.qmd >}}
+
 ::: {.callout-note}
-## Migración
+## Fuente del contenido
 
-Estás leyendo la **primera edición en español, aún en proceso de elaboración**, de este libro, basada en el plan de formación desarrollado para el programa rOpenSci.
-
-Este capítulo se está trasladando ahora mismo de los materiales del plan de formación al formato de libro y puede que aún no refleje la versión definitiva del contenido.
-
-*Contenido pendiente de migración:* consulta [https://github.com/ropensci-training/git-developing-software-together](https://github.com/ropensci-training/git-developing-software-together) y [https://github.com/ropensci-training/git-desarrollo-software](https://github.com/ropensci-training/git-desarrollo-software) para ver los repositorios de código fuente de este capítulo.
+Consulta [https://github.com/ropensci-training/git-developing-software-together](https://github.com/ropensci-training/git-developing-software-together) y [https://github.com/ropensci-training/git-desarrollo-software](https://github.com/ropensci-training/git-desarrollo-software) para ver los repositorios de código fuente de este capítulo.
 :::
 
 ## Objetivos de aprendizaje

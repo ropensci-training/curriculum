@@ -1,15 +1,18 @@
 ---
-title: "Calidad Codigo"
+title: "¡Código hermoso, porque lo valemos!"
+author:
+  - name: Maëlle Salmon
+    orcid: 0000-0002-2815-0399
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
+{{< include ../includes/_estado-migracion.qmd >}}
+
 ::: {.callout-note}
-## Migración
+## Fuente del contenido
 
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de Campones/as de rOpenSci.
-
-Este capítulo está siendo migrado desde los materiales del currículum al formato del libro y puede no reflejar todavía la versión final del contenido.
-
-*Fuente del contenido:* ver https://github.com/ropensci-training/calidad-codigo-2026 para el repo fuente de este capítulo.
+Ver https://github.com/ropensci-training/calidad-codigo-2026 para el repo fuente de este capítulo.
 :::
 
 ## Objetivos de aprendizaje

@@ -1,5 +1,6 @@
 ---
-title: "¡Desarrollá paquetes!"
+title: "Desarrollo de paquetes: manos a la obra (3)"
+subtitle: "Documentación y sitio web"
 lang: es
 format:
   revealjs:

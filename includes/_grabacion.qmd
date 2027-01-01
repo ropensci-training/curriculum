@@ -1,0 +1,5 @@
+::: {.callout-tip}
+## Grabación
+
+Si vas a grabar la sesión, pide permiso antes de empezar. Deja claro cómo utilizarás la grabación y con quién la compartirás. Explica cómo quitar el nombre de la imagen y que pueden apagar la cámara.
+:::

@@ -1,15 +1,20 @@
 ---
 title: "Lo que necesitas hacer antes del taller"
+author:
+  - name: Paola Corrales
+    orcid: 0000-0003-1923-9129
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
+  - name: Elio Campitelli
+    orcid: 0000-0002-7742-9230
 ---
 
+{{< include ../includes/_estado-completo.qmd >}}
+
 ::: {.callout-note}
-## Migración
+## Fuente del contenido
 
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de rOpenSci. 
-
-Este capítulo está siendo migrado desde los materiales del currículum al formato del libro y puede no reflejar todavía la versión final del contenido.
-
-*Contenido pendiente de migración:* ver https://github.com/ropensci-training/git-developing-software-together y https://github.com/ropensci-training/git-desarrollo-software para el repo fuente de este capítulo.
+Ver https://github.com/ropensci-training/git-developing-software-together y https://github.com/ropensci-training/git-desarrollo-software para el repo fuente de este capítulo.
 :::
 
 Por favor sigue estas instrucciones para asegurarte que tienes todo lo necesario para el curso.

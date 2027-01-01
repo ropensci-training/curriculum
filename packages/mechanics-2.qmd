@@ -1,15 +1,19 @@
 ---
-title: "Desarrolla paquetes!"
+title: "Desarrollo de paquetes: manos a la obra (2)"
+subtitle: "Tests y chequeos automáticos"
+author:
+  - name: Maëlle Salmon
+    orcid: 0000-0002-2815-0399
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
+{{< include ../includes/_estado-reestructuracion.qmd >}}
+
 ::: {.callout-note}
-## Migración
+## Fuente del contenido
 
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de Campones/as de rOpenSci.
-
-Este capítulo está siendo migrado desde los materiales del currículum al formato del libro y puede no reflejar todavía la versión final del contenido.
-
-*Fuente del contenido:* ver https://github.com/ropensci-training/2026-pkg-dev-mechanics para el repo fuente de este capítulo. Hay mas repos pero esta es la version mas actualizada.
+Ver https://github.com/ropensci-training/2026-pkg-dev-mechanics para el repo fuente de este capítulo. Hay mas repos pero esta es la version mas actualizada.
 :::
 
 ## Objetivos de aprendizaje
@@ -54,7 +58,7 @@ Abre la IDE que querés usar hoy.
 
 - [`devtools::check()`](https://devtools.r-lib.org/reference/check.html) o [Ctrl + Shift + E](https://positron.posit.co/guide-r.html#keyboard-shortcuts).
 
-:eyes: [sitio de testthat](https://testthat.r-lib.org/)
+👀 [sitio de testthat](https://testthat.r-lib.org/)
 
 ------------------------------------------------------------------------
 
@@ -66,11 +70,11 @@ Abre la IDE que querés usar hoy.
 
 - Busca una función de ayuda en un archivo `tests/testthat/helper-bla.R` y mira lo que hace. <https://github.com/search?q=user%3Atidyverse+path%3Atests%2Ftestthat+path%3A**%2Fhelper.*&type=code&ref=advsearch>
 
-:eyes: [sitio de withr](https://withr.r-lib.org/)
+👀 [sitio de withr](https://withr.r-lib.org/)
 
-:eyes: [Código y archivos de ayuda para tus *tests* testthat](https://blog.r-hub.io/2020/11/18/testthat-utility-belt/)
+👀 [Código y archivos de ayuda para tus *tests* testthat](https://blog.r-hub.io/2020/11/18/testthat-utility-belt/)
 
-:toolbox: ¡repite los pasos!
+🧰 ¡repite los pasos!
 
 ------------------------------------------------------------------------
 
@@ -78,9 +82,9 @@ Abre la IDE que querés usar hoy.
 
 - `usethis::use_github_action("check-standard")`. `R CMD check` en la nube, diferentes sistemas operativos.
 
-:eyes: [utilizá esta función para configurar las Acciones de GitHub](https://usethis.r-lib.org/reference/github_actions.html)
+👀 [utilizá esta función para configurar las Acciones de GitHub](https://usethis.r-lib.org/reference/github_actions.html)
 
-:toolbox: ¡Repite los pasos!
+🧰 ¡Repite los pasos!
 
 ------------------------------------------------------------------------
 

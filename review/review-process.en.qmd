@@ -1,15 +1,17 @@
 ---
 title: "rOpenSci Software Peer Review Workshop"
+author:
+  - name: Mauro Lepore
+  - name: Noam Ross
+    orcid: 0000-0002-2136-0000
 ---
 
+{{< include ../includes/_estado-migracion.en.qmd >}}
+
 ::: {.callout-note}
-## Being refined
+## Source of the content
 
-You are reading the **first edition in progress and in English** of this book, based on the training curriculum of the rOpenSci Champions Program. 
-This chapter should be readable, but it is undergoing final polishing.
-
-*Source of the migrated content:* this chapter originates from the
- [software-review](https://github.com/ropensci-training/software-review) repository.
+This chapter originates from the [software-review](https://github.com/ropensci-training/software-review) repository.
 :::
 
 ## Learning objectives

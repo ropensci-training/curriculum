@@ -1,0 +1,3 @@
+Envía una invitación al calendario con el enlace a la reunión y un enlace al documento compartido.
+
+En el documento compartido, agrega el enlace a la reunión, las diapositivas, la encuesta de opinión y una sección para cada ejercicio.

@@ -1,13 +1,64 @@
 ---
-title: "Historia de Git"
+title: "Usar y mejorar tu historial de Git"
+subtitle: "Notas para docentes"
+author:
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
+{{< include ../includes/_estado-borrador.qmd >}}
+
 ::: {.callout-note}
-## Migración
+## Fuente del contenido
 
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de rOpenSci. 
-
-Este capítulo está siendo migrado desde los materiales del currículum al formato del libro y puede no reflejar todavía la versión final del contenido.
-
-*Contenido pendiente de migración:* ver https://github.com/ropensci-training/git-historia para el repo fuente de este capítulo.
+Ver https://github.com/ropensci-training/git-historia para el repo fuente de este capítulo.
 :::
+
+## Agenda
+
+{{< include ../includes/_agenda-tentativa.qmd >}}
+
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 5 | Bienvenida. Código de conducta y documento compartido |
+| 5 | ¿Qué es Git y por qué usarlo? |
+| 5 | `git blame`: el origen de una línea de código |
+| 5 | `git revert`: deshacer un cambio anterior |
+| 5 | **Ejercicio:** `git revert`, en la sala principal |
+| 5 | `git bisect`: encontrar el *commit* que introdujo un problema |
+| 15 | **Ejercicio:** `git bisect` |
+| 10 | Cómo obtener un buen historial. «La repetida enmienda» con `git commit --amend` |
+| 5 | Descanso |
+| 5 | «Squash and merge» y «Empezar de cero» |
+| 10 | **Ejercicio:** `git add --patch` |
+| 15 | **Ejercicio:** «Empezar de cero» |
+| 5 | «Mezcla y combina tus commits» |
+| 15 | **Ejercicio:** `git rebase -i` |
+| 10 | Cómo crear mejores *commits*. Preguntas, cierre y encuesta |
+:::
+
+Los tiempos de los ejercicios incluyen la puesta en común.
+
+{{< include ../includes/_actividades.qmd >}}
+
+## Previo a la formación
+
+{{< include ../includes/_preparacion.qmd >}}
+
+{{< include ../includes/_recordatorios.qmd >}}
+
+## Formación
+
+### Hora de conectarse
+
+{{< include ../includes/_hora-de-conectarse.qmd >}}
+
+{{< include ../includes/_documento-compartido.qmd >}}
+
+{{< include ../includes/_grabacion.qmd >}}
+
+## Después de la formación
+
+{{< include ../includes/_despues-del-taller.qmd >}}

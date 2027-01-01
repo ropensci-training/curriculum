@@ -2,13 +2,7 @@
 title: "Prefacio"
 ---
 
-::: {.callout-note}
-## En revisión
-
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de Campones/as de rOpenSci. 
-Este capítulo debería ser legible, pero está siendo objeto de un pulido final.
-
-:::
+{{< include includes/_estado-revision.qmd >}}
 
 Este libro reúne el curriculum completo del **Programa de Campeones y Campeonas de rOpenSci**, una iniciativa diseñada para apoyar a personas que contribuyen a la comunidad de R en el desarrollo de paquetes, la revisión de software y la participación en proyectos de código abierto.
 
@@ -56,6 +50,26 @@ A menos que se indique lo contrario, el contenido está disponible bajo licencia
 Si reutilizás o adaptás estos materiales, te pedimos que cites este libro y que hagas referencia a rOpenSci como fuente.
 
 TODO: agregar cita con DOI.
+
+### Autoría de los capítulos
+
+Las personas autoras del libro son todas las que crearon los talleres que lo componen.
+Cada capítulo indica, debajo del título, quiénes lo escribieron:
+
+| Capítulo | Autoría | Notas para docentes |
+|---|---|---|
+| Mentoría | Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Git: preparación, trabajo individual y en equipo | Paola Corrales, Yanina Bellini Saibene, Elio Campitelli | Yanina Bellini Saibene |
+| Usar y mejorar tu historial de Git | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
+| ¡Miércoles, Git! | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene, Maëlle Salmon |
+| ¡Código hermoso, porque lo valemos! | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Desarrollo de paquetes: manos a la obra | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Desarrollo de paquetes: no es física cuántica | Maëlle Salmon, Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Desarrollo de paquetes con IA | Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Revisión de software por pares | Mauro Lepore, Noam Ross | Yanina Bellini Saibene |
+| Cómo contribuir a proyectos y comunidades abiertas | Yanina Bellini Saibene | Yanina Bellini Saibene |
+| Charla inolvidable y sus herramientas | Alejandra Bellini, Yanina Bellini Saibene | Alejandra Bellini, Yanina Bellini Saibene |
+| Evento maravilloso | Yanina Bellini Saibene | Yanina Bellini Saibene |
 
 ## Agradecimientos
 

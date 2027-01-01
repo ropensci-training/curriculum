@@ -1,16 +1,61 @@
 ---
 title: "Mentoring"
+author:
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
+{{< include ../includes/_estado-revision.en.qmd >}}
+
 ::: {.callout-note}
-## Being refined
+## Source of the content
 
-You are reading the **first edition in progress and in Spanish** of this book, based on the training curriculum of the rOpenSci Champions Program. 
-This chapter should be readable, but it is undergoing final polishing.
-
-*Source of the migrated content:* this chapter originates from the
- [ropensci-mentors](https://github.com/ropensci-training/ropensci-mentors) repository.
+This chapter originates from the [ropensci-mentors](https://github.com/ropensci-training/ropensci-mentors) repository.
 :::
+
+## Schedule
+
+We run the training several times to allow mentors to attend on the best day and time for them, according to their timezone.
+
+### 90-minute version
+
+::: {.agenda}
+| Minutes | Topic |
+|---:|:---|
+| -10 | Time to connect. Check audio and video |
+| 5 | Sharing rules of participation. Code of Conduct. Sharing materials |
+| 10 | **Exercise:** mentorship reflection. Think of an experience you've had as a mentor or being mentored |
+| 10 | Mentors roles. Mentorship skills |
+| 15 | Mentor tools. GROW model |
+| 15 | **Exercise:** work in group with the GROW model |
+| 15 | Mentor tools. Program logistics and infrastructure |
+| 10 | **Exercise:** are you ready to mentor? Questions and comments |
+| 5 | **Exercise:** practice feedback |
+| 5 | Closing |
+:::
+
+### 120-minute version
+
+::: {.agenda}
+| Minutes | Topic |
+|---:|:---|
+| -10 | Time to connect. Check audio and video |
+| 5 | Sharing rules of participation. Code of Conduct. Sharing materials |
+| 10 | **Exercise:** mentorship reflection. Think of an experience you've had as a mentor or being mentored |
+| 10 | Mentors roles. Mentorship skills |
+| 15 | Mentor tools. GROW model |
+| 15 | **Exercise:** work in group with the GROW model |
+| 10 | Break away from the screen |
+| 15 | **Exercise:** practice the GROW model mentoring your classmate (using exercise 1 results) |
+| 15 | Mentor tools. Program logistics and infrastructure |
+| 10 | **Exercise:** are you ready to mentor? Questions and comments |
+| 10 | **Exercise:** practice feedback |
+| 5 | Closing |
+:::
+
+Exercise times include sharing the results with the group.
+
+{{< include ../includes/_actividades.en.qmd >}}
 
 ## Pre-training
 
@@ -58,12 +103,6 @@ Read the questions aloud and give some more examples on what to think to answer:
 > What didn’t work? What you needed, and your mentor/mentee couldn't help you?  or didn't understand you?
 >
 > Think of a problem you’d like mentoring on right now.
-
-::: {.callout-tip}
-## Time for activities
-Always clarify at the beggining of the activity how much time we have for doing it. 
-_"We will use 10 minutes for this exercise”_, _"We will take a 10 minutes break"_
-:::
 
 Give them one-two minutes to write in silence. Then you can read some of the answers aloud or add some comments on the doc in silence. Encourage them to read their classmate's answers and do comments. 
 

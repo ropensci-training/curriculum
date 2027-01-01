@@ -1,14 +1,16 @@
 ---
 title: "Funciones y habilidades de mentoría"
+author:
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
+{{< include ../includes/_estado-completo.qmd >}}
+
 ::: {.callout-note}
-## En revisión
+## Fuente del contenido
 
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de Campones/as de rOpenSci. 
-Este capítulo debería ser legible, pero está siendo objeto de un pulido final.
-
-**Fuente del contenido migrado:** este capítulo proviene del repositorio [ropensci-mentors](https://github.com/ropensci-training/ropensci-mentors). 
+Este capítulo proviene del repositorio [ropensci-mentors](https://github.com/ropensci-training/ropensci-mentors).
 :::
 
 ## Descripción de funciones
@@ -34,7 +36,7 @@ Casi todas las personas hemos estado alguna vez de uno u otro lado de una relaci
 
 ::: {.callout-note}
 
-## Ejercicio 1. Reflexión sobre la mentoría (10 minutos)
+## Ejercicio 1. Reflexión sobre la mentoría
 
 Piensa en una experiencia que hayas tenido como mentor/a o cuando recibiste mentorías. Contesta estas preguntas por escrito:
 
@@ -76,7 +78,7 @@ Fíjate en que casi todas las respuestas, positivas y negativas, hablan de las m
 ## Escucha activa
 
 ::: {.callout-tip }
-### Ejercicio 2. ¿Cómo sabes que alguien te escucha? (5 minutos)
+### Ejercicio 2. ¿Cómo sabes que alguien te escucha?
 
 Antes de leer esta sección, responde:
 
@@ -115,7 +117,7 @@ Lo que si es intercultural, es lo que hacemos con lo que escuchamos: reformular 
 ## Preguntas efectivas
 
 ::: {.callout-tip}
-### Ejercicio 3. ¿Para qué preguntamos? (5 minutos)
+### Ejercicio 3. ¿Para qué preguntamos?
 
 Responde antes de seguir leyendo:
 
@@ -157,7 +159,7 @@ Ver el modelo [*GROW (CRECE en Inglés)*](#grow-model) para ver más ejemplos de
 Todas las personas tenemos la experiencia de haber recibido *feedback* bueno y malo sobre lo que hacemos. Empecemos reflexionando sobre esas experiencias.
 
 ::: {.callout-tip}
-### Ejercicio 4. *Feedback* solo positivo, *feedback* solo negativo (10 minutos)
+### Ejercicio 4. *Feedback* solo positivo, *feedback* solo negativo
 
 Responde primero la pregunta 1 y recién después pasa a la 2.
 
@@ -334,7 +336,7 @@ En la etapa de meta conviene ayudar a formular objetivos **SMART** (inteligentes
 Pensar en un plan de desarrollo a largo plazo con objetivos descriptos que van más allá del programa es un producto valioso del proceso.  Tener un plan de este tipo ayuda a que el proyecto sea mas amigable a nuevas contribuciones y que sea claro con sus usuarios sobre que esperar en el futuro.
 
 ::: {.callout-tip icon="false"}
-## Ejercicio 5. Identificar el modelo GROW en una conversación (15 minutos, en grupos de 3 o 4 personas)
+## Ejercicio 5. Identificar el modelo GROW en una conversación (en grupos de 3 o 4 personas)
 
 Miren un video corto (de unos dos minutos) en el que una persona usa el modelo GROW para acompañar a otra. En el taller usamos un video de ejemplo enlazado en el documento compartido; cualquier demostración breve de una conversación GROW sirve.
 
@@ -348,7 +350,7 @@ Al terminar, cada grupo comparte sus respuestas con el resto.
 Un comentario frecuente después de ver el video es que **resulta extraño que quien acompaña solo haga preguntas, y aun así funcione**: al final, la sesión es buena. Por supuesto, a veces solo preguntar no alcanza. La idea no es renunciar a aconsejar, sino guiar con preguntas para que la persona encuentre sus respuestas, y aconsejar cuando haga falta.
 
 ::: {.callout-tip icon="false"}
-## Ejercicio 6. Practicar el modelo GROW en parejas (15 minutos)
+## Ejercicio 6. Practicar el modelo GROW en parejas
 
 
 1. Formen grupos de dos Una persona será **mentora** y la otra **mentoreada**.

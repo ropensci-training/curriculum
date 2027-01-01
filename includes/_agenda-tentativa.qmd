@@ -1,0 +1,5 @@
+::: {.callout-note}
+## Agenda tentativa
+
+Esta agenda es una propuesta armada a partir de los contenidos y las diapositivas. Ajústala según cómo resulte el taller.
+:::

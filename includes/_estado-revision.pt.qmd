@@ -1,0 +1,7 @@
+::: {.callout-note}
+## Em revisão
+
+Você está lendo a **primeira edição em andamento e em português** deste livro, baseada no currículo de formação do programa de Campeões/ãs da rOpenSci.
+
+Este capítulo deve ser legível, mas está passando por um refinamento final.
+:::

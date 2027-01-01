@@ -1,0 +1,7 @@
+::: {.callout-tip}
+## Recordatorios
+
+Haz un recordatorio el día anterior y otro una hora antes.
+
+Utiliza los diferentes canales que tengas, por ejemplo Slack y correo electrónico. Intenta que no dependan de la zona horaria: *"Nos vemos en 50 minutos, aquí (enlace)"*.
+:::

@@ -1,13 +1,79 @@
 ---
 title: "Git para desarrollar software en equipo"
+author:
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
+{{< include ../includes/_estado-borrador.qmd >}}
+
 ::: {.callout-note}
-## Migración
+## Fuente del contenido
 
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de rOpenSci. 
-
-Este capítulo está siendo migrado desde los materiales del currículum al formato del libro y puede no reflejar todavía la versión final del contenido.
-
-*Contenido pendiente de migración:* ver https://github.com/ropensci-training/git-developing-software-together y https://github.com/ropensci-training/git-desarrollo-software para el repo fuente de este capítulo.
+Ver https://github.com/ropensci-training/git-developing-software-together y https://github.com/ropensci-training/git-desarrollo-software para el repo fuente de este capítulo.
 :::
+
+## Agenda
+
+{{< include ../includes/_agenda-tentativa.qmd >}}
+
+El taller se da en dos encuentros.
+
+### Encuentro 1: Git para trabajar individualmente
+
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 5 | Bienvenida. Código de conducta y documento compartido |
+| 10 | ¿Por qué Git? Control de versiones y repositorio remoto |
+| 10 | El ciclo del control de versiones y nuestro flujo de trabajo |
+| 10 | Chequear que todo está listo |
+| 20 | **Ejercicio:** crear un repositorio y conectarlo con un proyecto de RStudio |
+| 10 | Descanso lejos de la pantalla |
+| 20 | **Ejercicio:** trabajar en el repositorio local |
+| 15 | **Ejercicio:** hacer cambios remotos |
+| 15 | **Ejercicio:** sincronizar el repositorio remoto con el local |
+| 5 | Cierre y encuesta |
+:::
+
+### Encuentro 2: Git para trabajar en equipo
+
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 5 | Bienvenida y repaso del encuentro anterior |
+| 10 | Colaborar con otras personas |
+| 20 | Conflictos de *merge*: cómo identificarlos y resolverlos |
+| 15 | Estrategias para trabajar en equipo |
+| 10 | Escenario 1: usamos *branches* |
+| 10 | Descanso lejos de la pantalla |
+| 10 | Escenario 2: usamos *forks* y *branches* |
+| 30 | **Ejercicio:** ¡plantemos árboles! Contribuir con un *fork* y un *pull request* |
+| 10 | Preguntas, cierre y encuesta |
+:::
+
+Los tiempos de los ejercicios incluyen la puesta en común.
+
+{{< include ../includes/_actividades.qmd >}}
+
+## Previo a la formación
+
+{{< include ../includes/_preparacion.qmd >}}
+
+{{< include ../includes/_recordatorios.qmd >}}
+
+## Formación
+
+### Hora de conectarse
+
+{{< include ../includes/_hora-de-conectarse.qmd >}}
+
+{{< include ../includes/_documento-compartido.qmd >}}
+
+{{< include ../includes/_grabacion.qmd >}}
+
+## Después de la formación
+
+{{< include ../includes/_despues-del-taller.qmd >}}

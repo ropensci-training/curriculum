@@ -1,13 +1,59 @@
 ---
-title: "Notas para docentes"
+title: "Desarrollo de paquetes: manos a la obra (3)"
+subtitle: "Notas para docentes"
+author:
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
+{{< include ../includes/_estado-borrador.qmd >}}
+
 ::: {.callout-note}
-## Migración
+## Fuente del contenido
 
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de Campones/as de rOpenSci.
-
-Este capítulo está siendo migrado desde los materiales del currículum al formato del libro y puede no reflejar todavía la versión final del contenido.
-
-*Fuente del contenido:* ver https://github.com/ropensci-training/2026-pkg-dev-mechanics para el repo fuente de este capítulo. Hay mas repos pero esta es la version mas actualizada.
+Ver https://github.com/ropensci-training/2026-pkg-dev-mechanics para el repo fuente de este capítulo. Hay mas repos pero esta es la version mas actualizada.
 :::
+
+## Agenda
+
+{{< include ../includes/_agenda-tentativa.qmd >}}
+
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 5 | Bienvenida. Preguntas desde el último encuentro |
+| 15 | Demostración: el README |
+| 10 | Demostración: las viñetas |
+| 10 | Demostración: el sitio web con pkgdown |
+| 20 | **Ejercicio:** repetir los pasos |
+| 10 | Descanso lejos de la pantalla |
+| 15 | Demostración: construir el sitio web automáticamente |
+| 20 | **Ejercicio:** repetir los pasos |
+| 10 | Preguntas |
+| 5 | Cierre y encuesta |
+:::
+
+Los tiempos de los ejercicios incluyen la puesta en común.
+
+{{< include ../includes/_actividades.qmd >}}
+
+## Previo a la formación
+
+{{< include ../includes/_preparacion.qmd >}}
+
+{{< include ../includes/_recordatorios.qmd >}}
+
+## Formación
+
+### Hora de conectarse
+
+{{< include ../includes/_hora-de-conectarse.qmd >}}
+
+{{< include ../includes/_documento-compartido.qmd >}}
+
+{{< include ../includes/_grabacion.qmd >}}
+
+## Después de la formación
+
+{{< include ../includes/_despues-del-taller.qmd >}}

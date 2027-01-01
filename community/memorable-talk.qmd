@@ -1,17 +1,13 @@
 ---
 title: Creando y dando una charla inolvidable
 subtitle: De la idea a la acción
-author: Alejandra Bellini y Yanina Bellini Saibene
+author:
+  - name: Alejandra Bellini
+  - name: Yanina Bellini Saibene
+    orcid: 0000-0002-4522-7466
 ---
 
-::: {.callout-note}
-## En migración
-
-Estás leyendo la **primera edición en progreso y en castellano** de este libro, basada en el currículum de formación del programa de Campones/as de rOpenSci.
-
-Este capítulo está siendo migrado desde los materiales del currículum al formato del libro y puede no reflejar todavía la versión final del contenido. 
-:::
-
+{{< include ../includes/_estado-completo.qmd >}}
 
 ## Objetivos de aprendizaje
 
@@ -174,7 +170,6 @@ Hacé una copia de la *Guía de trabajo para romper la hoja en blanco* y complet
 
 Si no tenés una charla pendiente, imaginá que te piden contar tu experiencia en un programa o comunidad de la que participás.
 Si podés, hacelo con otras personas: es más rápido y la devolución es mejor.
-Dedicale entre 5 y 7 minutos.
 
 Después, respondé: ¿cuál es la idea principal? ¿cuál es el objetivo? ¿cuál es la audiencia? ¿qué emoción querés provocar? ¿qué querés que se lleven?
 :::
