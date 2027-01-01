@@ -1,5 +1,6 @@
 ---
 title: "Mentorship Training and Orientation"
+diapositivas: mentors-slides
 author:
   - name: Yanina Bellini Saibene
     orcid: 0000-0002-4522-7466
@@ -34,6 +35,8 @@ After this training, mentors will work with Champions to support them while deve
 * Serve as a reviewer for the rOpenSci software peer review system.
 
 Mentors may also support Champions with delivering other activities including: giving a talk, writing blog posts, and teaching other community. 
+
+{{< include ../includes/_diapositivas.en.qmd >}}
 
 ## Who are our mentors?
 

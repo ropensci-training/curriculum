@@ -1,5 +1,6 @@
 ---
 title: "Formación y orientación para mentores y mentoras"
+diapositivas: mentors-slides
 author:
   - name: Yanina Bellini Saibene
     orcid: 0000-0002-4522-7466
@@ -46,6 +47,8 @@ Tras esta formación, los mentor(e|a)s trabajarán con los Campeon(a|e)s para ap
 - Realizar una revisión para el sistema de revisión por pares de software de rOpenSci.
 
 Las personas mentoras también pueden ayudar a las personas Campeonas en la realización de otras actividades, como: dar una charla, escribir artículos para un blog y enseñar a otra comunidad.
+
+{{< include ../includes/_diapositivas.qmd >}}
 
 ## ¿Quiénes son nuestros mentores y mentoras?
 

@@ -1,5 +1,6 @@
 ---
 title: 'Treinamento e orientação de mentores e mentoras'
+diapositivas: mentors-slides
 author:
   - name: Yanina Bellini Saibene
     orcid: 0000-0002-4522-7466
@@ -34,6 +35,8 @@ Após esse treinamento, os mentores e mentoras trabalharão com os Campeões e C
 - Atuar como revisor(a) do sistema de revisão por pares do software rOpenSci.
 
 Os mentores e mentoras também podem ajudar os Campeões e Campeãs a realizar outras atividades, incluindo: dar palestras, escrever publicações em blogs e ensinar outras comunidades.
+
+{{< include ../includes/_diapositivas.pt.qmd >}}
 
 ## Quem são nossos mentores e mentoras?
 
