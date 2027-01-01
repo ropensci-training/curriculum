@@ -604,17 +604,17 @@ Tipos comunes: `feat:`, `fix:`, `refactor:`, `test:`, `docs:`
 
 Aquí está la lista completa de ejercicios con `saperlipopette`. Te recomendamos hacerlos en este orden:
 
-| # | Ejercicio | Comando | Dificultad | Tiempo |
-|---|-----------|---------|-----------|--------|
-| 1 | Cambios menores | `exo_one_small_change()` | Fácil | 5 min |
-| 2 | Mensaje incorrecto | `exo_latest_message()` | Fácil | 5 min |
-| 3 | Deshacer commit | `exo_undo_commit()` | Media | 8 min |
-| 4 | Revertir archivo | `exo_revert_file()` | Media | 8 min |
-| 5 | Commit en main | `exo_committed_to_main()` | Media | 10 min |
-| 6 | Rama equivocada | `exo_committed_to_wrong()` | Media | 10 min |
-| 7 | Deshacer commit antiguo | `exo_revert_commit()` | Media | 10 min |
-| 8 | Restaurar archivo | `exo_restore_file()` | Media | 10 min |
-| 9 | Time machine | `exo_time_machine()` | Difícil | 15 min |
+| # | Ejercicio | Comando | Dificultad |
+|---|-----------|---------|-----------|
+| 1 | Cambios menores | `exo_one_small_change()` | Fácil |
+| 2 | Mensaje incorrecto | `exo_latest_message()` | Fácil |
+| 3 | Deshacer commit | `exo_undo_commit()` | Media |
+| 4 | Revertir archivo | `exo_revert_file()` | Media |
+| 5 | Commit en main | `exo_committed_to_main()` | Media |
+| 6 | Rama equivocada | `exo_committed_to_wrong()` | Media |
+| 7 | Deshacer commit antiguo | `exo_revert_commit()` | Media |
+| 8 | Restaurar archivo | `exo_restore_file()` | Media |
+| 9 | Time machine | `exo_time_machine()` | Difícil |
 
 ::: {.callout-tip}
 #### Sugerencia

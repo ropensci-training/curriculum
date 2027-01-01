@@ -17,7 +17,49 @@ Este capítulo deve ser legível, mas está passando por um refinamento final.
 
 :::
 
+## Programação
 
+Realizamos o treinamento várias vezes para permitir que os(as) mentores(as) participem no dia e horário mais conveniente, de acordo com seu fuso horário.
+
+### Versão de 90 minutos
+
+::: {.agenda}
+| Minutos | Tópico |
+|---:|:---|
+| -10 | Hora de se conectar. Verifique o áudio e o vídeo |
+| 5 | Compartilhamento das regras de participação. Código de conduta. Compartilhamento de materiais |
+| 10 | **Exercício:** reflexão sobre mentoria. Pense em uma experiência que você teve como mentor(a) ou sendo mentorado(a) |
+| 10 | Funções dos(as) mentores(as). Habilidades de mentoria |
+| 15 | Ferramentas do(a) mentor(a). Modelo GROW |
+| 15 | **Exercício:** trabalhar em grupo com o modelo GROW |
+| 15 | Ferramentas do(a) mentor(a). Logística e infraestrutura do programa |
+| 10 | **Exercício:** você está pronto para mentorar? Perguntas e comentários |
+| 5 | **Exercício:** praticar feedback |
+| 5 | Encerramento |
+:::
+
+### Versão de 120 minutos
+
+::: {.agenda}
+| Minutos | Tópico |
+|---:|:---|
+| -10 | Hora de se conectar. Verifique o áudio e o vídeo |
+| 5 | Compartilhamento das regras de participação. Código de conduta. Compartilhamento de materiais |
+| 10 | **Exercício:** reflexão sobre mentoria. Pense em uma experiência que você teve como mentor(a) ou sendo mentorado(a) |
+| 10 | Funções dos(as) mentores(as). Habilidades de mentoria |
+| 15 | Ferramentas do(a) mentor(a). Modelo GROW |
+| 15 | **Exercício:** trabalhar em grupo com o modelo GROW |
+| 10 | Intervalo longe da tela |
+| 15 | **Exercício:** pratique o modelo GROW orientando seu/sua colega de classe (usando os resultados do exercício 1) |
+| 15 | Ferramentas do(a) mentor(a). Logística e infraestrutura do programa |
+| 10 | **Exercício:** você está pronto para mentorar? Perguntas e comentários |
+| 10 | **Exercício:** praticar feedback |
+| 5 | Encerramento |
+:::
+
+Os tempos dos exercícios incluem o compartilhamento dos resultados com o grupo.
+
+{{< include ../includes/_actividades.pt.qmd >}}
 
 ## Pré-treinamento
 
@@ -71,14 +113,6 @@ Leia as perguntas em voz alta e dê mais alguns exemplos de como respondê-las:
 > O que não funcionou? O que você precisou e a pessoa mentora/mentoranda não pôde ajudá-lo(a) ou não entendeu?
 > 
 > Pense em um problema para o qual você gostaria de receber orientação agora mesmo.
-
-::: {.callout-tip}
-
-## Tempo para atividades
-
-Sempre esclareça no início da atividade quanto tempo tem para realizá-la.
-*"Usaremos 10 minutos para este exercício"*, *"Faremos um intervalo de 10 minutos"*
-:::
 
 Dê um ou dois minutos para as pessoas escreverem em silêncio. Em seguida, você pode ler algumas das respostas em voz alta ou acrescentar alguns comentários ao documento em silêncio. Incentive-as a ler as respostas de seus/suas colegas e a fazer comentários.
 

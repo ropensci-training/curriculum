@@ -29,7 +29,7 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 
 -   R (versión 4.3 o más nueva) y RStudio o Positron.
 -   Los paquetes `devtools`, `usethis`, `roxygen2`, `testthat` y `cli`. Para comprobar que tu sistema está listo, usá `devtools::has_devel()`.
--   Opcional: Git instalado y una cuenta de GitHub, que incluye acceso gratuito a GitHub Copilot. Lo vas a necesitar para el ejercicio 3.
+-   Git instalado y una cuenta de GitHub, que incluye acceso gratuito a GitHub Copilot. Los vas a necesitar para el ejercicio 3.
 
 ### No técnicos
 
@@ -197,7 +197,7 @@ Para aprender, ninguna es imprescindible: todo lo que vimos en los capítulos an
 ## Ejercicios
 
 :::: ejercicio
-**Ejercicio 1. ¿Dónde sí y dónde no? (5 minutos, en parejas)**
+**Ejercicio 1. ¿Dónde sí y dónde no? (en parejas)**
 
 Para cada tarea de minipkg, decidí: ¿le darías el trabajo a una herramienta de IA, la usarías solo para un borrador que después revisás, o la harías vos?
 
@@ -223,7 +223,7 @@ Anotá tus respuestas (si estás en un taller, en el documento compartido). No h
 ::::
 
 :::: ejercicio
-**Ejercicio 2. Revisá lo que escribió la IA (7 minutos)**
+**Ejercicio 2. Revisá lo que escribió la IA**
 
 Le pedimos a un asistente de IA: *"Agregá a minipkg una función que diga la hora en otra zona horaria"*. Esto es lo que escribió.
 Con lo que aprendiste en los capítulos anteriores, encontrá **al menos cinco** problemas.
@@ -286,7 +286,7 @@ En el *test*:
 ::::
 
 ::: ejercicio
-**Ejercicio 3 (opcional, para casa). Pedilo bien**
+**Ejercicio 3. Pedilo bien**
 
 Con GitHub Copilot Free u otro asistente, escribí un pedido **corto y preciso** para que agregue `what_time_in()` al paquete. Con tu cuenta de GitHub podés usar el chat de Copilot en <https://github.com/copilot>. Por ejemplo:
 

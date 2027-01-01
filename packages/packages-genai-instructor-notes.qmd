@@ -16,35 +16,42 @@ Este capítulo es actualmente un borrador y puede no reflejar todavía la versi�
 *Fuente del contenido:* ver <https://github.com/yabellini/desarrollo_paquetes> para el repo fuente de este capítulo (episodio 9).
 :::
 
-## Agenda tentativa
+## Agenda
 
-En su versión original, este contenido era el último episodio de un taller más largo, con 8 minutos de enseñanza y 12 de ejercicios. Esta es una propuesta para darlo como encuentro independiente de *60* minutos:
+En su versión original, este contenido era el último episodio de un taller más largo. Esta es la agenda para darlo como encuentro independiente:
 
-| Tiempo | Tema |
-|:-------|:-----|
-| 5 minutos | Hora de conectarse. Código de conducta y documento compartido |
-| 5 minutos | Por qué vemos este tema al final. El ciclo clásico |
-| 10 minutos | Qué cambia con la IA. Lo que pedimos en rOpenSci |
-| 10 minutos | Ejercicio 1: ¿dónde sí y dónde no? |
-| 8 minutos | Tres formas de usar un modelo. Riesgos |
-| 7 minutos | Pedidos cortos y precisos. Cuánto delegar. Demostración con Copilot |
-| 12 minutos | Ejercicio 2: revisá lo que escribió la IA |
-| 3 minutos | Puntos clave, encuesta y cierre |
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 5 | Bienvenida. Código de conducta y documento compartido |
+| 10 | Por qué vemos este tema al final. El ciclo clásico y el paquete de los ejemplos |
+| 10 | Qué cambia con la IA. Lo que pedimos en rOpenSci |
+| 15 | **Ejercicio 1:** ¿dónde sí y dónde no? |
+| 15 | Tres formas de usar un modelo. Riesgos |
+| 10 | Descanso lejos de la pantalla |
+| 15 | Pedidos cortos y precisos. Cuánto delegar. Contarle al agente cómo es tu paquete. Demostración con Copilot |
+| 15 | **Ejercicio 2:** revisá lo que escribió la IA |
+| 20 | **Ejercicio 3:** pedilo bien |
+| 5 | Puntos clave, encuesta y cierre |
+:::
 
 Los tiempos de los ejercicios incluyen la puesta en común.
 
+{{< include ../includes/_actividades.qmd >}}
+
 ## Previo a la formación
 
-Envía una invitación al calendario con el enlace a la reunión y un enlace al documento compartido.
+{{< include ../includes/_preparacion.qmd >}}
 
-En el documento compartido, agrega los enlaces a la reunión, a las diapositivas y a la encuesta. Ya incluye una sección para cada ejercicio.
+El documento compartido de este taller ya incluye una sección para cada ejercicio.
 
-Haz un recordatorio el día anterior y una hora antes.
+{{< include ../includes/_recordatorios.qmd >}}
 
 ::: {.callout-tip}
 ## Avisa qué van a necesitar
 
-El contenido supone que las personas ya conocen el ciclo de desarrollo de paquetes. Avísalo en la invitación. Para seguir el taller no necesitan pagar ni instalar ninguna herramienta de IA: el ejercicio 3 es opcional y se puede hacer con una cuenta gratuita de GitHub.
+El contenido supone que las personas ya conocen el ciclo de desarrollo de paquetes. Avísalo en la invitación. Para el ejercicio 3 necesitan una cuenta de GitHub, que incluye acceso gratuito a Copilot. No hace falta pagar ni instalar ninguna herramienta de IA. Pide que antes del taller comprueben que pueden entrar a <https://github.com/copilot>.
 :::
 
 Antes de la sesión:
@@ -58,13 +65,11 @@ Antes de la sesión:
 
 ### Hora de conectarse
 
-Empieza la reunión unos minutos antes y comprueba el vídeo y el audio. Comparte el documento en el chat. Cuando hayan llegado todas las personas, recuerda las normas de participación y el código de conducta.
+{{< include ../includes/_hora-de-conectarse.qmd >}}
 
-::: {.callout-tip}
-## Grabación
+{{< include ../includes/_documento-compartido.qmd >}}
 
-Si vas a grabar la sesión, éste es un buen momento para pedir permiso. Deja claro cómo utilizarás la grabación y con quién la compartirás.
-:::
+{{< include ../includes/_grabacion.qmd >}}
 
 ### Por qué vemos este tema al final
 
@@ -104,7 +109,7 @@ En la parte de riesgos, el mensaje principal es que lo peligroso son las accione
 
 ### Pedidos cortos y precisos, y demostración
 
-Explica los consejos para pedir ayuda y la tabla sobre cuánto delegar. Después, muestra en vivo la diapositiva *En vivo con Copilot: pedirlo bien*:
+Explica los consejos para pedir ayuda y la tabla sobre cuánto delegar. Cuenta para qué sirve el archivo `AGENTS.md`, con la sección *Contarle al agente cómo es tu paquete* del capítulo. Después, muestra en vivo la diapositiva *En vivo con Copilot: pedirlo bien*:
 
 1. Pega el pedido en <https://github.com/copilot>.
 2. Lee el plan en voz alta y corrige algo antes de pedir el código.
@@ -124,9 +129,19 @@ El error más importante, y el más difícil de ver, es que la función valida `
 
 La lista completa de problemas está en la solución del capítulo.
 
-### Ejercicio 3 (opcional)
+### Ejercicio 3: pedilo bien
 
-Queda para hacer en casa. Invita a compartir en el documento el pedido que usaron y qué cambiarían de la respuesta.
+Dales *12* minutos, de forma individual o en parejas. Cada persona escribe su propio pedido, corto y preciso, y lo prueba con Copilot o con el asistente que use.
+
+> Escriban un pedido para agregar una función a su paquete. Pidan un plan antes del código, léanlo y corríjanlo.
+
+La demostración ya mostró el pedido de ejemplo de `what_time_in()`. Por eso, invita a pensar en una función que necesiten para su propio paquete. Quien no tenga uno puede usar el pedido de ejemplo del capítulo con `minipkg`.
+
+Ten en cuenta que no todas las personas van a llegar a probar el código. Alcanza con tener el pedido y haber revisado el plan: copiar el código, mirar los cambios en Git y correr `check()` puede quedar para después del taller.
+
+Si alguien prefiere no usar IA o no puede entrar a Copilot, puede trabajar con otra persona, o escribir el pedido y decidir qué revisaría del resultado.
+
+En la puesta en común, pregunta qué cambiaron del plan y qué hizo la IA distinto a lo que habrían hecho.
 
 ### Cierre
 
@@ -134,13 +149,7 @@ Repasa los puntos clave y comparte la encuesta de opinión. Deja un momento para
 
 ## Después de la formación
 
-Envía un mensaje para agradecer la participación y compartir nuevamente los recursos:
-
-- Documento compartido, con el enlace a las diapositivas.
-- Grabación de la reunión, si la hubo.
-- Encuesta de opinión.
-
-Revisa la encuesta e identifica uno o dos puntos para mejorar en la próxima edición.
+{{< include ../includes/_despues-del-taller.qmd >}}
 
 ## Licencia
 

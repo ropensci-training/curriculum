@@ -17,7 +17,6 @@ book:
     - part: "Mentoría"
       chapters:
         - mentoring/mentors.qmd
-        - mentoring/mentors-schedule.qmd
         - mentoring/mentors-materials.qmd
     - part: "Desarrollo colaborativo de software"
       chapters:
@@ -79,6 +78,9 @@ format:
   # pdf:
   #   documentclass: book
   #   lang: es
+
+filters:
+  - scripts/agenda.lua
 
 babelquarto:
   languagecodes:

@@ -13,46 +13,54 @@ Estás leyendo la **primera edición en progreso y en castellano** de este libro
 Este capítulo es actualmente un borrador de ideas y no recomendamos su lectura.
 :::
 
+## Agenda
+
+{{< include ../includes/_agenda-tentativa.qmd >}}
+
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 5 | Bienvenida. Código de conducta y documento compartido |
+| 10 | **Ejercicio 1:** tipo de actividad |
+| 5 | El *framework* PACTo |
+| 10 | Propósito, con el **ejercicio 2** |
+| 10 | Asistentes, con el **ejercicio 3** |
+| 10 | Comunidad, con el **ejercicio 4** |
+| 10 | Tecnología, con el **ejercicio 5** |
+| 10 | Descanso lejos de la pantalla |
+| 10 | Consejos prácticos para todo tipo de eventos |
+| 15 | **Ejercicio 6**, en grupos |
+| 5 | Consejos prácticos para eventos en línea |
+| 10 | **Ejercicio 7**, en grupos |
+| 10 | Pedir devoluciones. Cierre y encuesta |
+:::
+
+Los tiempos de los ejercicios incluyen la puesta en común.
+
+{{< include ../includes/_actividades.qmd >}}
+
 ## Previo a la formación
 
-Envía una invitación al calendario con el enlace a la reunión y un enlace a las notas compartidas.
+{{< include ../includes/_preparacion.qmd >}}
 
-En el archivo de notas compartidas, añade el enlace a la reunión y el resto del material (como diapositivas, vídeos, etc.).
-
-Haz un recordatorio el día anterior y una hora antes.
-
-::: {.callout-tip}
-
-## Recordatorios
-
-Utiliza los diferentes canales que tengas. Por ejemplo, nosotros utilizamos Slack y el correo electrónico.  Intenta utilizar recordatorios independientes de la zona horaria como *"Nos vemos en 50 minutos, aquí (enlace)"*
-:::
+{{< include ../includes/_recordatorios.qmd >}}
 
 ## Formación
 
-### Hora de conectarse.
+### Hora de conectarse
 
-Empieza la reunión unos minutos antes, permite que la gente entre y comprueba el vídeo y el audio. Asegúrate que las personas conectadas pueden escucharte y verte. Hazles saber que no pasa nada si no encienden la cámara. Comparte el documento que utilizarás como notas compartidas en el chat.
+{{< include ../includes/_hora-de-conectarse.qmd >}}
 
-Cuando todas las personas participantes hayan llegado, recuérdales las normas de participación, como el código de conducta y cómo utilizarlo. Menciona un breve orden del día:
+Menciona un breve orden del día:
 
 > Hoy vamos a revisar el framework PACTo para planificación de eventos, seguido de una selección de consejos prácticos basados en evidencia desde la ciencia del aprendizaje. Vamos a tener un corte de 10 minutos cuando lleguemos a la hora de curso.
 
 El hilo conductor es que comunicar y divulgar el trabajo propio es parte esencial de la formación en software de investigación, y que cada participante deberá organizar al menos una actividad de difusión antes de terminar el programa.
 
-::: {.callout-tip}
+{{< include ../includes/_documento-compartido.qmd >}}
 
-## Documento compartido
-
-Comparte el documento una última vez cuando ya estén todos los asistentes. También comparte el documento antes de cada ejercicio para asegurarte de que todos los y las participantes pueden acceder a él.
-:::
-
-::: {.callout-tip}
-
-## Grabación
-
-Si vas a grabar la sesión, éste es un buen momento para pedir permiso. Deja claro cómo utilizarás la grabación y con quién la compartirás. Explica como remover el nombre de la imagen y deja claro que pueden apagar su camara. 
-:::
+{{< include ../includes/_grabacion.qmd >}}
 
 ### Comienza la formación
 
@@ -61,14 +69,6 @@ Puedes empezar con el primer ejercicio llamado *Tipo de Actividad*. Mientras exp
 > Vamos a arrancar con un ejercicio. La idea es que entren al documento compartido y que escriban al lado de su nombre, en el ejercicio 1: ¿qué tipo de actividad de difusión o comunicación piensan hacer como parte del programa? Y si son mentores o mentoras, por favor compartan qué tipo de actividad de comunicación y divulgación les gustaría que nuestros campeones y campeonas hicieran.
 
 Puedes aclarar que esta información también el útil para saber qué tipo de herramientas o apoyo podemos dar desde rOpenSci para esta actividad que van a realizar.
-
-::: {.callout-tip}
-
-## Actividades
-
-Aclara siempre al principio de la actividad de cuánto tiempo disponemos para realizarla. Por ejemplo: 
-*"Utilizaremos 10 minutos para este ejercicio".*, *"Haremos una pausa de 10 minutos"*
-:::
 
 Dales uno o dos minutos para escribir en silencio. Luego puedes leer algunas de las respuestas en voz alta o añadir algunos comentarios en el documento en silencio. Anímales a leer las respuestas de sus compañeros/as y a hacer comentarios.
 
@@ -169,12 +169,4 @@ Muestra este consejo final y comparte el formulario de feedback para que lo comp
 
 ## Después de la formación
 
-Después de la formación, envía un mensaje (correo electrónico, Slack) dando las gracias a los asistentes y volviendo a compartir los recursos esenciales:
-
-- Documento compartido (que tiene enlaces a las diapositivas, guía de tutoría, plantillas de reuniones, etc.).
-- Grabación de la reunión (en caso de que la hayas grabado).
-- La encuesta de opinión (para tener una segunda oportunidad de rellenarla).
-
-Revisa la encuesta de opinión e identifica uno o dos puntos a mejorar para la próxima iteración de formación.
-
-
+{{< include ../includes/_despues-del-taller.qmd >}}

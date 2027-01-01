@@ -21,24 +21,34 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 ## Sobre este documento
 
 Este documento contiene notas detalladas para instructores que deseen impartir el taller "¡Miércoles, Git!": un taller práctico sobre resolución de problemas comunes en Git. Las notas incluyen estructura de la sesión, tiempos sugeridos, consejos de facilitación y orientación para cada sección.
-
-**Duración estimada:** 2 horas
 :::
 
+## Agenda
+
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 5 | Apertura |
+| 15 | Sección 1: entendimiento básico |
+| 20 | Sección 2: prevención |
+| 10 | Sección 3: **ejercicio** para arreglar el editor de Git |
+| 5 | Descanso |
+| 20 | Sección 4: problemas comunes, parte 1. **Dos ejercicios** de 8 minutos |
+| 20 | Sección 5: problemas comunes, parte 2. **Dos ejercicios** de 8 minutos |
+| 15 | Sección 6: problemas avanzados. **Un ejercicio** de 8 minutos |
+| 5 | Conclusión |
+:::
+
+En un encuentro de 120 minutos quedan 5 de margen para las preguntas de las secciones 4 y 5, que son las más ajustadas.
+
+{{< include ../includes/_actividades.qmd >}}
 
 ## Antes de la formación
 
 ### Preparación previa (1-2 semanas antes)
 
-- Envía una invitación al calendario con:
-  - Enlace a la reunión
-  - Enlace a las notas compartidas (Google Doc o similar)
-  - Enlace a las diapositivas
-  
-- En las notas compartidas, agrega:
-  - Enlace de la reunión
-  - Enlace a las diapositivas
-  - Información sobre requisitos técnicos
+{{< include ../includes/_preparacion.qmd >}}
 
 ::: {.callout-tip}
 ### Requisitos técnicos para los participantes
@@ -53,11 +63,9 @@ Antes del taller, pide a los participantes que verifiquen que tienen:
 Pueden usar `usethis::git_sitrep()` para verificar su configuración de Git.
 :::
 
-### Recordatorios (1 día y 1 hora antes)
+{{< include ../includes/_recordatorios.qmd >}}
 
-- Usa múltiples canales (por ejemplo: email y Slack)
-- Formúlalos de forma independiente de zonas horarias: *"Nos vemos en 50 minutos, aquí está el enlace..."*
-- Confirma con las personas que van a facilitar el taller contigo. 
+Confirma también con las personas que van a facilitar el taller contigo.
 
 ## Durante la formación
 
@@ -68,18 +76,14 @@ Conectate 10 minutos antes de la hora programada:
 - Prueba tu video, audio y conexión a internet
 - Verifica que el navegador tenga las pestañas de recursos abiertas
 - Ten a mano las notas compartidas y las diapositivas
-- Comparte el documento de notas compartidas en el chat una vez que los primeros participantes se conecten
 
-::: {.callout-tip}
+{{< include ../includes/_hora-de-conectarse.qmd >}}
 
-Mientras llegan las personas participantes:
-- Permíteles que prueben su audio y video
-- Hazles saber que está bien si no quieren encender la cámara
-- Comparte nuevamente el documento de notas compartidas
-- Crea un ambiente acogedor con conversación informal
-:::
+{{< include ../includes/_documento-compartido.qmd >}}
 
-### Apertura (5 minutos)
+{{< include ../includes/_grabacion.qmd >}}
+
+### Apertura
 
 Comienza con:
 
@@ -92,7 +96,7 @@ Recuerda brevemente:
 - Como pueden participar, por ejemplo por micrófono, por chat o por ambos canales
 - No hay preguntas tontas; Git es complejo!
 
-### Sección 1: Entendimiento básico (15 minutos)
+### Sección 1: Entendimiento básico
 
 #### ¿Por qué Git?
 
@@ -128,7 +132,7 @@ Esto normaliza que Git es difícil para todos y establece el propósito del tall
 
 *Tiempo estimado: 5-8 minutos*
 
-### Sección 2: Prevención (20 minutos)
+### Sección 2: Prevención
 
 #### Configuración y verificación
 
@@ -228,7 +232,7 @@ Durante el taller, cuando presentes un ejercicio:
 
 :::
 
-### Sección 3: Arreglando el editor de Git (10 minutos)
+### Sección 3: Arreglando el editor de Git
 
 Explicar que aunque esta parte no es muy divertida, lo tenemos que hacer para que nadie tenga problemas con Vim:
 
@@ -249,13 +253,13 @@ Luego de ejecutar esto, los participantes pueden:
 
 *Tiempo: 10 minutos*
 
-### Descanso (5 minutos)
+### Descanso
 
 Ofrece un descanso rápido:
 
 > "Pausa de 5 minutos. Levántate, estira, toma agua. Nos vemos en 5."
 
-### Sección 4: Problemas comunes - Parte 1 (20 minutos)
+### Sección 4: Problemas comunes - Parte 1
 
 #### "Mi último commit me da vergüenza"
 
@@ -304,9 +308,7 @@ Sigue el mismo patrón: 8 minutos de ejercicio, luego discusión.
 
 Este ejercicio refuerza `git commit --amend`.
 
-*Tiempo total Sección 4: 20 minutos*
-
-### Sección 5: Problemas comunes - Parte 2 (20 minutos)
+### Sección 5: Problemas comunes - Parte 2
 
 #### "Mis cambios eran equivocados"
 
@@ -351,9 +353,7 @@ git checkout HEAD -- nombre_archivo.R
 git restore nombre_archivo.R
 ```
 
-*Tiempo total Sección 5: 20 minutos*
-
-### Sección 6: Problemas avanzados (15 minutos)
+### Sección 6: Problemas avanzados
 
 #### "Hice el commit en la rama equivocada"
 
@@ -392,7 +392,7 @@ saperlipopette::exo_time_machine(carpeta)
 
 *Tiempo: 2 minutos (mención solamente, no ejercicio práctico)*
 
-### Conclusión (5 minutos)
+### Conclusión
 
 Resume los puntos clave:
 
@@ -416,7 +416,9 @@ Comparte recursos adicionales:
 
 ### Dentro de las 24 horas
 
-Envía un email o mensaje en Slack a todos los participantes:
+{{< include ../includes/_despues-del-taller.qmd >}}
+
+Puedes usar este mensaje como base:
 
 > "¡Gracias por participar en '¡Miércoles, Git!' !
 >
@@ -431,10 +433,8 @@ Envía un email o mensaje en Slack a todos los participantes:
 
 ### Feedback y mejora
 
-Si solicitaste feedback a través de encuestas:
+Además de revisar la encuesta:
 
-- Revisa las respuestas
-- Identifica 1-2 puntos de mejora para la próxima edición
 - Anota qué funcionó bien
 - Considera qué ejercicios resonaron más con el grupo
 

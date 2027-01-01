@@ -1,0 +1,7 @@
+::: {.callout-tip}
+## Activities and exercises
+
+At the beginning of each activity, make clear how much time we have to complete it. For example: *"We will use 10 minutes for this exercise"*, *"We will take a 10-minute break"*.
+
+Write that time in the shared document too, next to the activity, so participants can check it while they work.
+:::

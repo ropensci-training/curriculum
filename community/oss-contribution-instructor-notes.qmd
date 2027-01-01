@@ -15,20 +15,40 @@ Este capítulo está siendo migrado desde los materiales del currículum al form
 *Contenido pendiente de migración:* ver  https://github.com/ropensci-training/osscontribuir y  https://github.com/ropensci-training/osscontribution para los repos fuente de este capítulo. 
 :::
 
+## Agenda
+
+{{< include ../includes/_agenda-tentativa.qmd >}}
+
+::: {.agenda}
+| Minutos | Tema |
+|---:|:---|
+| -10 | Hora de conectarse. Prueba de audio y vídeo |
+| 5 | Bienvenida. Código de conducta y documento compartido |
+| 5 | Contribuciones: pregunta inicial |
+| 10 | Comunidad de práctica y camino hacia la inclusión |
+| 10 | Herramientas de rOpenSci para cada paso del camino |
+| 10 | **Ejercicio:** reflexión sobre las comunidades de práctica propias |
+| 15 | Modelo de Participación Comunitaria CSCCE, con un ejemplo |
+| 10 | Recreo |
+| 10 | **Ejercicio:** formas de participar en rOpenSci |
+| 10 | Recursos de rOpenSci para participar |
+| 10 | Aplicarlo al propio paquete: transmitir |
+| 10 | Aplicarlo al propio paquete: contribuir y colaborar |
+| 10 | **Ejercicio:** agregar código de conducta y guía de contribución. Puede quedar como tarea |
+| 5 | Cierre y encuesta |
+:::
+
+Los tiempos de los ejercicios incluyen la puesta en común.
+
+{{< include ../includes/_actividades.qmd >}}
+
 ## Previo a la formación
 
-Envía una invitación al calendario con el enlace a la reunión y un enlace al documento compartido que van a usar durante el taller (para las preguntas de reflexión y los ejercicios).
+{{< include ../includes/_preparacion.qmd >}}
 
-En el documento compartido, agrega el enlace a la reunión y el resto del material (diapositivas, grabación de la sesión anterior si corresponde, etc.).
+Si corresponde, agrega también la grabación de la sesión anterior.
 
-Haz un recordatorio el día anterior y una hora antes.
-
-::: {.callout-tip}
-
-## Recordatorios
-
-Utiliza los diferentes canales que tengas disponibles (por ejemplo, Slack y correo electrónico). Intenta usar recordatorios independientes de la zona horaria, del estilo *"Nos vemos en 50 minutos, aquí (enlace)"*.
-:::
+{{< include ../includes/_recordatorios.qmd >}}
 
 Antes de la sesión, revisa que el sitio web de casos de uso de rOpenSci, R-universe, la guía de contribución de la comunidad rOpenSci y una CRAN Task View de ejemplo carguen bien, porque vas a navegarlos en vivo durante la sesión.
 
@@ -36,28 +56,23 @@ Antes de la sesión, revisa que el sitio web de casos de uso de rOpenSci, R-univ
 
 ### Hora de conectarse
 
-Empieza la reunión unos minutos antes, permite que la gente entre y comprueba el vídeo y el audio. Comparte el documento que utilizarás como notas y preguntas compartidas en el chat.
+{{< include ../includes/_hora-de-conectarse.qmd >}}
 
-Cuando lleguen todas las personas, recuerda las normas de participación: el código de conducta aplica a este encuentro y explica brevemente dónde está publicado el proceso para hacer un reporte o comunicarse con el comité.
+{{< include ../includes/_documento-compartido.qmd >}}
 
-::: {.callout-tip}
-
-## Grabación
-
-Si vas a grabar la sesión, este es un buen momento para pedir permiso. Deja claro cómo vas a usar la grabación y con quién la vas a compartir.
-:::
+{{< include ../includes/_grabacion.qmd >}}
 
 Presenta la agenda de la sesión con tus propias palabras, por ejemplo:
 
 > Hoy la idea es hablar sobre contribuciones a proyectos y comunidades abiertas pensando en sus propios proyectos. Vamos a reflexionar sobre estas practicas y a presentarles ejemplos de cómo rOpenSci maneja las contribuciones, enmarcados en dos modelos de participación formales. Después vamos a bajar todo esto a lo que ustedes están desarrollando en su propio paquete.
 
-Avisa la duración estimada del taller (2 horas).
+Avisa la duración estimada del taller, que figura en la agenda.
 
 ::: {.callout-tip}
 
 ## Formato de participación
 
-Aclara desde el inicio que pueden participar prendiendo el micrófono o usando el chat, y que vas a estar prestado atención a los dos canales. Si el grupo es chico, fomenta que se animen a hablar.
+Cuenta que vas a estar prestando atención a los dos canales, el micrófono y el chat. Si el grupo es chico, fomenta que se animen a hablar.
 :::
 
 ### Diapositiva 2 — Contribuciones: pregunta inicial
@@ -243,11 +258,6 @@ Cierra con calidez, mencionando la próxima fecha de encuentro si ya está defin
 
 ## Después de la formación
 
-Después de la formación, envía un mensaje (correo electrónico, Slack) agradeciendo a las personas asistentes y compartiendo nuevamente los recursos esenciales:
+{{< include ../includes/_despues-del-taller.qmd >}}
 
-- El enlace a las diapositivas (y a la grabación, si corresponde).
-- El documento compartido con las preguntas de reflexión y los enlaces mencionados durante la sesión.
-- El enlace a la encuesta de feedback.
-- Un recordatorio del ejercicio propuesto (agregar código de conducta y guía de contribución al propio paquete).
-
-Revisa la encuesta de feedback e identifica uno o dos puntos a mejorar para la próxima iteración de la formación.
+Agrega al mensaje un recordatorio del ejercicio propuesto: sumar un código de conducta y una guía de contribución al propio paquete.
