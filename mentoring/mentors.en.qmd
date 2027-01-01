@@ -52,16 +52,16 @@ During this training and orientation, Fausti will gain mentoring skills (active 
 
 This training use:
 
-* a set of [slides](),
-* a [shared document]() with the exercises to solve during the class, to take shared notes, and share resources.
-* a [feedback survey]()
+* a set of [slides](https://github.com/ropensci-training/curriculum/blob/main/mentoring/slides/mentors-slides.en.qmd),
+* a [shared document](https://github.com/ropensci-training/curriculum/blob/main/mentoring/templates/template_%20shared_notes_mentors_training.md) with the exercises to solve during the class, to take shared notes, and share resources.
+* a [feedback survey](https://github.com/ropensci-training/curriculum/blob/main/mentoring/templates/template_feedback_survey.md)
 
 We also provide mentors with tools for their roles:
 
 * [rOpenSci Champions Program Mentor Guidelines](https://ropensci-org.github.io/champions-mentor-guidelines/)
-* [Meeting Templates]()
-* [Meeting report form]()
-* [Mentor Monthly Charter]()
+* [Meeting Templates](https://github.com/ropensci-training/curriculum/blob/main/mentoring/templates/templates_mentor-mentee_meetings.md)
+* [Meeting report form](https://github.com/ropensci-training/curriculum/blob/main/mentoring/templates/template_mentor-mentee_meeting_report.md)
+* [Mentor Monthly Charter](https://github.com/ropensci-training/curriculum/blob/main/mentoring/templates/template_mentors_charter.md)
 
 ## Sources
 

@@ -83,7 +83,7 @@ A veces, Git duele. Piensa en alguna ocasión en la que experimentaste un moment
 
 ## Repaso de conceptos clave
 
-En el taller [desarrollo de software en comunidad]() vimos y practicamos estos conceptos claves, los refrescamos aqui:
+En el taller [desarrollo de software en comunidad](software-community-git-individual.qmd) vimos y practicamos estos conceptos claves, los refrescamos aqui:
 
 
 ### El directorio o carpeta de trabajo

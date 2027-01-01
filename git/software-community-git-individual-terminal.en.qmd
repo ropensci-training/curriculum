@@ -56,7 +56,7 @@ If you work as a team you can take advantage of all the above and also use versi
 
 ## But what we mean by version control?
 
-Let's imagine that we have a repository already working ([later](/reproducibility-with-r/materials/day2/01-git/#creating-a-new-repository) we'll see how to create one).
+Let's imagine that we have a repository already working ([later](#creating-a-new-repository) we'll see how to create one).
 When you create a new file as part of the repository (or *repo*), that file is **untracked** or **unversioned**.
 This means that git will ignore the file and any change you made until you *add* it to the repo and start traking it changes.
 At that point the file is **staged** and it ready to get into the repository.
@@ -108,7 +108,7 @@ The git commands to work with a remote repository are:
 ## Introduce yourself to Git
 
 Before you create your first repository you need to make sure that git knows you.
-If you follow the [pre-workshop instructions](preparation.html), you have git installed in your computer and you own a GitHub account.
+If you follow the [pre-workshop instructions](software-community-preparation.en.qmd), you have git installed in your computer and you own a GitHub account.
 
 To introduce yourself to git, that is to let it know your name and email you can use the command line package.
 
@@ -276,7 +276,7 @@ When collaborating on a project you can find yourself in one of two scenarios
 - You don't have write permission on the repo.
 
 The first situation is the most common when working together with an team on a long term project.
-You can clone the repo following the [these same instructions](/reproducibility-with-r/materials/day2/01-git/#creating-a-new-repository) and use the same workflow as before.
+You can clone the repo following the [these same instructions](#creating-a-new-repository) and use the same workflow as before.
 When you try to push your changes to the remote repository, GitHub will check if you have the rights to modify the repo.
 The only difference between this and working on your own is that you need to communicate well so that two people are not working on the same thing.
 But this is true with or without git.
@@ -299,7 +299,7 @@ As a fun example will collaborate with the recently open Flametree galley and do
 
 For this example we'll keep working from the Terminal instead of using the GitHub web interface.
 To do that we need GitHub cli, a command-line interface to GitHub.
-You can find instructions on [how to download GitHub cli in the preparation section](preparation.html).
+You can find instructions on [how to download GitHub cli in the preparation section](software-community-preparation.en.qmd).
 
 ::: {.alert .alert-dismissible .alert-light}
 ### Fork the repository

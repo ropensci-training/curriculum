@@ -73,7 +73,7 @@ Avisa la duración estimada del taller, que figura en la agenda.
 Cuenta que vas a estar prestando atención a los dos canales, el micrófono y el chat. Si el grupo es chico, fomenta que se animen a hablar.
 :::
 
-### Diapositiva 2 — Contribuciones: pregunta inicial
+### Diapositiva 3 — Contribuciones: pregunta inicial
 
 Antes de mostrar las respuestas, pregunta y da tiempo para que piensen y compartan:
 
@@ -155,7 +155,7 @@ Dales tiempo para pensar y compartir, ya sea de palabra, en el chat o en el docu
 Es habitual que en esta ronda surjan reflexiones sobre motivación, disponibilidad de tiempo y *burnout*. Es un buen momento para transmitir que las ganas y posibilidades de participación cambian con el tiempo, y que eso no significa que la persona "pierda su lugar" en la comunidad — es una idea que suele resonar mucho y vale la pena dejarla explícita.
 :::
 
-### El Modelo de Participación Comunitaria (CSCCE) - Slide N.XXX
+### El Modelo de Participación Comunitaria (CSCCE) - Diapositiva 11
 
 Aclara la diferencia entre este modelo y el anterior: el primero explica cómo alguien *llega a formar parte* de una comunidad; este explica cómo alguien *participa* una vez que ya es parte.
 
@@ -166,7 +166,7 @@ Presenta las cuatro formas de participación con ejemplos concretos, mostrando e
 - **Colaborar**: lo mismo, pero en conjunto con otras personas (el Programa de Campeon(a|e)s entra más en esta categoría).
 - **Co-crear**: generar algo nuevo que no existiría si las personas no se hubieran encontrado en ese espacio.
 
-### Ejemplo: Joel y Mo - Diapositiva N.XX
+### Ejemplo: Joel y Mo - Diapositivas 12 y 13
 
 Contá la historia de Joel Nitta y Mo con tus propias palabras, marcando en qué momento cada persona estaba en un modo de participación distinto:
 
