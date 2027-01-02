@@ -1,6 +1,7 @@
 ---
 title: Creando y dando una charla inolvidable
 subtitle: De la idea a la acción
+diapositivas: memorable-talk-slides
 author:
   - name: Alejandra Bellini
   - name: Yanina Bellini Saibene
@@ -30,6 +31,16 @@ author:
 -   Una idea de charla, aunque todavía sea general. Si ya tenés un evento previsto, reuní los datos que conozcas: fecha, público, duración y pedidos de la organización.
 -   Disposición para grabarte, mirar tu video y recibir comentarios de otras personas.
 -   No hace falta experiencia previa dando charlas ni saber programar.
+
+{{< include ../includes/_diapositivas.qmd >}}
+
+::: {.callout-note}
+## Sobre las imágenes de las diapositivas
+
+Las diapositivas incluyen memes, personajes, capturas de videos y fotos de terceros, que pertenecen a sus autores y titulares.
+Se muestran como ejemplo, con fines educativos, y no están incluidas en la licencia CC BY-NC 4.0 del libro.
+Si querés reutilizar las diapositivas, reemplazá esas imágenes o consultá sus condiciones de uso.
+:::
 
 ## ¿Por qué hablar de charlas?
 

@@ -11,7 +11,9 @@ Documento compartido para ejercicios, notas, preguntas y sugerencias. Este docum
 * Slides: [rOpenSci - Creando y dando una charla inolvidable]()  
 * Caja de herramientas: [Caja de Herramientas]()
 
-## Ejercicio 1. Vamos a conocernos:
+## Ejercicio 1. Vamos a conocernos
+
+**Duración:** 2 minutos
 
 Mientras nos acomodamos, por favor, agregá tu nombre. Contanos: si trajiste una idea para una charla y también si alguna vez diste una charla, y algo que quieras destacar sobre este punto.
 
@@ -22,10 +24,13 @@ Mientras nos acomodamos, por favor, agregá tu nombre. Contanos: si trajiste una
 *
 *
 
-## Ejercicio 2 - Se contesta en el chat de zoom.
+## ¿Existe una fórmula para una buena charla?
 
+Se contesta en el chat de Zoom.
 
-## Ejercicio 3 - Trabajan en grupos para desarrollar la Guía de Trabajo y la idea. 
+## Ejercicio 2. Trabajan en grupos para desarrollar la Guía de Trabajo y la idea
+
+**Duración:** 8 minutos en grupos y 7 para compartir
 
    *¿Cuál es la idea principal de tu actividad de difusión?*  
      
@@ -48,7 +53,9 @@ Mientras nos acomodamos, por favor, agregá tu nombre. Contanos: si trajiste una
   * Algún pedido especial del organizador: 
 
 
-## Ejercicio 4 - Busco papel y lápiz para dibujar:
+## Ejercicio del dibujo: busco papel y lápiz
+
+**Duración:** 8 minutos
 
    1) Sigo las instrucciones y dibujo en el papel
 
@@ -57,7 +64,9 @@ Mientras nos acomodamos, por favor, agregá tu nombre. Contanos: si trajiste una
    3) Todos muestran el resultado.
 
       
-## Ejercicio 5 - Oratoria. Trabajan en grupos para analizar los videos que grabaron.
+## Ejercicio 3. Oratoria: trabajan en grupos para analizar los videos que grabaron
+
+**Duración:** 10 minutos para grabar y revisar, y 10 para compartir
 
 * Grupo 1: 
 
