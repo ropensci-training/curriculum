@@ -1,6 +1,7 @@
 ---
 title: "La IA en el ciclo de desarrollo de paquetes"
 subtitle: "Dónde ayudan las herramientas de IA y dónde no"
+diapositivas: packages-genai-slides
 author:
   - name: Yanina Bellini Saibene
     orcid: 0000-0002-4522-7466
@@ -33,6 +34,8 @@ Ver <https://github.com/yabellini/desarrollo_paquetes> para el repo fuente de es
 
 -   Conocer el ciclo básico de desarrollo de un paquete: escribir una función, cargarla, documentarla, testearla y chequear el paquete. Son los temas de los capítulos sobre la mecánica del desarrollo de paquetes.
 -   No hace falta experiencia previa con herramientas de IA.
+
+{{< include ../includes/_diapositivas.qmd >}}
 
 ## ¿Por qué vemos este tema al final?
 
