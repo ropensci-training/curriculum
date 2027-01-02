@@ -1,6 +1,7 @@
 ---
 title: "Cómo contribuir a proyectos y comunidades abiertas"
 author: "Yani Bellini Saibene"
+lang: es
 format: 
   revealjs:
     theme: [default, ../styles/ropensci-slides.scss]
@@ -28,10 +29,10 @@ Cuando escuchas "Hice una **contribución** a un proyecto o comunidad de código
 Tenemos algunos modelos de participación
 
 
-## Comunidad de Practica
+## Comunidad de Práctica
 
 > Grupo de personas que **comparten una
-pasión** por algo que saben **como hacer**, y que **interactúan regularmente** con el objetivo de **aprender como hacerlo mejor** – *Etienne Wenger*
+pasión** por algo que saben **cómo hacer**, y que **interactúan regularmente** con el objetivo de **aprender cómo hacerlo mejor** – *Etienne Wenger*
 
 # ¿Cómo alguien llega a formar parte de una comunidad?
 
@@ -43,7 +44,7 @@ pasión** por algo que saben **como hacer**, y que **interactúan regularmente**
 
 * **Conciencia**: Escuché hablar de esto. 
 * **Comprensión**: Entiendo qué es y cómo sería involucrarme.
-* **Identificación**: me imagino haciendo esto. 
+* **Identificación**: Me imagino haciendo esto. 
 * **Acceso**: Puedo hacer esto (física, logística, financiera, ...) 
 * **Pertenencia**: Siento que encajo.
 * **Apropiación**: Me importa tanto como para asumir la responsabilidad.
@@ -52,7 +53,7 @@ pasión** por algo que saben **como hacer**, y que **interactúan regularmente**
 
 ::: footer
 [Pathway To Inclusion por Alex Bayley](https://www.harihareswara.net/posts/2022/the-pathway-to-inclusion-insight-from-alex-bayley/) y 
-[We R Together. How to learn, use and improve a programming language as a community](https://yabellini.netlify.app/talk/2025_user2025/)
+[We R Together](https://yabellini.netlify.app/talk/2025_user2025/)
 :::
 
 
@@ -65,7 +66,7 @@ pasión** por algo que saben **como hacer**, y que **interactúan regularmente**
 * **Conciencia**: redes sociales, conferencias, meetups. 
 * **Comprensión**: README, documentación, sitio web
 * **Identificación**: [casos de uso](https://ropensci.org/es/usecases/), [entrevistas](https://ropensci.org/es/blog/2023/11/06/r-universe-stars-finale-es/), experiencias 
-* **Acceso**: codigo de conducta, zonas horarias 
+* **Acceso**: código de conducta, zonas horarias 
 * **Pertenencia**: idiomas
 * **Apropiación**: onboarding, [issues etiquetados](https://ropensci.org/es/help-wanted/), guías de contribución
 
@@ -87,14 +88,14 @@ pasión** por algo que saben **como hacer**, y que **interactúan regularmente**
 
 ::: footer
 [Pathway To Inclusion por Alex Bayley](https://www.harihareswara.net/posts/2022/the-pathway-to-inclusion-insight-from-alex-bayley/) y 
-[We R Together. How to learn, use and improve a programming language as a community](https://yabellini.netlify.app/talk/2025_user2025/)
+[We R Together](https://yabellini.netlify.app/talk/2025_user2025/)
 :::
 
 # ¿Cómo alguien participa en una comunidad?
 
 ## Modelo de Participación Comunitaria CSCCE
 
-![](images/cscce.png)
+![](images/cscce.png){fig-alt="Modelo de Participación Comunitaria del CSCCE: cuatro formas de participar, que van de transmisiva a transformacional: transmitir/consumir, contribuir, colaborar y co-crear."}
 
 ::: footer
 [Modelo de Participación Comunitaria CSCCE](https://www.cscce.org/resources/cpm/) 
@@ -112,7 +113,7 @@ Se puso en contacto con **Mo**, otra *persona activa de rOpenSci*, para proponer
 
 y Mo le preguntó si estaría dispuesto a *dar otro taller*. 
 
-Mo había *visto* a Joel en una *"conversaciones con la comunidad" de rOpenSci sobre {targets}* y quería *aprovechar su experiencia* para empezar a profundizar en el tema. 
+Mo había *visto* a Joel en una *"conversación con la comunidad" de rOpenSci sobre {targets}* y quería *aprovechar su experiencia* para empezar a profundizar en el tema. 
 
 Joel se dio cuenta de que esa era *la motivación* que necesitaba para *actualizar los materiales del taller*, así que aceptó encantado.
 
@@ -120,7 +121,7 @@ Joel se dio cuenta de que esa era *la motivación* que necesitaba para *actualiz
 :::
 
 ::: {.column width="40%"}
-![](images/Mo-Joel.png)
+![](images/Mo-Joel.png){fig-alt="Joel y Mo, de pie y sonriendo, delante de una pantalla con una presentación."}
 :::
 
 ::::
@@ -155,9 +156,9 @@ Ejemplos de actividades de campeones
 
 * **Transmitir**: publican en redes sociales para difundir más ampliamente
 
-* **Contribuir**: invitan a otros a asistir a un evento;
+* **Contribuir**: invitan a otros a asistir a un evento
 
-* **Colaborar**: organizan una llamada comunitaria;
+* **Colaborar**: organizan una llamada comunitaria
 
 * **Co-crear**: realizan capacitaciones u otras actividades para otros en la comunidad
 
@@ -177,7 +178,7 @@ Ejemplos de actividades de campeones
 
 * [Paquetes rOpenSci: Desarrollo, Mantenimiento y Revisión por Pares](https://devguide.ropensci.org): guía para personas que desarrollan y revisan en el sistema de revisión por pares de software de rOpenSci
 
-* [Guía de localización y traducción de rOpenSci](https://translationguide.ropensci.org/es/index.es.html): Cómo y porqué traducimos y localizamos nuestros recursos.
+* [Guía de localización y traducción de rOpenSci](https://translationguide.ropensci.org/es/index.es.html): cómo y por qué traducimos y localizamos nuestros recursos.
 
 :::
 
@@ -244,7 +245,7 @@ Haz que tu repositorio sea amigable para la contribución y colaboración
 
 ## Contribuir / Colaborar {.winter}
 
-En grupos usa tu paquete o el paquete que creamos en las otras capacitaciones y 
+En grupos, usa tu paquete o el paquete que creamos en las otras capacitaciones y:
 
 * agrega un Código de Conducta.
 
@@ -285,7 +286,7 @@ Las preferencias personales en una guía de contribución incluyen:
 
 :::
 
-## Recursos adicionales: Colaborar / Co-crear.
+## Recursos adicionales: Colaborar / Co-crear
 
 ::: {.incremental}
 

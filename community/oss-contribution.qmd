@@ -1,5 +1,6 @@
 ---
 title: "Cómo contribuir a proyectos y comunidades abiertas"
+diapositivas: oss-contribution-slides
 author:
   - name: Yanina Bellini Saibene
     orcid: 0000-0002-4522-7466
@@ -32,6 +33,8 @@ Ver https://github.com/ropensci-training/osscontribuir y  https://github.com/rop
 
 -   Participar, o tener interés en participar, en un proyecto o comunidad de código abierto.
 -   Conocer el uso básico de Git y GitHub, para agregar archivos al repositorio en el ejercicio.
+
+{{< include ../includes/_diapositivas.qmd >}}
 
 ## ¿Qué es, en realidad, una contribución?
 
