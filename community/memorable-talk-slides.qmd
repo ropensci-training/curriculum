@@ -33,7 +33,7 @@ format:
 :::
 
 ::: {.notes}
-rcambio de saberes.
+Intercambio de saberes.
 :::
 
 ---
@@ -45,12 +45,14 @@ rcambio de saberes.
 💡
 
 **Ejercicio 1:**\
-¿Tenes una idea de charla, \
-¿Diste una charla?, \
+¿Tenés una idea de charla?\
+¿Diste una charla?\
 ¿Cómo te fue?
 :::
 ::: {.column width="50%"}
-Usa el documento que compartimos en el chat y agrega al lado de tu nombre tu respuesta
+Usá el documento que compartimos en el chat y agregá al lado de tu nombre tu respuesta
+
+**Duración:** 2 minutos
 :::
 ::::
 
@@ -58,7 +60,7 @@ Usa el documento que compartimos en el chat y agrega al lado de tu nombre tu res
 
 ¿Existe una fórmula para una buena charla?
 
-<img src="images/memorable-talk-illustration-percepcion.jpg" alt="">
+<img src="images/memorable-talk-illustration-percepcion.jpg" alt="Meme: una mujer con cara de confusión rodeada de fórmulas matemáticas.">
 
 ## La respuesta de Chris Anderson {background-color="#A4C2F4"}
 
@@ -148,12 +150,12 @@ Con una **<span class="highlight-label">Guía de Trabajo</span>**
 
 **Objetivo:** mostrar la estructura de una charla y ofrecer herramientas para desarrollar una fórmula propia exitosa para dar charlas inolvidables
 
-**Emoción:** inspirar y convencer que todos puedan dar una charla. Con práctica y herramientas útiles.
+**Emoción:** inspirar y convencer de que todos puedan dar una charla. Con práctica y herramientas útiles.
 
 **¿Cómo?**\
 Creando una fórmula y desarrollando cada parte para que los asistentes puedan seguir el paso a paso y crear la charla. Los ejemplos y los casos prácticos son fundamentales.
 
-## Ejercicio 3: Idea {background-color="#F3F3F3"}
+## Ejercicio 2: Idea {background-color="#F3F3F3"}
 
 :::: {.columns}
 ::: {.column width="45%"}
@@ -163,6 +165,8 @@ Creando una fórmula y desarrollando cada parte para que los asistentes puedan s
 ¿Se animan a describirla?
 
 Usen el documento compartido
+
+**Duración:** 8 minutos en grupos y 7 para compartir
 :::
 ::: {.column width="50%" style="font-size:0.85em;"}
 1. Nombre del evento:
@@ -260,18 +264,18 @@ Debe ser <span class="highlight">potente</span>
 ## Inicio {background-color="#C9DAF8"}
 
 :::: {.columns style="align-items:flex-start;"}
-::: {.column width="15%"}
+::: {.column width="20%"}
 <div class="hex-badge">Inicio</div>
 :::
-::: {.column width="80%"}
+::: {.column width="75%"}
 💡
 
-<img src="images/memorable-talk-infografia-comprension-lectora.jpg" alt="" style="max-height:65vh;">
+<img src="images/memorable-talk-infografia-comprension-lectora.jpg" alt="Infografía: 6 de cada 10 estudiantes de 3er grado de primaria en situación de vulnerabilidad no entienden lo que leen." style="max-height:65vh;">
 :::
 ::::
 
 ::: {.notes}
-Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a interntet o un video de mala calidad cuando tenés una pantalla de baja calidad.
+Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a internet o un video de mala calidad cuando tenés una pantalla de baja calidad.
 wave.webaim.org/extension
 grackledocs.com
 :::
@@ -279,19 +283,19 @@ grackledocs.com
 ## Inicio {background-color="#C9DAF8"}
 
 :::: {.columns style="align-items:flex-start;"}
-::: {.column width="15%"}
+::: {.column width="20%"}
 <div class="hex-badge">Inicio</div>
 :::
-::: {.column width="80%"}
+::: {.column width="75%"}
 💡
 
-<img src="images/memorable-talk-poster-argentina-campeon.jpg" alt="" style="max-height:60vh;">
-<img src="images/memorable-talk-ilustracion-comic-spotlight.jpg" alt="" style="max-height:60vh;">
+<img src="images/memorable-talk-poster-argentina-campeon.jpg" alt="Afiche ilustrado: Argentina campeón, Copa Mundial 2022, con un jugador que levanta la copa." style="max-height:60vh;">
+<img src="images/memorable-talk-ilustracion-comic-spotlight.jpg" alt="Ilustración en tres cuadros: un jugador sentado mira la copa del mundo mientras la luz se va apagando." style="max-height:60vh;">
 :::
 ::::
 
 ::: {.notes}
-Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a interntet o un video de mala calidad cuando tenés una pantalla de baja calidad.
+Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a internet o un video de mala calidad cuando tenés una pantalla de baja calidad.
 wave.webaim.org/extension
 grackledocs.com
 :::
@@ -299,18 +303,18 @@ grackledocs.com
 ## Inicio {background-color="#C9DAF8"}
 
 :::: {.columns style="align-items:flex-start;"}
-::: {.column width="15%"}
+::: {.column width="20%"}
 <div class="hex-badge">Inicio</div>
 :::
-::: {.column width="80%"}
+::: {.column width="75%"}
 💡
 
-<img src="images/memorable-talk-captura-tech4impact.jpg" alt="El uso de la tecnología como puente vital para conectar datos, audiencias y campañas de marketing. Lo que nos diferencia y evoluciona. De la oportunidad y la innovación al impacto concreto en el negocio." style="max-height:65vh;">
+<img src="images/memorable-talk-captura-tech4impact.jpg" alt="Placa de la charla Marketing &amp; Martech: la tecnología como puente, del evento Tech4Impact." style="max-height:65vh;">
 :::
 ::::
 
 ::: {.notes}
-Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a interntet o un video de mala calidad cuando tenés una pantalla de baja calidad.
+Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a internet o un video de mala calidad cuando tenés una pantalla de baja calidad.
 wave.webaim.org/extension
 grackledocs.com
 :::
@@ -318,18 +322,18 @@ grackledocs.com
 ## Inicio {background-color="#C9DAF8"}
 
 :::: {.columns style="align-items:flex-start;"}
-::: {.column width="15%"}
+::: {.column width="20%"}
 <div class="hex-badge">Inicio</div>
 :::
-::: {.column width="80%"}
+::: {.column width="75%"}
 💡
 
-<img src="images/memorable-talk-captura-tedx.png" alt="" style="max-height:65vh;">
+<img src="images/memorable-talk-captura-tedx.png" alt="Un orador en un escenario TEDx, con un bolso en la mano y la imagen de un bolso en la pantalla." style="max-height:65vh;">
 :::
 ::::
 
 ::: {.notes}
-Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a interntet o un video de mala calidad cuando tenés una pantalla de baja calidad.
+Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a internet o un video de mala calidad cuando tenés una pantalla de baja calidad.
 wave.webaim.org/extension
 grackledocs.com
 :::
@@ -350,18 +354,18 @@ grackledocs.com
 ## Cuerpo {background-color="#C9DAF8"}
 
 :::: {.columns style="align-items:flex-start;"}
-::: {.column width="15%"}
+::: {.column width="20%"}
 <div class="hex-badge">Cuerpo</div>
 :::
-::: {.column width="80%"}
+::: {.column width="75%"}
 💡
 
-<img src="images/memorable-talk-captura-conceptos-basicos.jpg" alt="" style="max-height:65vh;">
+<img src="images/memorable-talk-captura-conceptos-basicos.jpg" alt="Diapositiva Conceptos básicos: compara un template de software con una receta de cocina, junto a un hombre que cocina frente a una computadora." style="max-height:65vh;">
 :::
 ::::
 
 ::: {.notes}
-Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a interntet o un video de mala calidad cuando tenés una pantalla de baja calidad.
+Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a internet o un video de mala calidad cuando tenés una pantalla de baja calidad.
 wave.webaim.org/extension
 grackledocs.com
 :::
@@ -369,19 +373,19 @@ grackledocs.com
 ## Cuerpo {background-color="#C9DAF8"}
 
 :::: {.columns style="align-items:flex-start;"}
-::: {.column width="15%"}
+::: {.column width="20%"}
 <div class="hex-badge">Cuerpo</div>
 :::
-::: {.column width="80%"}
+::: {.column width="75%"}
 💡
 
-<img src="images/memorable-talk-captura-slide-abstracta.jpg" alt="" style="max-height:250px;">
-<img src="images/memorable-talk-foto-tech4impact-escenario.jpg" alt="" style="max-height:250px;">
+<img src="images/memorable-talk-captura-slide-abstracta.jpg" alt="Diapositiva con la ilustración de un desarrollador agobiado frente a su computadora." style="max-height:250px;">
+<img src="images/memorable-talk-foto-tech4impact-escenario.jpg" alt="Dos personas presentan en un escenario, con la ilustración de una desarrolladora feliz en la pantalla." style="max-height:250px;">
 :::
 ::::
 
 ::: {.notes}
-Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a interntet o un video de mala calidad cuando tenés una pantalla de baja calidad.
+Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a internet o un video de mala calidad cuando tenés una pantalla de baja calidad.
 wave.webaim.org/extension
 grackledocs.com
 :::
@@ -391,7 +395,7 @@ grackledocs.com
 **La gran pregunta:**\
 **¿Se entenderá lo que estoy contando?**
 
-## Ejercicio 3 - Busco papel y lápiz para dibujar: {background-color="#F3F3F3"}
+## Ejercicio del dibujo: busco papel y lápiz {background-color="#F3F3F3"}
 
 💡
 
@@ -399,16 +403,18 @@ grackledocs.com
 2. No puedo hacer preguntas. Solo escuchen mis instrucciones y dibujen lo que entienden.
 3. Todos mostramos el resultado.
 
-## Dibujos: {background-color="#A4C2F4"}
+**Duración:** 8 minutos
+
+## Dibujos {background-color="#A4C2F4"}
 
 :::: {.columns style="align-items:center;"}
 ::: {.column width="55%"}
 Todos recibieron las mismas instrucciones. No todos decodificaron lo mismo.
 
-Cuanto más claras son las instrucciones, más acertivo es mi mensaje.
+Cuanto más claras son las instrucciones, más asertivo es mi mensaje.
 :::
 ::: {.column width="40%"}
-<img src="images/memorable-talk-illustration-percepcion.jpg" alt="">
+<img src="images/memorable-talk-illustration-percepcion.jpg" alt="Meme: una mujer con cara de confusión rodeada de fórmulas matemáticas.">
 :::
 ::::
 
@@ -420,10 +426,10 @@ Cuanto más claras son las instrucciones, más acertivo es mi mensaje.
 
 💡
 
-<img src="images/memorable-talk-foto-fabricio-ballarini.jpg" alt="#Vorterix #FabricioBallarini #Ciencia Grabado en los estudios de VORTERIX, Buenos Aires, Argentina.">
+<img src="images/memorable-talk-foto-fabricio-ballarini.jpg" alt="Miniatura del video Fabricio Ballarini: La ciencia.">
 
 ::: {.notes}
-Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a interntet o un video de mala calidad cuando tenés una pantalla de baja calidad.
+Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a internet o un video de mala calidad cuando tenés una pantalla de baja calidad.
 wave.webaim.org/extension
 grackledocs.com
 :::
@@ -432,10 +438,10 @@ grackledocs.com
 
 💡
 
-<img src="images/memorable-talk-captura-tiny-desk.jpg" alt="#tinydesk #tinydeskconcerts #31minutos #ca7rielypacoamoroso #dualipa #musica #music #npr #nprmusic #entretenimiento #pictoline">
+<img src="images/memorable-talk-captura-tiny-desk.jpg" alt="Miniatura del video Tiny story, Tiny Desk.">
 
 ::: {.notes}
-Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a interntet o un video de mala calidad cuando tenés una pantalla de baja calidad.
+Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a internet o un video de mala calidad cuando tenés una pantalla de baja calidad.
 wave.webaim.org/extension
 grackledocs.com
 :::
@@ -444,10 +450,10 @@ grackledocs.com
 
 💡
 
-<img src="images/memorable-talk-foto-pasillo-vos.jpg" alt="" style="max-height:65vh;">
+<img src="images/memorable-talk-foto-pasillo-vos.jpg" alt="Captura de un video para redes: una mujer camina por un pasillo, con el texto vos." style="max-height:65vh;">
 
 ::: {.notes}
-Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a interntet o un video de mala calidad cuando tenés una pantalla de baja calidad.
+Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a internet o un video de mala calidad cuando tenés una pantalla de baja calidad.
 wave.webaim.org/extension
 grackledocs.com
 :::
@@ -478,10 +484,10 @@ grackledocs.com
 1. Si reutilizas las toallas, ayudas al medioambiente
 :::
 ::: {.column width="33%"}
-2.El 70% de los huéspedes del hotel, reutiliza las toallas
+2. El 70% de los huéspedes del hotel reutiliza las toallas
 :::
 ::: {.column width="33%"}
-3. El 70% de los huéspedes de esta habitación 204, reutiliza las toallas
+3. El 70% de los huéspedes de esta habitación, la 204, reutiliza las toallas
 :::
 ::::
 
@@ -511,14 +517,14 @@ grackledocs.com
 ::: {.column width="25%"}
 <div class="hex-badge">Cuerpo</div>
 
-<img src="images/memorable-talk-meme-homero.jpg" alt="" style="max-width:100%; margin-top:1em;">
+<img src="images/memorable-talk-meme-homero.jpg" alt="Meme: un personaje dormido frente a un libro, con el texto Cuando el/la profe solo lee las presentaciones de Power Point." style="max-width:100%; margin-top:1em;">
 :::
 ::: {.column width="70%"}
 1. ¿Qué herramientas necesito?
 2. ¿Qué recursos voy a elegir?
 3. ¿Cómo diseño el apoyo visual?
 
-La audiencia <span class="accent-text">**aprende mejor**</span> con <span class="accent-text">**elementos visuales***</span>
+La audiencia <span class="accent-text">**aprende mejor**</span> con <span class="accent-text">**elementos visuales**</span>
 :::
 ::::
 
@@ -528,7 +534,7 @@ La audiencia <span class="accent-text">**aprende mejor**</span> con <span class=
 ::: {.column width="25%"}
 <div class="hex-badge">Cuerpo</div>
 
-<img src="images/memorable-talk-meme-homero.jpg" alt="" style="max-width:100%; margin-top:1em;">
+<img src="images/memorable-talk-meme-homero.jpg" alt="Meme: un personaje dormido frente a un libro, con el texto Cuando el/la profe solo lee las presentaciones de Power Point." style="max-width:100%; margin-top:1em;">
 :::
 ::: {.column width="70%"}
 ### Slides
@@ -543,7 +549,7 @@ No están diseñadas para contar todo
 ::: {.column width="25%"}
 <div class="hex-badge">Cuerpo</div>
 
-<img src="images/memorable-talk-meme-homero.jpg" alt="" style="max-width:100%; margin-top:1em;">
+<img src="images/memorable-talk-meme-homero.jpg" alt="Meme: un personaje dormido frente a un libro, con el texto Cuando el/la profe solo lee las presentaciones de Power Point." style="max-width:100%; margin-top:1em;">
 :::
 ::: {.column width="70%"}
 ### Slides
@@ -560,7 +566,7 @@ No están diseñadas para contar todo
 ::: {.column width="25%"}
 <div class="hex-badge">Cuerpo</div>
 
-<img src="images/memorable-talk-meme-homero.jpg" alt="" style="max-width:100%; margin-top:1em;">
+<img src="images/memorable-talk-meme-homero.jpg" alt="Meme: un personaje dormido frente a un libro, con el texto Cuando el/la profe solo lee las presentaciones de Power Point." style="max-width:100%; margin-top:1em;">
 :::
 ::: {.column width="70%"}
 ### Slides
@@ -578,7 +584,7 @@ No están diseñadas para contar todo
 ::: {.column width="25%"}
 <div class="hex-badge">Cuerpo</div>
 
-<img src="images/memorable-talk-meme-homero.jpg" alt="" style="max-width:100%; margin-top:1em;">
+<img src="images/memorable-talk-meme-homero.jpg" alt="Meme: un personaje dormido frente a un libro, con el texto Cuando el/la profe solo lee las presentaciones de Power Point." style="max-width:100%; margin-top:1em;">
 :::
 ::: {.column width="70%"}
 ### Slides
@@ -597,7 +603,7 @@ No están diseñadas para contar todo
 ::: {.column width="25%"}
 <div class="hex-badge">Cuerpo</div>
 
-<img src="images/memorable-talk-meme-homero.jpg" alt="" style="max-width:100%; margin-top:1em;">
+<img src="images/memorable-talk-meme-homero.jpg" alt="Meme: un personaje dormido frente a un libro, con el texto Cuando el/la profe solo lee las presentaciones de Power Point." style="max-width:100%; margin-top:1em;">
 :::
 ::: {.column width="70%"}
 ### Slides
@@ -617,7 +623,7 @@ No están diseñadas para contar todo
 ::: {.column width="25%"}
 <div class="hex-badge">Cuerpo</div>
 
-<img src="images/memorable-talk-meme-homero.jpg" alt="" style="max-width:100%; margin-top:1em;">
+<img src="images/memorable-talk-meme-homero.jpg" alt="Meme: un personaje dormido frente a un libro, con el texto Cuando el/la profe solo lee las presentaciones de Power Point." style="max-width:100%; margin-top:1em;">
 :::
 ::: {.column width="70%"}
 ### Slides
@@ -678,6 +684,8 @@ Reproducirlo:
 2. *Reproducir el video sin sonido para observar mis movimientos y mi lenguaje corporal*
 3. *Desgrabar el texto de lo que dicen en el video para analizar el discurso.*
 
+**Duración:** 10 minutos para grabar y revisar, y 10 para compartir
+
 ## Ejercicio 3: Grabando nuestro video {background-color="#F3F3F3"}
 
 💡
@@ -697,7 +705,7 @@ Reproducirlo:
 <ol start="4"><li><em>Reflexionamos</em></li></ol>
 :::
 ::: {.column width="40%"}
-<img src="images/memorable-talk-foto-filmando.jpg" alt="">
+<img src="images/memorable-talk-foto-filmando.jpg" alt="Un hombre mira con gesto de esfuerzo por el visor de una cámara de cine.">
 :::
 ::::
 
@@ -724,11 +732,11 @@ Ensayo del tiempo
 ::: {style="font-size:0.85em;"}
 No te aprendas la charla de memoria
 
-La audiencia no sabe lo que le vas a contar. No tienen tu guión y no te está tomando examen
+La audiencia no sabe lo que le vas a contar. No tienen tu guion y no te están tomando examen
 
 La charla puede ser más interesante para unas personas que para otras
 
-Busca una cara amigable en el público
+Buscá una cara amigable en el público
 
 Y práctica, práctica, práctica porque es la mejor manera de sentir seguridad.
 :::
@@ -749,10 +757,10 @@ Practiquen con amigos y cronómetro
 
 :::: {.columns}
 ::: {.column width="58%"}
-1. [Guia de trabajo](https://zenodo.org/records/18404216)
-2. [Guia para dar y recibir feedback](https://docs.google.com/document/d/1bz4dD1fRAG2CNHUTdI99G-aumK3TMAaylADyILnwrVI/edit?usp=share_link)
-3. [Listado de herramientas digitales para armar charlas](https://zenodo.org/records/18395057).
-4. [Listado de charlas con ejemplos diferentes de inicios y cierres](https://docs.google.com/document/d/1msF9KO0KJl4f1X4rRbLtiI1GgepF-8SX1xwsoUF7gDI/edit?usp=sharing).
+1. [Guía de trabajo](https://zenodo.org/records/18404216)
+2. [Guía para dar y recibir feedback](https://docs.google.com/document/d/1bz4dD1fRAG2CNHUTdI99G-aumK3TMAaylADyILnwrVI/edit?usp=share_link)
+3. [Listado de herramientas digitales para armar charlas](https://zenodo.org/records/18395057)
+4. [Listado de charlas con ejemplos diferentes de inicios y cierres](https://docs.google.com/document/d/1msF9KO0KJl4f1X4rRbLtiI1GgepF-8SX1xwsoUF7gDI/edit?usp=sharing)
 :::
 ::: {.column width="35%"}
 <img src="images/memorable-talk-ilustracion-mario-llave.png" alt="">
@@ -760,7 +768,7 @@ Practiquen con amigos y cronómetro
 ::::
 
 ::: {.notes}
-Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a interntet o un video de mala calidad cuando tenés una pantalla de baja calidad.
+Usá herramientas de accesibilidad para ayudar a todo el mundo. Las notas de quien presenta son sólo un ejemplo de esto. Agrandá el cursor, usá keycaster para mostrar las teclas de control mientras escribís, cambiá al modo de alto contraste, todo ello ayuda a compensar un video que se corta por mala conexión a internet o un video de mala calidad cuando tenés una pantalla de baja calidad.
 wave.webaim.org/extension
 grackledocs.com
 :::
@@ -774,8 +782,6 @@ grackledocs.com
 
 **Muchas gracias**
 
-alejandra.bellini@gmail.com
-
 ::: {style="display:flex; align-items:center; gap:0.5em;"}
 <img src="images/memorable-talk-icono-instagram.png" alt="" style="height:1.4em;"> alejandrabellini
 :::
@@ -785,9 +791,17 @@ alejandra.bellini@gmail.com
 :::
 :::
 ::: {.column width="40%"}
-<img src="images/memorable-talk-meme-perro-pregunta.jpg" alt="">
+<img src="images/memorable-talk-meme-perro-pregunta.jpg" alt="Meme: un perro levanta la pata, con el texto bueno pero yo tengo una pregunta al respecto.">
 :::
 ::::
+
+## Sobre las imágenes
+
+Esta presentación incluye memes, personajes, capturas de videos y fotos de terceros, que pertenecen a sus autores y titulares.
+
+Se muestran como ejemplo, con fines educativos, y **no están incluidas en la licencia CC BY-NC 4.0** del libro.
+
+Si querés reutilizar estas diapositivas, reemplazá esas imágenes o consultá sus condiciones de uso.
 
 ---
 
@@ -813,5 +827,5 @@ alejandra.bellini@gmail.com
 :::
 
 ::: {.notes}
-rcambio de saberes.
+Intercambio de saberes.
 :::
