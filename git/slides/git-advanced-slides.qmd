@@ -1,4 +1,6 @@
 ---
+pagetitle: "¡Miércoles, Git!"
+lang: es
 format:
   revealjs:  
     highlight-style: a11y
@@ -37,7 +39,7 @@ rolls https://www.pexels.com/photo/toilet-paper-rolls-wrapped-in-different-color
 
 . . .
 
-:scroll: Historia que usar
+:scroll: Historial que usar
 
 . . .
 
@@ -47,7 +49,7 @@ rolls https://www.pexels.com/photo/toilet-paper-rolls-wrapped-in-different-color
 
 . . .
 
-> "Git no es precisamente la tecnología más fácil de usar del mundo, pero vos podés programar. Pudiste aprender al menos un lenguaje de programación. En comparación con eso, aprender lo básico de Git es fácil."
+> "Git no es precisamente la tecnología más fácil de usar del mundo, pero tú puedes programar. Pudiste aprender al menos un lenguaje de programación. En comparación con eso, aprender lo básico de Git es fácil."
 
 Traducción de Mark Seemann en [“Code that Fits in Your Head”](https://www.oreilly.com/library/view/code-that-fits/9780137464302/)
 
@@ -55,7 +57,7 @@ Traducción de Mark Seemann en [“Code that Fits in Your Head”](https://www.o
 
 A veces duele. :scream:
 
-Podéis compartir cosas feas que os pasaron con Git?
+¿Puedes compartir cosas feas que te pasaron con Git?
 
 
 ## En realidad... {.center}
@@ -81,21 +83,21 @@ A veces duele. :scream:
 
 :::
 
-## Como vamos a trabajar {.center}
+## Cómo vamos a trabajar {.center}
 
 En tu entorno de Git habitual. 
 
 . . .
 
-Podéis escribir lo que es su forma de usar Git? Yo: Positron+terminal a veces.
+¿Puedes escribir cuál es tu forma de usar Git? Yo: Positron+terminal a veces.
 
 ## RStudio {.center}
 
-Mostrar donde esta Git, la consola de R, la terminal.
+Mostrar dónde está Git, la consola de R, la terminal.
 
 ## Positron {.center}
 
-Mostrar donde esta Git, la consola de R, la terminal.
+Mostrar dónde está Git, la consola de R, la terminal.
 
 ## Prevención: `usethis::git_sitrep()` {.center}
 
@@ -109,7 +111,7 @@ usethis::git_sitrep(tool = "git", scope = "user")
 [`usethis::git_vaccinate()`](https://usethis.r-lib.org/reference/git_vaccinate.html)
 
 
-## Prevención: saber donde estás {.center}
+## Prevención: saber dónde estás {.center}
 
 . . .
 
@@ -123,13 +125,13 @@ usethis::git_sitrep(tool = "git", scope = "user")
 
 :eyes: Remote (GitHub?) vs local (tu ordenador)
 
-## Como vamos a trabajar {.center}
+## Cómo vamos a trabajar {.center}
 
 En carpetas temporarias creadas por saperlipopette.
 
 . . .
 
-Asi no rompemos nuestros proyectos importantes. 
+Así no rompemos nuestros proyectos importantes. 
 
 ## {saperlipopette} {.center}
 
@@ -154,7 +156,7 @@ install.packages(
 
 ## saperlipopette
 
-![](../images/git-advanced-common-issues/saperlipopette.png)
+![](../images/git-advanced-common-issues/saperlipopette.png){fig-alt="Diagrama de saperlipopette: cada función, como exo_time_machine() o exo_undo_commit(), crea una carpeta temporaria con R y Git, donde están las instrucciones y se hace el trabajo. Ahí se puede meter la pata."}
 
 ## saperlipopette: R para crear ejercicios de Git
 
@@ -162,9 +164,9 @@ install.packages(
 
 - R para crear el ejercicio en otra carpeta.
 
-- R en la nueva sesión para leer las instruciones.
+- R en la nueva sesión para leer las instrucciones.
 
-- Tus herramientas usuales para solucionar el problema de Git!
+- ¡Tus herramientas usuales para solucionar el problema de Git!
 
 :::
 
@@ -172,15 +174,15 @@ install.packages(
 
 ::: {.incremental}
 
-- Llama una función desde una sesión R.
+- Llama a una función desde una sesión R.
 
-- Va a la carpeta creada (se ve en el output). 
+- Ve a la carpeta creada (se ve en el output). 
 
 - Abre R en esta carpeta, lee las instrucciones.
 
 - Trabaja con tus herramientas para Git o la terminal.
 
-- Cierra la sesion de ejercicio.
+- Cierra la sesión de ejercicio.
 
 
 :::
@@ -192,7 +194,7 @@ Es difícil usar y salir de Vim...
 
 . . .
 
-Entonces mejor no entres!
+¡Entonces mejor no entres!
 
 
 ## Arreglar el editor de Git {.center}
@@ -205,17 +207,17 @@ carpeta <- withr::local_tempdir()
 saperlipopette::exo_check_editor(carpeta)
 ```
 
-<https://docs.ropensci.org/saperlipopette/reference/exo_check_editor.html>
+[`saperlipopette::exo_check_editor()`](https://docs.ropensci.org/saperlipopette/reference/exo_check_editor.html)
 
 ## Arreglar el editor de Git {.center}
 
-Tienes 10 minutos para arreglarlo! 
+¡Tienes 10 minutos para arreglarlo! 
 
 ::: {.incremental}
 
 * Sistema operativo: Windows, macOS, Linux.
-* Elegir un editor. RStudio? Positron? Code? Otro editor?
-* Funciona el editor desde el terminal? Si no, cosa de PATH.
+* Elegir un editor. ¿RStudio? ¿Positron? ¿Code? ¿Otro editor?
+* ¿Funciona el editor desde la terminal? Si no, cosa de PATH.
 * <https://docs.github.com/es/get-started/git-basics/associating-text-editors-with-git>
 
 :::
@@ -223,9 +225,9 @@ Tienes 10 minutos para arreglarlo!
 
 
 
-## A practicar situaciones horribles! {.center}
+## ¡A practicar situaciones horribles! {.center}
 
-Haré demos y después las haréis también. 
+Haré demos y después las harás tú también. 
 
 
 
@@ -326,7 +328,7 @@ saperlipopette::exo_time_machine(carpeta)
 
 . . .
 
-Soluciónalo tu también en 8 minutos.
+Soluciónalo tú también en 8 minutos.
 
 
 ## Conclusión {.center}
@@ -335,7 +337,7 @@ Soluciónalo tu también en 8 minutos.
 
 . . .
 
-Prevenir problemas: saber donde estás, no usar Vim, usar `.gitignore`.
+Prevenir problemas: saber dónde estás, no usar Vim, usar `.gitignore`.
 
 . . .
 
@@ -344,16 +346,16 @@ Aprender a salir de situaciones de miércoles.
 ## Otras situaciones que no vimos {.center}
 
 - <https://happygitwithr.com/push-rejected>
-- conflicts 
+- Conflictos de *merge*
 - <https://happygitwithr.com/pull-tricky>
-- Athanasia Mo Mowinckel's ["Too much git cleaning"](https://drmowinckels.io/blog/2024/git-clean-woes/)
-- data leaks
+- ["Too much git cleaning"](https://drmowinckels.io/blog/2024/git-clean-woes/), de Athanasia Mo Mowinckel (en inglés)
+- Filtraciones de datos
 
 ## {background-image="../images/git-advanced-common-issues/rolls.jpg"}
 
 ::: {.absolute left="5%" top="5%"  style="font-size:1.4em; padding: 0.5em 1em; background-color: rgba(255, 255, 255, .8);"}
 ¡Gracias! :blue_heart:
-Gracias a Yanina Bellini Saibene y a RSLA26 en particular Luis Verde Arregoitia.
+Gracias a Yanina Bellini Saibene y a RSLA26, en particular a Luis Verde Arregoitia.
 
 <https://git-miercoles-rsla26.netlify.app/>
 
@@ -370,20 +372,20 @@ toilet paper rolls wrapped in different colors https://www.pexels.com/photo/toil
 - <https://intro-programacion.netlify.app/08_git-2>
 
 
-## Git resources: General books {.center}
+## Recursos de Git: libros generales (en inglés) {.center}
 
-- Book [Git in Practice](https://www.manning.com/books/git-in-practice) by Mike McQuaid ([reading notes](https://masalmon.eu/2023/11/01/reading-notes-git-in-practice/))
+- Libro [Git in Practice](https://www.manning.com/books/git-in-practice), de Mike McQuaid ([notas de lectura](https://masalmon.eu/2023/11/01/reading-notes-git-in-practice/))
 
-- Book [Pro Git](https://git-scm.com/book/en/v2) by Scott Chacon ([reading notes](https://masalmon.eu/2024/01/19/pro-git-scott-chacon-reading-notes/))
+- Libro [Pro Git](https://git-scm.com/book/en/v2), de Scott Chacon ([notas de lectura](https://masalmon.eu/2024/01/19/pro-git-scott-chacon-reading-notes/))
 
-## Git resources: R {.center}
+## Recursos de Git: R (en inglés) {.center}
 
-- "What they forgot to teach you about R" [now](https://github.com/rstats-wtf/wtf-version-control-slides) (E. David Aja) and [then](https://github.com/rstudio-conf-2022/wtf-rstats/tree/main/materials) (Jenny Bryan, Shannon Pileggi).
+- "What they forgot to teach you about R" [versión actual](https://github.com/rstats-wtf/wtf-version-control-slides) (E. David Aja) y [versión anterior](https://github.com/rstudio-conf-2022/wtf-rstats/tree/main/materials) (Jenny Bryan, Shannon Pileggi).
 
-- [Happy Git and GitHub for the useR](https://happygitwithr.com/) by Jenny Bryan, the STAT 545 TAs, Jim Hester. 
+- [Happy Git and GitHub for the useR](https://happygitwithr.com/), de Jenny Bryan, el equipo docente de STAT 545 y Jim Hester.
 
-## Git resources: others {.center}
+## Recursos de Git: otros (en inglés) {.center}
 
-- ["Oh shit, Git!" by Katie Sylor-Miller](https://ohshitgit.com/)
+- ["Oh shit, Git!"](https://ohshitgit.com/), de Katie Sylor-Miller
 
-- Julia Evans' zines ["Oh shit, Git!"](https://wizardzines.com/zines/oh-shit-git/) and ["How Git works"](https://wizardzines.com/zines/git/)
+- Los fanzines de Julia Evans: ["Oh shit, Git!"](https://wizardzines.com/zines/oh-shit-git/) y ["How Git works"](https://wizardzines.com/zines/git/)
