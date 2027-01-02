@@ -1,5 +1,6 @@
 ---
 title: "Usar y mejorar tu historial de Git"
+diapositivas: git_history
 author:
   - name: Maëlle Salmon
     orcid: 0000-0002-2815-0399
@@ -37,3 +38,5 @@ Ver https://github.com/ropensci-training/git-historia para el repo fuente de est
 
 -   Tener experiencia con el uso básico de Git: commit, push, pull y ramas.
 -   Conocer qué es un pull request en GitHub o en otra plataforma.
+
+{{< include ../includes/_diapositivas.qmd >}}
