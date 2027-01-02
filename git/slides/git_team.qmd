@@ -1,0 +1,108 @@
+---
+title: "Desarrollando Software en Comunidad"
+lang: es
+format: 
+  revealjs:
+    theme: [default, ../../styles/ropensci-slides.scss]
+    self-contained: true
+---
+
+# Git para trabajar en equipo
+
+## Objetivos de hoy
+
+-   Aplicar conceptos de flujos de trabajo colaborativo usando Git y GitHub.
+-   Comprender cómo se generan los conflictos de versiones y cómo resolverlos.
+-   Identificar las diferencias entre branchs y forks e identificar situaciones en las que utilizar cada una.
+-   Comprender el uso y el rol de las branchs y los pull requests en la colaboración en un proyecto.
+-   Gestionar pull requests como responsable o líder de un proyecto.
+
+## Conflictos de merge
+
+
+
+::::: {.columns}
+
+
+::: {.column width="60%" .fragment}
+![](../images/merge-conflict.png)
+:::
+
+::: {.column width="40%" .fragment}
+![](../images/merge-conflicts-meme.png)
+:::
+:::::
+
+## Estrategias al trabajar en equipo
+
+::::: {.columns}
+
+
+:::: {.column width="50%" .fragment}
+
+::: {.incremental}
+
+1. `pull` antes de arrancar a trabajar
+2. Cada persona trabaja en archivos distintos
+3. Las personas se turnan para modificar el mismo archivo
+4. Las personas trabajan con branchs: **Una versión paralela de los archivos en el repo**
+
+:::
+
+::::
+
+:::: {.column width="50%" .fragment}
+![](../images/branch.png)
+::::
+
+:::::
+
+## Escenario 1: Usamos branchs {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+
+![](../images/no_fork.png)
+
+::: 
+
+::: {.column width="40%"}
+
+1.  Cloná el repositorio en tu computadora
+2.  Creá una nueva _branch_.
+3.  Editá archivos, agregalos y hacé commits en esa _branch._
+4.  Enviá un _pull request_ al
+    repositorio remoto para comparar tus cambios en tu _branch_ con main.
+5.  El _pull request_ es aceptado y se hace _merge_ o hay que hacer nuevos
+    cambios (vuelve al paso 3).
+
+:::
+::::
+
+
+## Escenario 2: Usamos forks y branchs {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+
+![](../images/si_fork.png)
+
+::: 
+
+::: {.column width="40%"}
+
+1.  Creá un fork del repositorio principal  
+2.  Cloná el repositorio en tu computadora
+3.  Creá una nueva _branch_.
+4.  Editá archivos, agregalos y hacé commits en esa _branch._
+5.  Enviá un _pull request_ al
+    repositorio remoto para comparar tus cambios en tu _branch_ con main.
+6.  El _pull request_ es aceptado y se hace _merge_ o hay que hacer nuevos
+    cambios (vuelve al paso 4).
+
+:::
+::::
+
+## ✏️ Plantemos árboles
+
+![](../images/tree_pao.png)

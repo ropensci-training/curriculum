@@ -1,0 +1,136 @@
+---
+title: "Developing Software Together"
+format: 
+  revealjs:
+    theme: [default, ../../styles/ropensci-slides.scss]
+    self-contained: true
+---
+
+# Git for teamwork
+
+## Today's goals
+
+-   Apply collaborative workflows using Git and GitHub.
+-   Understand how version conflicts arise and how to resolve them.
+-   Tell branches and forks apart, and identify when to use each one.
+-   Understand the use and role of branches and pull requests when collaborating on a project.
+-   Manage pull requests as a project maintainer or lead.
+
+## Merge conflicts
+
+::::: {.columns}
+
+::: {.column width="60%" .fragment}
+![](../images/merge-conflict.png){fig-alt="Diagram of the modify, git add and git commit cycle on a local file, followed by a git push to GitHub, where the same line of the file is different."}
+:::
+
+::: {.column width="40%" .fragment}
+![](../images/merge-conflicts-meme.png){fig-alt="Two-panel meme: a hand hesitates between two buttons, Version A and Version B, and a person sweats under the text Automatic merge failed."}
+:::
+:::::
+
+## Strategies for working as a team
+
+::::: {.columns}
+
+:::: {.column width="50%" .fragment}
+
+::: {.incremental}
+
+1. `pull` before you start working
+2. Each person works on different files
+3. People take turns to modify the same file
+4. People work with branches: **a parallel version of the files in the repo**
+
+:::
+
+::::
+
+:::: {.column width="50%" .fragment}
+![](../images/branch_english.png){fig-alt="Diagram of a git tree with a main branch that has four commits and a second branch, called function, that starts from the second commit on main and has two new commits."}
+::::
+
+:::::
+
+## Scenario 1: Using branches {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+
+![](../images/no_fork_english.png){fig-alt="Diagram of the workflow with branches. The remote repository is cloned to a local copy. Another branch is synced with push and pull, and a pull request goes from that branch to main in the remote repository."}
+
+:::
+
+::: {.column width="40%"}
+
+1.  Clone the repository to your computer.
+2.  Create a new _branch_.
+3.  Edit files, add them and commit them on that _branch_.
+4.  Send a _pull request_ to the remote repository to compare the changes on your _branch_ with main.
+5.  The _pull request_ is accepted and _merged_, or more changes are needed (go back to step 3).
+
+:::
+::::
+
+## Scenario 2: Using forks and branches {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+
+![](../images/si_fork_english.png){fig-alt="Diagram of the workflow with forks and branches. The project repository is forked to your remote repository, which is cloned to a local copy. Another branch is synced with push and pull, and a pull request goes from that branch to main in the project repository."}
+
+:::
+
+::: {.column width="40%"}
+
+1.  Create a fork of the main repository.
+2.  Clone the repository to your computer.
+3.  Create a new _branch_.
+4.  Edit files, add them and commit them on that _branch_.
+5.  Send a _pull request_ to the remote repository to compare the changes on your _branch_ with main.
+6.  The _pull request_ is accepted and _merged_, or more changes are needed (go back to step 4).
+
+:::
+::::
+
+## Planting trees
+
+### Fork the repository
+
+1.  Go to [github.com/paocorrales/flametree_gallery](https://github.com/paocorrales/flametree_gallery)
+2.  Fork the repository using the "Fork" button on the top right corner.
+
+Now, you have a copy of the repo in your GitHub account.
+
+3.  Copy the url of the repo and clone it to your computer
+
+## Planting trees
+
+### Make a change in the repo
+
+1.  Make a copy of the `template_script.R` file and change its name to `<your-name.R>`
+
+2.  Change the value of the first 3 variables in the script:
+
+    -   `name` your name.
+    -   `seed` there are some random things happening there.
+    -   `shades` choose 4 colors that you like.
+
+You can run the code if you want :)
+
+3.  Save the file, **add** it to the staging area and **commit** it (*include only the .R file you created*).
+4.  Push it to your remote repository.
+
+## Planting trees
+
+### Make a pull request
+
+1.  Go to your repo in GitHub, you will see that you made the last commit and a message like this:
+
+![](../images/pr1.png){fig-align="center" width="783"}
+
+2.  Click on "Open pull request".
+3.  And click on "Create pull request".
+4.  We are almost there. Complete the pull request with a title and a message and then finish the PR.
+
+And that's it!
