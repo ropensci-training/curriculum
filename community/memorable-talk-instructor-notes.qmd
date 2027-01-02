@@ -174,11 +174,11 @@ Muestra la **diapositiva catorce** con el ejemplo de la propia charla y léelo e
 
 Muestra la **diapositiva quince**.
 
-> Ahora lo practicamos. Van a trabajar en grupos y usar el documento compartido para completar los siete datos de la guía. Pueden usar una charla que tengan que dar, con una idea propia. Si no tienen una, imaginen que tienen que contar su experiencia en el programa. Tienen entre 5 y 7 minutos.
+> Ahora lo practicamos. Van a trabajar en grupos y usar el documento compartido para completar los siete datos de la guía. Pueden usar una charla que tengan que dar, con una idea propia. Si no tienen una, imaginen que tienen que contar su experiencia en el programa. Tienen 8 minutos.
 
-Aclara siempre cuánto tiempo disponen. En la edición que grabamos acordamos 8 minutos para que llegaran bien.
+Aclara siempre de cuánto tiempo disponen. En la edición que grabamos acordamos 8 minutos para que llegaran bien.
 
-Crea salas de grupos de 2 o 3 personas (por ejemplo, tres salas). Comparte la **diapositiva dieciséis** mientras trabajan. Recorre las salas si puedes, y avisa cuando quede poco tiempo.
+Crea salas de grupos de 2 o 3 personas (por ejemplo, tres salas). Deja a la vista la **diapositiva quince** mientras trabajan. Recorre las salas si puedes, y avisa cuando quede poco tiempo.
 
 Al volver, pide que cada grupo cuente brevemente:
 
@@ -198,7 +198,7 @@ Si hay más de tres grupos, dale la oportunidad de compartir a todos y elige des
 
 ### Paso 2: las partes de una charla
 
-Continúa con las **diapositivas diecisiete a veinte**.
+Continúa con las **diapositivas dieciséis a diecinueve**.
 
 > Si tenemos la idea y el objetivo claros, tenemos que avanzar en la estructura: cómo organizo lo que quiero contar. Vamos a ver el ABC de las estructuras. Eso no significa que después no puedan jugar y cambiar el orden. Pero primero necesitamos aprender la estructura base.
 
@@ -210,7 +210,7 @@ Presenta las tres partes con las preguntas que responden:
 
 #### Inicio
 
-Pasa a la **diapositiva veintiuno** y a los ejemplos de las **diapositivas veintidós a veinticinco**. Haz una pregunta antes de mostrar las seis formas de empezar:
+Pasa a la **diapositiva veinte** y a los ejemplos de las **diapositivas veintiuno a veinticuatro**. Haz una pregunta antes de mostrar las seis formas de empezar:
 
 > ¿Cómo logro que quienes vinieron a ver esta idea que quiero contarles se queden conmigo?
 
@@ -233,7 +233,7 @@ Menciona que en la caja de herramientas hay un listado de charlas con ejemplos d
 
 #### Cuerpo
 
-Continúa con la **diapositiva veintiséis**, y los ejemplos de las **diapositivas veintisiete y veintiocho**.
+Continúa con la **diapositiva veinticinco**, y los ejemplos de las **diapositivas veintiséis y veintisiete**.
 
 > En el cuerpo ordeno toda la información. Tiene que tener una lógica y fluir. Siempre que pueda, voy de menor a mayor, porque es muy probable que quien me escucha no sepa lo que voy a contar. Es muy variable: no es lo mismo explicar un proceso (paso 1, paso 2, paso 3) que contar una experiencia que puedo contar de mil maneras. Lo más importante es que tenga un hilo conductor.
 
@@ -241,7 +241,7 @@ Cuenta el ejemplo de la receta de cocina: dos personas que explicaron a programa
 
 ### Ejercicio del dibujo: ¿se entiende lo que explico?
 
-Este ejercicio **no usa diapositivas**. Deja de compartir pantalla.
+Presenta el ejercicio con las **diapositivas veintiocho y veintinueve**. Después, deja de compartir pantalla.
 
 > Necesito que busquen papel y lápiz. Van a tener que seguir exactamente las instrucciones que les voy a decir. No pueden preguntar nada ni mirar lo que hace otra persona. Son cinco instrucciones. Al final van a tener que encender la cámara y mostrar su dibujo.
 
@@ -275,18 +275,18 @@ Este es un buen momento para hacer una pausa. Avisa cuánto dura (*"Hacemos un r
 
 ### Paso 3: storytelling
 
-Al volver, resume lo que hicieron con la **diapositiva veintinueve**:
+Al volver, resume lo que hicieron con las **diapositivas treinta y treinta y una**:
 
 > Todos recibieron las mismas instrucciones y no todos decodificaron lo mismo. Hay una estrategia que se usa muchísimo y que quizás haya que incorporar de a poco al mundo científico: el storytelling, el arte de contar una historia.
 
 Explica que siempre hay una historia para contar, aunque no sea una historia para llorar o reírse: hay un proceso que se hizo para llegar a donde estamos. Y a todos nos encanta el "había una vez".
 
-Muestra los ejemplos de las **diapositivas treinta a treinta y dos**:
+Muestra los ejemplos de las **diapositivas treinta y dos a treinta y cuatro**:
 
 - **Video sobre qué es la ciencia**: empieza con una pregunta que le hace la gente en la calle ("¿para qué sirve la ciencia?") y desde ahí construye la respuesta, de lo simple a lo complejo. Resalta que parte de una pregunta.
 - **Video sobre la isla de calor urbano**: es un video para redes, con otro lenguaje y otro ritmo (habla muy rápido), pero el inicio atrapa: dos personas en la misma ciudad, a unas cuadras, pueden tener diferencias de hasta 5 grados. Pregunta a la audiencia: ¿por qué atrapa? Porque es algo con lo que nos identificamos, y queremos saber qué pasó.
 
-Pasa a las **diapositivas treinta y tres y treinta y cuatro** sobre qué es el buen storytelling: conecta con emociones, no es solo información, está ligado a mi objetivo, puedo usar mi experiencia o la de otros (pidiendo permiso) y responde a las necesidades de mi comunidad (pertinencia). Un buen storytelling me identifica, despierta emociones, me hace sentir y provoca la acción.
+Pasa a las **diapositivas treinta y cinco y treinta y seis** sobre qué es el buen storytelling: conecta con emociones, no es solo información, está ligado a mi objetivo, puedo usar mi experiencia o la de otros (pidiendo permiso) y responde a las necesidades de mi comunidad (pertinencia). Un buen storytelling me identifica, despierta emociones, me hace sentir y provoca la acción.
 
 ::: {.callout-note}
 Aclara que no hablas de hacer llorar o reír. Hablas de que alguien piense "esto también es para mí", "me gustaría formar parte de esto" o "voy a encontrar la manera de ayudar para que este proyecto se lleve adelante".
@@ -296,7 +296,7 @@ Para ilustrar, usa un ejemplo con el objetivo de la sesión: si el objetivo es q
 
 #### Ejemplo/ejercicio: los toallones
 
-Muestra la **diapositiva treinta y cinco**.
+Muestra la **diapositiva treinta y siete**.
 
 > Este es un experimento que se hizo en un hotel en Estados Unidos para lograr que las personas reutilicen las toallas. Pusieron tres carteles en tres habitaciones. El primero decía: "si reutilizas las toallas, ayudas al medio ambiente". El segundo: "el 70% de los huéspedes del hotel reutiliza las toallas". El tercero: "el 70% de los huéspedes de esta habitación, la 204, reutiliza las toallas". ¿Cuál creen que fue el más efectivo? Escriban en el chat el número.
 
@@ -315,13 +315,13 @@ Da la respuesta: el más efectivo fue el **tercero**. Si el turismo tuviera conc
 La persona que co-facilita puede enriquecer este momento: explicar que las redes sociales usan algoritmos porque no todas las personas reaccionamos a lo mismo, que se busca personalizar el mensaje, y mencionar ejemplos como las pruebas A/B en redes que mostraron que ver que los conocidos habían votado hacía más probable ir a votar. Tras eso, vuelve al foco: **estas herramientas se usan desde una comunicación ética**, para conectar con las personas desde un buen lugar. Quien tiene mucho conocimiento y aprende a comunicar bien es súper efectivo.
 :::
 
-Muestra la **diapositiva treinta y seis**:
+Muestra la **diapositiva treinta y ocho**:
 
 > El buen storytelling está basado en los sentidos, en la experiencia, en la experiencia de otra persona, y es personal y cercano. Se resume en tres verbos: sentir, saber, hacer.
 
 #### Plantilla de Pixar
 
-Presenta la plantilla de Pixar como un ejercicio para que guarden y practiquen. Si no está en tus diapositivas, escríbela en el chat o en el documento compartido:
+Presenta la plantilla de Pixar como un ejercicio para que guarden y practiquen. Está en la **diapositiva treinta y nueve**; escríbela también en el chat o en el documento compartido:
 
 > Había una vez... Todos los días... Hasta que un día... Debido a eso... Debido a eso... Y finalmente...
 
@@ -337,7 +337,7 @@ Si en el chat alguien comparte una historia real que consiguió fondos para inve
 
 ### Cuerpo (continuación) y cierre
 
-Retoma las **diapositivas treinta y siete a cuarenta y tres** sobre herramientas, recursos y slides.
+Retoma las **diapositivas cuarenta a cuarenta y seis** sobre herramientas, recursos y slides.
 
 > Cuando armo una charla tengo que organizar los elementos que necesito: ¿qué herramientas necesito (computadora, presentación, sonido, papel y lápiz)? ¿qué recursos elijo? ¿cómo diseño el apoyo visual? Hoy les tuve que avisar que iban a usar papel y lápiz; todo eso hay que organizarlo de antemano para no perder tiempo ni quedarnos sin poder hacer una actividad importante.
 
@@ -348,7 +348,7 @@ Remarca los puntos sobre las slides, apoyándote en la animación de la diaposit
 - 1 slide = 1 concepto. Refuerzan la historia. Son un complemento. Solo datos relevantes. El texto debe ser limitado.
 - Es normal cargar las slides de más. Después se pueden separar y ordenar, y conviene pedirle a alguien que las revise.
 
-Pasa a las **diapositivas cuarenta y cuatro y cuarenta y cinco**, sobre el cierre:
+Pasa a las **diapositivas cuarenta y siete y cuarenta y ocho**, sobre el cierre:
 
 > El final es lo último que se van a llevar. Tiene que ser tan potente como el inicio. Siempre tiene que ver con el inicio, pero tiene que cerrar de manera completa lo que compartí.
 
@@ -356,11 +356,11 @@ Muestra las opciones: un llamado a la acción, una frase motivadora o inspirador
 
 ### Oratoria
 
-Muestra la **diapositiva cuarenta y seis**, que cierra la fórmula con la oratoria.
+Muestra la **diapositiva cuarenta y nueve**, que cierra la fórmula con la oratoria.
 
 > La última pata de la fórmula. Tenemos la idea, el objetivo y la estructura. ¿Cómo lo voy a comunicar? Tengo mi voz, mi cuerpo, mis manos.
 
-Usa las **diapositivas cuarenta y siete y cuarenta y ocho** para el ejercicio 3. Explica que van a hacer solo las dos primeras partes por tiempo.
+Usa las **diapositivas cincuenta y cincuenta y una** para el ejercicio 3. Explica que van a hacer solo las dos primeras partes por tiempo.
 
 > Agarren el celular y graben un video de ustedes, de un minuto como máximo. No lo graben con la cámara de adelante, para no verse mientras graban: usen la cámara de atrás. Preséntense: nombre, a qué se dedican y por qué están en este taller. No mucho más que eso.
 >
@@ -381,7 +381,7 @@ Al volver, invita a compartir:
 
 Escucha primero a varias personas y recién después haz la devolución. En la edición que grabamos aparecieron comentarios como: mover la cabeza como un robot o tensionarse, mirar hacia arriba o mover mucho los ojos mientras se piensa, sorprenderse con la propia voz, ponerse nervioso/a y olvidar las palabras. Valida cada comentario y resalta lo positivo (por ejemplo, voces agradables o el hablar pausado). Cuando alguien diga que modula mejor que antes, pregunta por qué: probablemente fue por la práctica.
 
-Usa la **diapositiva cuarenta y nueve** para la devolución:
+Usa la **diapositiva cincuenta y dos** para la devolución:
 
 - **La única manera de transformarse en buenos comunicadores es la práctica y el autoconocimiento.** Grabarse sirve porque hay un montón de cosas que hacemos de las que no somos conscientes (manos, cuerpo, rostro, mirada). Solo si somos conscientes podemos corregir o mejorar.
 - **¿Por qué nos sorprende la propia voz?** Porque lo que nosotros escuchamos no es lo que escucha el resto: tenemos oídos internos y externos. Nos autopercibimos distinto.
@@ -394,7 +394,7 @@ Usa la **diapositiva cuarenta y nueve** para la devolución:
 
 Si hay una persona que dice que teme que le pase con público real lo mismo que le pasó con el celular, responde: **ser consciente es lo que permite corregirlo**.
 
-Continúa con las **diapositivas cincuenta y cincuenta y una**:
+Continúa con las **diapositivas cincuenta y tres y cincuenta y cuatro**:
 
 > Antes de dar tu charla, averigua con qué recursos cuentas: micrófono de vincha o de mano, dónde vas a estar, dónde vas a ver tu presentación. Ensaya en la modalidad que corresponda (presencial o virtual) y ensaya el tiempo.
 
@@ -414,14 +414,14 @@ En una sesión virtual es común que alguien pregunte qué hacer cuando no ve la
 
 ### Caja de herramientas, dudas y cierre
 
-Muestra la **diapositiva cincuenta y dos** con la fórmula completa, y la **cincuenta y tres** con la caja de herramientas. Presenta brevemente cada recurso:
+Muestra la **diapositiva cincuenta y cinco** con la fórmula completa, y la **cincuenta y seis** con la caja de herramientas. Presenta brevemente cada recurso:
 
 1. **Guía de trabajo** para romper la hoja en blanco: lo básico para empezar a trabajar en una charla.
 2. **Guía para dar y recibir feedback**: cómo pedir feedback y cómo darlo de manera positiva, con una rúbrica. Si estás preparando una charla y necesitas mostrársela a alguien, tienes que aprender a pedir y dar feedback.
 3. **Listado de herramientas digitales** para armar charlas: emojis gratuitos, íconos, fuentes, teleprompters y más. Explica qué es un teleprompter: el texto que necesitas, por ejemplo, para grabar un video.
 4. **Listado de charlas** con ejemplos de inicios y cierres diferentes.
 
-Muestra la **diapositiva cincuenta y cuatro** y abre el espacio de preguntas:
+Muestra la **diapositiva cincuenta y siete** y abre el espacio de preguntas:
 
 > Este es el momento en que preguntan todo lo que quieran sobre esta charla.
 
